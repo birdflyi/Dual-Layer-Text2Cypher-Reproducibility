@@ -1,5 +1,7 @@
 # Execution accuracy and resource use for Text-to-Cypher
 
+**Artifact version 1.0.0.** [Permanent record at Software Heritage](https://archive.softwareheritage.org/swh:1:rev:9748ebafdf568d52be67a061a9ca92b8da35f2a6/) · [Download the immutable GitHub release](https://github.com/birdflyi/Dual-Layer-Text2Cypher-Reproducibility/releases/tag/v1.0.0). The files under the release tag are the archived study artifact. This landing page adds the permanent identifier assigned after deposit.
+
 This artifact reproduces the numerical results for 15,371 questions across five benchmarks. It contains item-level outcomes, graph and split keys, historical difficulty votes, recorded inference usage, coded audit observations, and locators into the public inputs. It also includes the study's zero-feedback system prompts and an executable method example. The offline analysis needs only Python 3.9 or later and its standard library.
 
 Start with the [reproduction notes](REPRODUCTION_NOTES.md) for the expected output and the settings most likely to change a fresh run. The [source and licensing inventory](THIRD_PARTY_NOTICES.md) identifies the origin of the included materials and the external inputs to acquire separately. To recover the same questions from upstream distributions, follow the [CypherBench and Text2GQL locator guide](CB_T2GQL_LOCATORS.md) and the [Mind the Query and ZOGRASCOPE locator guide](UPSTREAM_LOCATORS.md).
