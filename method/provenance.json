@@ -1,0 +1,122 @@
+{
+  "modules": {
+    "frozen/measurement_guard.py": {
+      "source_sha256": "39371d78e4408d5b89d5f0df0d5672dbb0d1c1d410f15a28c4f7e1a05d34000a",
+      "file_sha256": "39371d78e4408d5b89d5f0df0d5672dbb0d1c1d410f15a28c4f7e1a05d34000a"
+    },
+    "frozen/query_transfer_v1.py": {
+      "source_sha256": "09bb9fa5b72b373b2c964bb28aebc84fcd1139a43582d17f0828395fe10fe200",
+      "file_sha256": "09bb9fa5b72b373b2c964bb28aebc84fcd1139a43582d17f0828395fe10fe200"
+    },
+    "frozen/query_transfer_v2.py": {
+      "source_sha256": "b50c22b31ddd522ee0a618ff5b00c1f4bb5d192e562256073feef088d9a7e3f7",
+      "file_sha256": "b50c22b31ddd522ee0a618ff5b00c1f4bb5d192e562256073feef088d9a7e3f7"
+    },
+    "frozen/query_transfer_v21.py": {
+      "source_sha256": "9cd7a53221bffbdfe4d7a6dd94c28cdae011d5aed35ce23b7abac3ac19a7cf86",
+      "file_sha256": "9cd7a53221bffbdfe4d7a6dd94c28cdae011d5aed35ce23b7abac3ac19a7cf86"
+    },
+    "frozen/query_transfer_either_v2.py": {
+      "source_sha256": "ab4fce15855da0e28bb4b51b004b20ff2d7e42bd41e50e9020298243f1879cb0",
+      "file_sha256": "ab4fce15855da0e28bb4b51b004b20ff2d7e42bd41e50e9020298243f1879cb0"
+    },
+    "frozen/operator_terminal_place_v1.py": {
+      "source_sha256": "45ca542fd1398de609b434d11bd64ff2511cb66c6be03bb32a527ba602f446fd",
+      "file_sha256": "45ca542fd1398de609b434d11bd64ff2511cb66c6be03bb32a527ba602f446fd"
+    },
+    "frozen/tugraph_match_boundary_v1.py": {
+      "source_sha256": "fa3a3ac487da2d9d064d6924a2f3ddd424e359d59e2cb4f94cc1077e9ca9ad2c",
+      "file_sha256": "fa3a3ac487da2d9d064d6924a2f3ddd424e359d59e2cb4f94cc1077e9ca9ad2c"
+    },
+    "frozen/operator_flow_blind_v2.py": {
+      "source_sha256": "2b8cd1ffb5283b90695de9138a0e3b4e9c4499e19e66178b650746db237e79fa",
+      "file_sha256": "1926493049a2393fccd327520346dc12b07327d5bdb104b90cc3e165ca22d87c",
+      "extracted_definitions": [
+        "identifier",
+        "token",
+        "keys",
+        "options",
+        "clauses",
+        "fields"
+      ]
+    },
+    "frozen/operator_flow_alias_trial.py": {
+      "source_sha256": "f1a25f8750d303a2ef209991a96f6341b584b1cfa5943baee86a9906d42cba79",
+      "file_sha256": "6934a06d99075e30d1fa913375814ce27f3dcb9f8b997cc6f7825818c4946c21",
+      "extracted_definitions": [
+        "rewrite"
+      ]
+    },
+    "frozen/literal_serialization_trial.py": {
+      "source_sha256": "aca32f655eecaaf3133be1585fc14715328ef979e162dc8664341ddb99259080",
+      "file_sha256": "acc656aab5e5da680b4d6f951e8b923ba9fd39ccf2dc552b2a5e9b90dd40be87",
+      "extracted_definitions": [
+        "candidate",
+        "quote_state",
+        "serialize"
+      ]
+    },
+    "frozen/entity_anchor_screen.py": {
+      "source_sha256": "2d52c5e9289a7da8dd7e61a553b146e3fff3a806269b2bc7a5b357ae3c6edc4a",
+      "file_sha256": "a59448dae91c9ac492fd41ba36a37da3dfdb2b06c5c2b08810ae5020ea1e7bf7",
+      "extracted_definitions": [
+        "word",
+        "lit",
+        "predicates",
+        "contains",
+        "inspect"
+      ]
+    },
+    "frozen/public_identity_binding_trial.py": {
+      "source_sha256": "79ddaf858908b6ed73abf64a8445eb96e643e698cc59264c1d2f3d74a1e9110a",
+      "file_sha256": "d1391540f296e2e6d356c143a6671384f2591fb5bf7d4a7dc34246895159d27b",
+      "extracted_definitions": [
+        "bind"
+      ]
+    },
+    "frozen/public_identity_binding_v2.py": {
+      "source_sha256": "4c85e45e3aa0f92431c048cb28188e99d36c2fbe1c7a3c19ad4246af91aa0133",
+      "file_sha256": "b27075c3464280c98e07baf2bea3d58059893f7a3c4df27fc7bef03cdcc7ab4d",
+      "extracted_definitions": [
+        "peer",
+        "bind"
+      ]
+    },
+    "frozen/cards.json": {
+      "source_sha256": "a61dba242f19495237395a1bf087932b2ddf7b59f24f625b356fa493f57b617d",
+      "file_sha256": "f6d31f600b379823fbc9135c6e171a14121d513149e490633fa3062cf303319c",
+      "normalization": "ASCII JSON; all five judgments and original fields retained"
+    },
+    "frozen/graph_rules.py": {
+      "source_sha256": "3da129731047449c5ca5b3f93c6c5dd28bf923078f928c04cad1cb81548c2574",
+      "file_sha256": "8e2121f023f126f8825b2283522d256655ca7159b4658a8cc8a73e7359736d90",
+      "extracted_definitions": [
+        "build",
+        "terms",
+        "STOP",
+        "catalog",
+        "select",
+        "decode",
+        "safe_query",
+        "tokens",
+        "ident",
+        "transform",
+        "inspect",
+        "name",
+        "node",
+        "edge",
+        "bridge_re",
+        "connected",
+        "validate",
+        "options"
+      ],
+      "source_name": "method.py"
+    }
+  },
+  "control_sources": {
+    "generation.py": "57a940c75b762e3f26243c272e077cc440d982e70e2146cbdadae0118c13766a",
+    "generate_full.py": "55f2b456952e17027a6b5e74dd5f67413dfb1df91b3156f3ead2cdd03ca1a81b",
+    "run_pairs.py": "93615a7c2f4f34cf0b4453cf92ee65af79d72d3baf0165454226f9dd90919b65",
+    "prompts.json": "e7d4040235868799d35431d3db9940ffc6a66a054f6dac4f6fd89f97681865f9"
+  }
+}

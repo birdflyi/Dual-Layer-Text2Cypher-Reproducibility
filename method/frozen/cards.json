@@ -1,0 +1,112 @@
+{
+  "d420e12a11802bd849b11f3d13074378bf8371d37f7e5c75ff7b620827f65db9": {
+    "card": {
+      "start": "Person",
+      "relation": "FAMILY_REL",
+      "end": "Person",
+      "forward": "that has a family relation with",
+      "reverse": "that is in a family relation with"
+    },
+    "votes": [
+      {
+        "verdict": "symmetric",
+        "quote": "that has a family relation with",
+        "reason": "The forward and reverse descriptions are semantically equivalent: 'has a family relation with' and 'is in a family relation with' both express the same symmetric family-relation predicate, so if A has a family relation with B, then B has a family relation with A."
+      },
+      {
+        "verdict": "symmetric",
+        "quote": "that has a family relation with",
+        "reason": "The predicate 'has a family relation with' expresses a mutual kinship/relationship between two persons; if A has a family relation with B, then by the meaning of 'family relation' B has a family relation with A. The reverse phrasing 'is in a family relation with' is just a grammatical variant of the same symmetric relationship, so swapping actors preserves the relationship."
+      }
+    ],
+    "allows_either": true
+  },
+  "86a3b3d8deb008c7673feea32d0795370958897b8e8beebb6070afb3ec985c89": {
+    "card": {
+      "start": "Person",
+      "relation": "KNOWS",
+      "end": "Person",
+      "forward": "who knows",
+      "reverse": "who is known by"
+    },
+    "votes": [
+      {
+        "verdict": "asymmetric",
+        "quote": "who knows",
+        "reason": "The forward predicate is 'KNOWS' ('who knows'), and the reverse description is 'who is known by'. Knowing someone does not entail that they know you in return, so the same relation does not hold symmetrically from B to A."
+      },
+      {
+        "verdict": "asymmetric",
+        "quote": "who knows",
+        "reason": "KNOWS is a directed personal relationship: A knowing B does not entail B knowing A (knowledge can be one-sided), so the forward predicate can hold A\u2192B while failing B\u2192A. The reverse label 'who is known by' merely expresses the inverse edge, not that the relationship is mutual."
+      }
+    ],
+    "allows_either": false
+  },
+  "562d87e90121ffcb07605f8ced885d459a11efeaa14cea8a6bf5ca4725420f2a": {
+    "card": {
+      "start": "Person",
+      "relation": "KNOWS_LW",
+      "end": "Person",
+      "forward": "that lives with",
+      "reverse": "who lives with"
+    },
+    "votes": [
+      {
+        "verdict": "symmetric",
+        "quote": "that lives with",
+        "reason": "The forward predicate 'lives with' expresses cohabitation, which is semantically interchangeable: if A lives with B, then B lives with A. The reverse wording 'who lives with' preserves the same predicate meaning, so the relation is symmetric."
+      },
+      {
+        "verdict": "symmetric",
+        "quote": "that lives with",
+        "reason": "The predicate 'lives with' describes a cohabitation relationship that is inherently mutual: if A lives with B, then B lives with A in the same sense. The reverse phrasing 'who lives with' expresses the identical relationship from the other actor's perspective, so swapping actors preserves the relationship by meaning."
+      }
+    ],
+    "allows_either": true
+  },
+  "808e30b996fb84e537ae13834ef7e61ba587083cdb2c92dd2418e8527844ce40": {
+    "card": {
+      "start": "Person",
+      "relation": "KNOWS_PHONE",
+      "end": "Person",
+      "forward": "knows the phone of",
+      "reverse": "whose phone number is known by"
+    },
+    "votes": [
+      {
+        "verdict": "asymmetric",
+        "quote": "knows the phone of",
+        "reason": "Knowing someone's phone number does not entail that they know yours; the forward relation is directed and not semantically interchangeable with its reverse."
+      },
+      {
+        "verdict": "asymmetric",
+        "quote": "knows the phone of",
+        "reason": "Knowing someone's phone number does not imply that they know yours; the relationship is directional and swapping actors changes the meaning, so the forward predicate can hold from A to B while failing from B to A."
+      }
+    ],
+    "allows_either": false
+  },
+  "e7cf35bfaaed12dd87b9a66345c26cef7ab809606e3ed9cb2a714e5289d852ba": {
+    "card": {
+      "start": "Person",
+      "relation": "KNOWS_SN",
+      "end": "Person",
+      "forward": "that is friends with",
+      "reverse": "who is friends of"
+    },
+    "votes": [
+      {
+        "verdict": "symmetric",
+        "quote": "that is friends with",
+        "reason": "Friendship is semantically mutual: if A is friends with B, then B is friends with A, and the reverse description 'who is friends of' expresses the same relation, so the forward predicate holds interchangeably."
+      },
+      {
+        "verdict": "symmetric",
+        "quote": "that is friends with",
+        "reason": "Friendship is a mutual relationship: if A is friends with B, then B is friends with A by the same meaning. The reverse phrasing 'who is friends of' expresses the same mutual friendship relation, so swapping actors preserves the relationship."
+      }
+    ],
+    "allows_either": true
+  }
+}

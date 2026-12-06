@@ -1,0 +1,325 @@
+{
+  "benchmarks": [
+    "CypherBench",
+    "Text2GQL",
+    "MindTheQuery",
+    "ZOGRASCOPE",
+    "OSDB-STKG"
+  ],
+  "denominators": [
+    2328,
+    3783,
+    2410,
+    3350,
+    3500
+  ],
+  "correct": {
+    "ri": [
+      1586,
+      1226,
+      1595,
+      91,
+      16
+    ],
+    "filter": [
+      1065,
+      1282,
+      1722,
+      681,
+      2222
+    ],
+    "direct": [
+      1808,
+      1433,
+      1958,
+      956,
+      1555
+    ],
+    "enhanced_direct": [
+      1816,
+      1446,
+      1963,
+      964,
+      1567
+    ],
+    "ours": [
+      1951,
+      1497,
+      1978,
+      1045,
+      2330
+    ],
+    "dynamic": [
+      1963,
+      1386,
+      1886,
+      782,
+      2213
+    ],
+    "ours_five": [
+      2041,
+      1410,
+      1900,
+      858,
+      2288
+    ],
+    "direct_fb": [
+      1810,
+      1433,
+      1959,
+      956,
+      1816
+    ],
+    "ours_fb": [
+      1956,
+      1497,
+      1980,
+      1048,
+      2403
+    ],
+    "adaptive": [
+      1849,
+      1557,
+      1920,
+      1127,
+      2189
+    ],
+    "ours_adaptive": [
+      1938,
+      1567,
+      1899,
+      1245,
+      2364
+    ],
+    "no_notes_pure": [
+      1964,
+      1468,
+      1958,
+      910,
+      2217
+    ],
+    "no_notes": [
+      1969,
+      1487,
+      1974,
+      1050,
+      2223
+    ],
+    "pure": [
+      1948,
+      1484,
+      1968,
+      894,
+      2328
+    ]
+  },
+  "cost": {
+    "ours": {
+      "correct": 8801,
+      "n": 15371,
+      "physical_calls": 31474,
+      "observed_tokens": 177386863,
+      "missing_usage": 2,
+      "pareto_on_observed_totals": true
+    },
+    "enhanced_direct": {
+      "correct": 7756,
+      "n": 15371,
+      "physical_calls": 16267,
+      "observed_tokens": 103021869,
+      "missing_usage": 1,
+      "pareto_on_observed_totals": false
+    },
+    "direct": {
+      "correct": 7710,
+      "n": 15371,
+      "physical_calls": 16266,
+      "observed_tokens": 103016534,
+      "missing_usage": 0,
+      "pareto_on_observed_totals": false
+    },
+    "direct_fb": {
+      "correct": 7974,
+      "n": 15371,
+      "physical_calls": 17668,
+      "observed_tokens": 127725171,
+      "missing_usage": 0,
+      "pareto_on_observed_totals": false
+    },
+    "ours_fb": {
+      "correct": 8884,
+      "n": 15371,
+      "physical_calls": 31689,
+      "observed_tokens": 181258170,
+      "missing_usage": 2,
+      "pareto_on_observed_totals": true
+    },
+    "ours_five": {
+      "correct": 8497,
+      "n": 15371,
+      "physical_calls": 31475,
+      "observed_tokens": 170484077,
+      "missing_usage": 1109,
+      "pareto_on_observed_totals": true
+    },
+    "dynamic": {
+      "correct": 8230,
+      "n": 15371,
+      "physical_calls": 16235,
+      "observed_tokens": 97203202,
+      "missing_usage": 1011,
+      "pareto_on_observed_totals": true
+    },
+    "filter": {
+      "correct": 6972,
+      "n": 15371,
+      "physical_calls": 16076,
+      "observed_tokens": 93212492,
+      "missing_usage": 134,
+      "pareto_on_observed_totals": true
+    },
+    "adaptive": {
+      "correct": 8642,
+      "n": 15371,
+      "physical_calls": 21490,
+      "observed_tokens": 185143590,
+      "missing_usage": 0,
+      "pareto_on_observed_totals": false
+    },
+    "ours_adaptive": {
+      "correct": 9013,
+      "n": 15371,
+      "physical_calls": 35870,
+      "observed_tokens": 229281791,
+      "missing_usage": 0,
+      "pareto_on_observed_totals": true
+    }
+  },
+  "graph_interval_endpoints": [
+    [
+      [
+        "4.35",
+        "7.06"
+      ],
+      [
+        "2.02",
+        "4.63"
+      ],
+      [
+        "4.61",
+        "7.56"
+      ],
+      [
+        "1.14",
+        "8.40"
+      ]
+    ],
+    [
+      [
+        "0.00",
+        "2.76"
+      ],
+      [
+        "-0.27",
+        "1.53"
+      ],
+      [
+        "0.44",
+        "3.04"
+      ],
+      [
+        "-1.43",
+        "2.07"
+      ]
+    ],
+    [
+      [
+        "-1.67",
+        "3.42"
+      ],
+      [
+        "-0.77",
+        "1.82"
+      ],
+      [
+        "-1.67",
+        "4.06"
+      ],
+      [
+        "-1.46",
+        "-0.43"
+      ]
+    ],
+    [
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      [
+        "19.76",
+        "23.87"
+      ],
+      [
+        "0.98",
+        "3.34"
+      ],
+      [
+        "14.89",
+        "18.62"
+      ],
+      [
+        "3.47",
+        "6.69"
+      ]
+    ]
+  ],
+  "qwen": {
+    "ALL": {
+      "direct": 222,
+      "enhanced_direct": 240,
+      "no_notes": 269,
+      "pure": 255,
+      "ours": 269
+    },
+    "CypherBench": {
+      "direct": 66,
+      "enhanced_direct": 67,
+      "no_notes": 70,
+      "pure": 67,
+      "ours": 69
+    },
+    "MindTheQuery": {
+      "direct": 64,
+      "enhanced_direct": 79,
+      "no_notes": 78,
+      "pure": 74,
+      "ours": 78
+    },
+    "OSDB-STKG": {
+      "direct": 40,
+      "enhanced_direct": 40,
+      "no_notes": 61,
+      "pure": 63,
+      "ours": 63
+    },
+    "Text2GQL": {
+      "direct": 33,
+      "enhanced_direct": 35,
+      "no_notes": 37,
+      "pure": 36,
+      "ours": 37
+    },
+    "ZOGRASCOPE": {
+      "direct": 19,
+      "enhanced_direct": 19,
+      "no_notes": 23,
+      "pure": 15,
+      "ours": 22
+    }
+  },
+  "one_time_schema_calls": 10,
+  "one_time_schema_tokens": 2131,
+  "qwen_stage2_truncations": 3
+}

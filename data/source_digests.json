@@ -1,0 +1,22 @@
+{
+  "main terminal grades and supplementary generation costs": "1f467d1a3f9557531aa2e02acb89a490c87f8d07691e4fea5bbbb1a7600dbcd0",
+  "matched adaptive outcomes": "6faa16c942bcc220a50ce968c842ae962b76d9e0faf91266b95e52dcd2ab1280",
+  "question-level cost traces and MTQ turns": "4080cc66efbb98ac035c4d742952b961a5faebe1a37a10f0c67db6c0377c2616",
+  "reused inference costs": "94abdc38ff13e3b956f9cd776afb299d70890c1304853d109c91b8ab61a7598a",
+  "rule applications and other inference costs": "ddbed4e3b911768eb3cc4972ae4a20d6db4c0db887b3b422e2e85c5944197d32",
+  "public task mapping for four benchmarks": "3dbb246c5fc9c6b2cfe9846dbfa989501564d330eaa6a452255ae6095f1404cd",
+  "public task mapping for ZOGRASCOPE": "134c141bc30a7d69b118bcf44440a0f316402bc12b4677ff3bb7426b5f9e63ae",
+  "Cypher-RI comparison ledger (four benchmarks)": "e0f77a1d5f065484ee656aa0b9257de61889b254b95a0a8579f27f8d722dda50",
+  "OSDB seven historical methods": "0c816cd1fdfbcc8a55f83dd005fa4a93e33fb68d8887b518a51950c071d24abd",
+  "OSDB candidate bands": "1b48a1346d7c83b1572fcb6213b4dfbcbf017ce568b477fb62b0e32f0929d3cd",
+  "OSDB selected positions": "d7f4be5332930e0e522056c80119e9f684e32a9a6fb8f27c232733c85f11c8af",
+  "ZOGRASCOPE official split join": "91ffbd3f7b35a021cfdd265f568ac2215279facc49791b426a0e307a0337ba44",
+  "audited error classifications": "30ca26f2f770c22182d760cee975f997f1f51b17b9cccdc3e8e551ff01653bf1",
+  "audited wrong-answer differences": "0a5730e5abbeccf6230f3cf0c173e16036e5519efc945f2d2ad1d9905fb89c58",
+  "paired OSDB discordance labels": "44842970f7d256cadaff7bf0485af98f6dfcb2a693227a0a9c53e235c03e5aab",
+  "Qwen final grades": "aa12e0b90ce0abc86df31880a28028c9a1fd8f213c5c11da4274ef197a8d74b6",
+  "Qwen stage-two receipt archive": "de7389a4b07931f0cc44d90c843a348564f97f0d30e18cdba8f26e6ca3a0e5fd",
+  "Qwen original contract audit": "aa30ac23c4b5332d92cb2533e56cb48ccf8f2f4bbf1b8e48cf837c90e8b69429",
+  "published accuracy checkpoints": "fbfae4bc83c105f4f069ae0201bc44814fc8d831a89768495fbe06343ae11a1d",
+  "published cost checkpoints": "9c06bfe8b49e47a56aa2f504c19c21c0865cc32c23e63fd1329b5d48ef3968bd"
+}
