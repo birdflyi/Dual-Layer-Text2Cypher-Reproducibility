@@ -45,6 +45,21 @@ The zero-feedback method example can be exercised with `python -B method/smoke.p
 3. **Keep the intended variable fixed.** To measure a deterministic check, fork the *same extracted draft*. To measure the note path, retain the question, public schema, second-stage template and decoding settings, and pass an empty notes object in the NoNotes arm. This comparison includes an extra call and fresh query generation. Match the physical query service per item across each paired comparison. Even at temperature zero, a serving revision or changed routing can change the outputs.
 4. **Compare against the right graph and result shape.** Match the question ID, graph snapshot and schema before executing. Use the target engine and dialect (TuGraph 4.5.2 for Text2GQL in this study). Follow the frozen column, multiplicity and ordering policy. For entity-valued outputs in MindTheQuery and ZOGRASCOPE, compare predicted and reference results within the same database session. Turning nodes into display names or deduplicating every result can change a grade. Count every eligible question once, including comparable wrong answers and cases with no comparable answer. Cypher-RI uses its author-specified checkpoint and 4,192-token context under a separate protocol. [Acquisition routes and method settings](README.md)
 
+## Repeat a transfer comparison
+
+Use the frozen panel IDs for every arm. Create the question, schema and retrieval inputs from the public sources. In the zero-feedback experiment, a note-free query uses the same second-stage template with an empty notes object. Apply the same available checks, comparison policy and fixed denominator. See the [source-to-result index](EVIDENCE_MAP.md) for the three paired secondary backbones.
+
+| Backbone and arm | Note request | Query request |
+| --- | --- | --- |
+| DeepSeek primary | Explicitly disable thinking, limit 1,100 | Leave provider reasoning enabled at the verified default, limit 8,192 |
+| Qwen3.8-27B transfer | Send `chat_template_kwargs.enable_thinking=false`, limit 1,100 | Use the provider default, limit 8,192. Omit `reasoning_effort` on both stages |
+| GLM-5.3-Flash A | Set `thinking.type=enabled` and `reasoning_effort=low`, limit 1,100 | Omit thinking and effort settings, limit 8,192 |
+| GLM-5.3-Flash B | Omit thinking and effort settings, limit 8,192 | Same query settings as A |
+
+Use temperature 0 and top-p 1 for these comparisons. Provider defaults can change between builds. Record the exact request fields, stage, finish reason and returned usage. Preserve the original content before decoding. Count completion tokens once, including any reasoning tokens already reported inside them. A missing reasoning breakdown is unknown.
+
+Compare strict admission with the single supported wrapper adaptation on the same responses. Where specified, the fail-open policy uses the saved note-free answer for that item when no admissible note is available. That answer still receives its actual evaluation grade. For the GLM B comparison, reasoning effort and the output limit changed together. Figure 6 replays thresholds on observed lengths and saved answers. A prospective early-stop policy would require separate measurements.
+
 ## Make a fresh run recoverable
 
 Before sending a request, write a durable record keyed by item, arm, stage, turn and physical attempt. Record the graph/snapshot, model and serving revision if known, request digest and paired route. Save the reply and its finish/usage metadata before queuing the extracted query for CPU execution. Save the query as generated and as actually issued, the execution status and the comparison outcome. Use paths relative to a persistent project directory so a replacement worker can resume at the first missing step. An attempt recorded as sent without a confirmed response still draws on the frozen send budget. This preserves the distinction between a model cutoff, a valid zero-row result and an interrupted job when the original machine is gone.

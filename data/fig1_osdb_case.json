@@ -1,0 +1,43 @@
+{
+  "id": "osdb-endpoint:68d9fdf648c644229de79abcf3335198fe95e97cff41252d26b9d0b9e1a2062e",
+  "question_sha256": "7dd43bd46dd524ec0d5893cd589e7202657b2f7b83c63e806ec79dbb0b26d63b",
+  "paraphrase": "For each pull request, summarize references from other pull requests strictly before its first merge.",
+  "role_excerpts": [
+    "tar_entity_id = referenced PR",
+    "src_entity_id = merged PR"
+  ],
+  "reference": {
+    "row_count": 21,
+    "result_sha256": "2da2831623fa07eb76081f72e0ecd64bf6b9125566458879c57e3b5c2414a962"
+  },
+  "without_note": {
+    "query_excerpts": [
+      "MATCH (m:OSDBRawRecord)",
+      "WITH m.tar_entity_id AS target_pr,",
+      "min(m.event_time) AS earliest_merge_time",
+      "MATCH (r:OSDBRawRecord)",
+      "AND r.tar_entity_id = target_pr",
+      "AND r.event_time < earliest_merge_time"
+    ],
+    "issued_query_sha256": "142abcb4677d4158ea7cb6e5ed25e26c06aaa3e03110738b2545ad035f287ee1",
+    "grade": "W",
+    "postprocessing_edits": 0,
+    "row_count": 0,
+    "result_sha256": "63df87e6cc4e8fa9809bb0987cd008ae4fe14fc56c672cb9ecb0f5725be613d5"
+  },
+  "with_note": {
+    "query_excerpts": [
+      "MATCH (m:OSDBRawRecord)",
+      "WITH m.src_entity_id AS target_pr,",
+      "min(m.event_time) AS earliest_merge_time",
+      "MATCH (r:OSDBRawRecord)",
+      "AND r.tar_entity_id = target_pr",
+      "AND r.event_time < earliest_merge_time"
+    ],
+    "issued_query_sha256": "731dc01c160fd63aef0dd127ad22f74f0ecff0c9c1cc703c82ba7a1b08476ff0",
+    "grade": "C",
+    "postprocessing_edits": 0,
+    "row_count": 21,
+    "result_sha256": "2da2831623fa07eb76081f72e0ecd64bf6b9125566458879c57e3b5c2414a962"
+  }
+}

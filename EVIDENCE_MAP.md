@@ -1,0 +1,56 @@
+# Paper evidence and reproduction boundaries
+
+The identifiers in parentheses refer to the **v3.3** manuscript. Use the topic to match later layouts. Accuracy, cost and failure modes answer different questions: whether a result was correct, what resources generated it, and what the frozen observations allow an auditor to localize. None of these requires a running inference service to check the reported numbers.
+
+## Reproduce a finding
+
+In the OSDB-STKG Cypher-RI ledger, N combines incorrect and undelivered answers because the historical record retained one correctness bit. This distinction is preserved in the exported data.
+
+From the extracted archive root, run `python -I -S -B reproduce.py --output results.json`. A reference result is 8,801/15,371 for the zero-feedback checked dual layer and 9,013/15,371 with shared hints and up to two repairs. Micro accuracy pools eligible questions; macro accuracy averages five benchmark percentages equally. **C** is correct, **W** is a comparable wrong result, and **M** is an undelivered or uncomparable answer. Both W and M stay in the denominator. A successful empty result can be C or W. The separate [data dictionary](DATA.md) defines grade, cost and trajectory fields.
+
+For the updated analyses, run both commands from the same directory. They read the frozen per-item observations and write machine-readable summaries.
+
+```sh
+python -I -S -B scripts/replay_paired_findings.py --output paired.json
+python -I -S -B scripts/replay_transfer.py --output transfer.json
+```
+
+| Topic in the paper | Input or executable check | What the reader can establish |
+|---|---|---|
+| Layer interface and checks (Table 1) | [Frozen method and synthetic smoke test](method/README.md), [prompt templates](data/prompt_templates.json) | Inspect the optional semantic aspects, slot interpretation and deterministic operators. The guidance permits flexible JSON. The smoke test exercises operator behavior on supplied drafts. |
+| Benchmark cohort (Table 2) | [Item identities and grades](data/items.jsonl.gz), [upstream acquisition](#recover-the-benchmark-inputs) | Count eligible items and distinct benchmark/graph pairs. The distribution is 15,371 items on 713 graphs or repository snapshots. Domain and query-challenge labels describe the workloads. |
+| Accuracy under matched resources (Table 3) | `results.json → accuracy, paired_changes` | Reproduce eleven rows across five benchmarks. Ten use the shared DeepSeek backbone. Cypher-RI uses independent author weights and its 4,192-token protocol. Compare within example, hint and feedback tiers. A win count across cells measures the direction of observed changes. |
+| Contribution of prompt, note and checks (Table 4) | `accuracy, paired_changes, rule_attribution`; [paired-results script](scripts/replay_paired_findings.py) | The single-stage generation contract gained 807 net correct answers. Adding a note to the checked contract gained 98 net (686 rescued, 588 lost). Checks on the identical note-free and note-conditioned drafts rescued 186 and 179 respectively, each with zero **observed** regressions. The two fixed-draft contrasts use different draft sets. A rule firing can overlap another rule. |
+| Failure modes, stage localization and feedback (Table 5) | `error_sample, feedback`; [coded failures](data/errors.jsonl.gz), [MindTheQuery turn grades](data/feedback.jsonl.gz), [paired-results script](scripts/replay_paired_findings.py) | Reconstruct the stratified audit (40 per benchmark) and turn-to-turn outcomes. Stage labels are human judgments on sampled failures. On MindTheQuery, distinguish correct empty drafts from truncated repairs and actual repair turns from inherited final grades. |
+| Inference cost (Table 6) | `cost, sealed_summary_only`; [per-item usage](data/cost.jsonl.gz) | Count physical calls, recorded tokens and median per-item tokens. Completion usage includes reported reasoning. Missing usage makes a token total a lower bound. Separately reported one-time schema preparation is an aggregate checkpoint. |
+| Strata, generalization splits and intervals (Table 7) | `historical_strata, subsets, graph_bootstrap, documented_zog_development`; [stratification votes](data/historical_votes.jsonl.gz) | Reproduce official ZOGRASCOPE splits and OSDB's frozen vote bands. Graph-cluster intervals resample graphs, which gives no cross-graph generalization estimate for single-graph ZOGRASCOPE. Documented development exposure is a lower bound. |
+| Cross-family accuracy and stage costs (Table 8) | [Transfer replay](scripts/replay_transfer.py), [original Qwen4 panel IDs and grades](data/qwen.jsonl.gz) | Compare three additional backbones on the same 500 items. Separate original strict admission, wrapper normalization, fallback to the existing note-free answer, and a new measured generation policy. Admission and database correctness have different denominators. |
+| Interface, budget and repair recommendations (Table 9) | [Transfer replay](scripts/replay_transfer.py), `results.json → feedback, cost`, [reproduction notes](REPRODUCTION_NOTES.md) | Regenerate measured counts and inspect which quantities were recorded. The GLM threshold comparison reuses saved grades and observed Layer-1 lengths; it estimates answer changes under routing. A threshold-replay point supplies no measured latency or cost for a deployed policy. The recommendations are the authors' synthesis. |
+| Related-work positioning (Table 10) | [Coded matrix, legend and ten primary sources](TABLE10_SOURCES.md) | Inspect each editorial coverage judgment and the meaning of its axis. No model or database is involved. |
+
+Rendering commands for all six figures are collected in the [figure guide](FIGURE_REPLAY.md). The table below identifies the observations behind each plot.
+
+| Figure topic | Evidence and interpretation |
+|---|---|
+| Entity role across two record types (Figure 1) | [Running-example source](scripts/make_fig1_running_example.py). The selected OSDB case returns 21 expected rows with a note and zero without. The join must use the same PR in both events. The case illustrates a possible mechanism; the corpus-wide frequency is a separate estimate. |
+| Stage architecture and diagnosis (Figure 2) | [Method contract](method/README.md) and `error_sample`. Both generation stages receive the original question and public schema. Frozen answers enter evaluation and retrospective diagnosis. Only the printed audit counts are empirical. |
+| Paired gains and losses (Figure 3) | `paired_changes` for the component contrasts in Table 4. Count C-to-non-C and non-C-to-C on the same IDs. The 807 gain belongs to contract replacement. |
+| Cost versus delivered accuracy (Figure 4) | `accuracy, cost`. Plot recorded prompt plus completion usage against pooled accuracy; flag rows with missing usage. An unobserved receipt cannot establish a true zero cost. |
+| OSDB bands and ZOGRASCOPE splits (Figure 5) | `historical_strata, subsets`. Incremental note gains on OSDB are 10, 22 and 75 in easy, middle and hard bands. On ZOGRASCOPE distinguish Ours vs. checked Direct from Ours vs. checked NoNotes. |
+| Cross-family changes and threshold replay (Figure 6) | [Boundary-figure source](scripts/make_fig6_boundary.py) and [transfer replay](scripts/replay_transfer.py). The left panel compares observed outcomes; the right panel switches between two stored answers using the saved GLM first-stage output length. |
+
+The diagram of the entity role in Figure 1 uses a [reduced case record](data/fig1_osdb_case.json), including excerpts and recorded row counts. The renderer also accepts the v1.0.0 questions ZIP to check the source question. Rendering this case does not re-execute either query. For Figure 6, [Qwen3.8](data/qwen38_27b.jsonl.gz) and [GLM](data/glm_flash.jsonl.gz) supplement the pre-existing Qwen4 ledger. When auditing format and length claims, distinguish what each service recorded: an observed zero-length-truncation count does not independently measure every form of JSON wrapper drift.
+
+## Recover the benchmark inputs
+
+Each source has its own distribution and terms. The released observations contain identifiers, hashes, grades, costs and selected study-coded descriptors. To find or validate the source record, follow the appropriate locator below. For licenses of upstream material and the five adapted direction-card pairs, see [third-party notices](THIRD_PARTY_NOTICES.md).
+
+| Benchmark | Eligible / graphs | Acquisition and fresh execution |
+|---|---:|---|
+| CypherBench | 2,328 / 7 | Get the pinned author test set and the seven matching Neo4j graphs. Join by graph, native ID and question hash. The dataset card and code declare Apache-2.0; Wikidata credits its structured data under CC0. [Download and check](CB_T2GQL_LOCATORS.md) |
+| Text2GQL | 3,783 / 6 | Use the specified six Cypher test arrays from the authors' zip and the corresponding native TuGraph databases/driver. The Apache-2.0 generator and the separately distributed benchmark archive have different redistribution evidence. [Download and check](CB_T2GQL_LOCATORS.md) |
+| MindTheQuery | 2,410 / 3 | Obtain the three original Neo4j graph dumps and author questions. Check native file, zero-based row and question hash. Code and dataset card declare Apache-2.0; graph sources have separate terms. [Pinned locators and graph downloads](UPSTREAM_LOCATORS.md) |
+| ZOGRASCOPE | 3,350 / 1 | Follow official test files, item ID, template and split on the POLE graph. The benchmark carries CC BY 4.0; obtain the graph from its own distribution. [Pinned locators and downloads](UPSTREAM_LOCATORS.md) |
+| OSDB-STKG | 3,500 / 696 | Obtain the frozen v1.0.0 questions and scoring package (benchmark data CC BY 4.0), build the 2023 snapshots, and use the separately pinned matched-result verifier. Freeze the original difficulty votes during this check. [Dataset release](https://github.com/birdflyi/OSDB-STKG-Challenge-3500/releases/tag/v1.0.0) · [Matched results](https://github.com/birdflyi/OSDB-STKG-Challenge-3500/tree/02fe5ba59764fcaad5d6b2ab15bb18028bab01d8/evaluation/star-2026-12-05) |
+
+**Three distinct checks.** (1) Offline aggregation starts with the publicly distributed C/W/M observations. It needs Python and the package, with no model service or database. (2) Source verification resolves public upstream IDs, question hashes and graph/split labels. This verifies the cohort used for scoring. (3) An independent end-to-end run needs the licensed upstream inputs, graph engines and matching snapshots, reference evaluator, the relevant model build or provider, the frozen settings, and model-serving resources or an authorized API. Database execution can run on CPU. The raw third-party query/answer traffic, complete reference executors for all five banks, and model-server images are outside this package. Exact regenerated model outputs can vary. For deployment details, comparator caveats, missing usage and the tested thinking defaults, see [the reproduction notes](REPRODUCTION_NOTES.md).

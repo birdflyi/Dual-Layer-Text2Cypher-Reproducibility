@@ -1,6 +1,6 @@
 # Execution accuracy and resource use for Text-to-Cypher
 
-**Artifact version 1.0.0.** [Permanent record at Software Heritage](https://archive.softwareheritage.org/swh:1:rev:9748ebafdf568d52be67a061a9ca92b8da35f2a6/) · [Download the immutable GitHub release](https://github.com/birdflyi/Dual-Layer-Text2Cypher-Reproducibility/releases/tag/v1.0.0). The files under the release tag are the archived study artifact. This landing page adds the permanent identifier assigned after deposit.
+**Artifact v2.0.0 | Paper v3.3.** Use this release to verify accuracy attribution, inference cost and failure modes across five benchmarks. It includes the primary 15,371-question evaluation and three additional backbones evaluated on the same 500 questions. The primary and transfer evaluations cover three model families in total. [Versioned download](https://github.com/birdflyi/Dual-Layer-Text2Cypher-Reproducibility/releases/tag/v2.0.0) · [Paper-to-evidence map](EVIDENCE_MAP.md) · [Earlier v1.0.0 archive](https://archive.softwareheritage.org/swh:1:rev:9748ebafdf568d52be67a061a9ca92b8da35f2a6/)
 
 This artifact reproduces the numerical results for 15,371 questions across five benchmarks. It contains item-level outcomes, graph and split keys, historical difficulty votes, recorded inference usage, coded audit observations, and locators into the public inputs. It also includes the study's zero-feedback system prompts and an executable method example. The offline analysis needs only Python 3.9 or later and its standard library.
 
@@ -8,13 +8,15 @@ Start with the [reproduction notes](REPRODUCTION_NOTES.md) for the expected outp
 
 ## Run from the extracted folder
 
-The offline report retains the five-table numbering of the full study. In the main paper, Table 1 compares accuracy, Table 2 gives the six configurations, Table 3 shows MindTheQuery repair trajectories, and Table 4 gives selected split and transfer results. Figures 1, 2 and 3 show the architecture, paired changes and recorded costs. Supplement Tables S1 through S4 give the detailed ablation, diagnosis, cost and transfer results. Figure S1 repeats the paired changes.
+The first command rebuilds the five-benchmark results. The next two reconstruct the paired comparisons and the cross-family evaluation. Output keys from the original release remain stable. Use the evidence map to find the corresponding v3.3 table or figure.
 
 ```sh
 python -I -S -B reproduce.py --output results.json
+python -I -S -B scripts/replay_paired_findings.py --output paired.json
+python -I -S -B scripts/replay_transfer.py --output transfer.json
 ```
 
-Expect a printed accuracy table and a JSON report. The program checks SHA-256 file digests, joins datasets by item ID, verifies the published integer numerators, recovers the sampled panels, and checks the rounded graph-bootstrap interval endpoints. A complete run needs neither network access, model weights, nor a running database. The output path can be outside the extracted folder. See [the field and result index](DATA.md) for the JSON keys corresponding to each table.
+Expect a printed accuracy table and three JSON reports. The scripts check the file digests, join datasets by item ID, and verify the integer numerators, panel membership and graph-bootstrap summaries. All three numerical replays run offline. You can write their outputs outside the extracted folder. To redraw the six paper figures, install Matplotlib and follow the figure guide. [Field and result index](DATA.md) · [Figure commands](FIGURE_REPLAY.md)
 
 Run the method example separately to inspect its requests and observe a query correction on a synthetic graph. Details and its supported checks are in [the method guide](method/README.md).
 
@@ -22,11 +24,19 @@ Run the method example separately to inspect its requests and observe a query co
 python -B method/smoke.py --show
 ```
 
+## Following a claim through the pipeline
+
+An **entity role** identifies what an entity does in the question. The same pull request, for example, can occupy the target field of a reference event and the source field of a merge event. The optional intent note records roles and constraints. The query-generation contract determines how the model sees those inputs. The deterministic checks operate on the resulting draft before execution. Figure 1 follows those bindings on a real OSDB question.
+
+Across 15,371 questions, switching from Direct to the single-stage query contract gained 807 correct answers. Checking those same note-free drafts gained 186, with zero observed regressions. Adding a note to the checked pipeline gained a further 98 on balance, with 686 gains and 588 regressions. The same-draft checks on the note-conditioned arm separately gained 179 with zero observed regressions. The two check comparisons use different sets of drafts. Each regression count refers to a previously correct answer becoming wrong or undelivered on this cohort.
+
+For stage-specific costs, use reported token counts and their coverage. For failure modes, keep an admitted note, a successfully delivered answer and a correct answer distinct. The GLM length-threshold analysis selects between saved outcomes offline. Its token accounting covers the recorded stage and cannot establish prospective latency or billing savings.
+
 ## What a result means
 
 A correct delivered answer is C, a comparable wrong answer is W, and an item that ended without a comparable answer is M. Every eligible item contributes once to its denominator. A complete empty result can be correct. For Cypher-RI on OSDB, the locked historical ledger records one correctness bit per item. The export uses C or N there, with N meaning incorrect or undelivered. Combining W, M, and N as failures reproduces execution accuracy. The other four Cypher-RI benchmark columns preserve the three-way terminal grade.
 
-The analysis distinguishes a change of generator or prompt from a replay of deterministic checks on the same draft. Rescue means that only the second member of an ordered pair is correct. Loss means that only the first is correct. Exact two-sided McNemar tests use only discordant items. The intervals in Table 5 resample graph IDs with replacement and pool the chosen graphs' questions. One graph supplies all three ZOGRASCOPE splits. No between-graph interval is available for that benchmark.
+The analysis distinguishes a change of generator or prompt from a replay of deterministic checks on the same draft. Rescue means that only the second member of an ordered pair is correct. Loss means that only the first is correct. Exact two-sided McNemar tests use only discordant items. The graph-bootstrap intervals resample graph IDs with replacement and pool the chosen graphs' questions. One graph supplies all three ZOGRASCOPE splits. No between-graph interval is available for that benchmark.
 
 ## Obtaining upstream inputs
 
@@ -39,7 +49,7 @@ The analysis distinguishes a change of generator or prompt from a replay of dete
 | OSDB-STKG Challenge-3500 v1.0.0 | Download the question, scoring and reference-layer archives from the tagged release. Verify their SHA-256 digests against DATA.md. To rebuild a graph, use the graph construction scripts from the same tag and the 2023 source records. [Challenge-3500 v1.0.0 release](https://github.com/birdflyi/OSDB-STKG-Challenge-3500/releases/tag/v1.0.0) · [2023 source data, v1.0](https://doi.org/10.5281/zenodo.18817348) |
 | Cypher-RI | The weight manifest specifies the authors' [cypher-model revision](https://huggingface.co/Anonymous234/cypher-model/tree/9cddff46203737c647302081145a9dccfc35cd03). Use the 4,192-token setting for the main table. Weight-file checksums are in DATA.md. |
 | Retrieval and Adaptive | The fixed retriever uses [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2). The Adaptive protocol follows the [pinned batch implementation](https://github.com/nf202/Text2Graph/tree/90bad253a40594777015fd49ab2214ededefa1b9) with the evolving example pool disabled. |
-| Main and secondary generators | The main runs used the served DeepSeek-V4.1-Flash-1017 build. The secondary endpoint reported Qwen/Qwen4-35B-A3B. The frozen run records identify served models but supply no portable weight digest for either service. |
+| Main and secondary generators | The main runs used DeepSeek-V4.1-Flash-1017. The matched transfer panel used Qwen4-35B-A3B, Qwen3.8-27B and GLM-5.3-Flash. The records identify the served models and their stage settings. Repeating generation requires access to a compatible service or build. [Transfer protocols and measurements](TRANSFER.md) |
 
 ## Verifying the OSDB column
 
@@ -60,6 +70,6 @@ The public verifier recomputes C/W/M counts and percentages overall and within e
 3. For the main generator, use temperature 0, top-p 1, query reasoning enabled and an 8,192-token query/repair output cap. The separate note call disables reasoning and uses 1,100 tokens. Allow one identical-parameter resend at length truncation per stage. Pin both arms of each comparison to the same model service instance. A repeat run on another service or serving revision can yield different text.
 4. For five-shot evaluation, retrieve the same five ordered examples from the training pool for both arms, exclude the target graph, and resolve ties by item ID. Only query generation sees the examples. The one-feedback arm repairs an eligible execution error once. The Adaptive arms share public schema hints and may repair an eligible error or a complete empty result at most twice. Give each arm its own prior query and observation. Score the protocol's final answer.
 5. Execute read-only queries on the target graph using the benchmark's native engine. Apply the frozen per-item order, column and multiplicity policy. Compare entity-valued predicted and reference results in the same session for Mind the Query and ZOGRASCOPE. Include stopped, rejected and unscorable items. Retain the final observations and attach measured tokens and actual attempts to each configuration.
-6. For the secondary panel, select 100 items per benchmark in proportion to graph membership as implemented in the replay. Apply the same checks. One standard outer Markdown fence was removed after the original reader accepted zero of 500 notes. The follow-up issued 493 second-stage requests and did not resend the three truncations. Seven notes truncated before admission. This is a format-adapted panel.
+6. For the Qwen4 secondary panel, select 100 items per benchmark in proportion to graph membership as implemented in the replay. Apply the same checks. One standard outer Markdown fence was removed after the original reader accepted zero of 500 notes. The follow-up issued 493 second-stage requests and did not resend the three truncations. Seven notes truncated before admission. This is a format-adapted panel.
 
 Table replay starts at the frozen observations. The full database images, licensed texts, row-valued execution receipts, complete model inputs and service builds are outside this package. Recomputing a grade from a newly generated query requires those upstream dependencies and benchmark-specific comparison rules. Diagnoses and audit labels are observations assigned during review; summing them does not independently re-adjudicate the underlying queries. Prompt or rule development had included at least 71 IID, 95 COMP and 114 LEN ZOGRASCOPE items. The split and difficulty analyses describe the observed cohort.

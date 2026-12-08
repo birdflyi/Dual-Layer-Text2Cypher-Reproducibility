@@ -1,5 +1,14 @@
 # Data and result index
 
+The identifiers and report keys in this index retain the original release schema. For the current paper's numbering and commands, use the [v3.3 evidence map](EVIDENCE_MAP.md).
+
+| Additional v2 file | Contents |
+| --- | --- |
+| `data/qwen38_27b.jsonl.gz` | Paired Qwen3.8-27B outcomes and note-admission observations on the 500 frozen panel IDs. |
+| `data/glm_flash.jsonl.gz` | GLM outcomes and stage-level measurements on those same IDs. The transfer script reports observed token usage, truncation and retrospective routing separately. |
+| `data/fig1_osdb_case.json` | Attributed OSDB example with a question paraphrase, entity-role and query excerpts, checksums and result counts. |
+| `TABLE10_SOURCES.md` | Source and coding guide for the qualitative comparison in the paper. |
+
 Every compressed JSON Lines file in data/ has one JSON object per line. Cross-file joins use the stable item identifier id. All identifiers below refer to datasets, graphs, benchmark questions or experimental configurations.
 
 | File | Unit and fields |
@@ -35,7 +44,9 @@ Every compressed JSON Lines file in data/ has one JSON object per line. Cross-fi
 | no_notes_pure / no_notes | Dual-layer generation contract with an empty notes object, before / after full checks |
 | pure | Dual-layer generation with notes, before full checks |
 
-## Mapping the report to the paper
+## Original five-table report keys
+
+The table numbers below belong to the original five-table report. The [paper-to-evidence map](EVIDENCE_MAP.md) gives the current ten-table numbering.
 
 | Paper result | Report keys and evidence |
 | --- | --- |
