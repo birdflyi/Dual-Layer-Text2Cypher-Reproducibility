@@ -1,4 +1,4 @@
-"""Reproduce Table 5 and selected paired findings from the public, frozen JSONL ledgers."""
+"""Reproduce Table 6 and selected paired findings from the public, frozen JSONL ledgers."""
 
 import argparse
 from collections import Counter

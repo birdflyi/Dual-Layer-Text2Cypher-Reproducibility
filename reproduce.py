@@ -336,6 +336,8 @@ if __name__ == "__main__":
         args.output.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n", encoding="utf8")
     print("Verified 15,371 items, 14 configurations, 11 item-level cost series, 200 audited errors,")
     print("three feedback trajectories per MTQ item, 397 OSDB flips, two 500-item panels and graph intervals.")
+    print("Table 5 (section 5.3): inference cost and token Pareto frontier in the cost report.")
+    print("Table 6 (section 5.4): error localization, repair turns and per-graph breakdown via scripts/replay_paired_findings.py.")
     print("Configuration            Correct     Micro     Macro")
     for m, r in report["accuracy"].items():
         print(f"{m:23} {r['total_correct']:7d} {r['micro_pct']:8.2f}% {r['macro_pct']:8.2f}%")

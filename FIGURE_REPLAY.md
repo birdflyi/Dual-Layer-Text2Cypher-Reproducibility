@@ -1,6 +1,6 @@
-# Recreating Figures 1–6 and the Table 5 paired counts
+# Recreating Figures 1–6 and the Table 6 paired counts
 
-Run these commands from the package directory. They read the local ledgers. Python's standard library suffices for the Table 5 report. The six PDF commands also require Matplotlib (tested with 3.10.6).
+Run these commands from the package directory. They read the local ledgers. Python's standard library suffices for the Table 6 report. The six PDF commands also require Matplotlib (tested with 3.10.6).
 
 ```sh
 python scripts/make_fig1_running_example.py --output output/fig1_running_example.pdf
@@ -9,7 +9,7 @@ python scripts/make_fig3_gains.py --output output/fig3_gains.pdf
 python scripts/make_fig4_cost.py --output output/fig4_cost.pdf
 python scripts/make_fig5_strata_splits.py --output output/fig5_strata_splits.pdf --values output/fig5_values.json
 python scripts/make_fig6_boundary.py --output output/fig6_boundary_thinking.pdf
-python scripts/replay_paired_findings.py --output output/table5_paired_findings.json
+python scripts/replay_paired_findings.py --output output/table6_paired_findings.json
 ```
 
 **Figure 1.** The two endpoints play different roles. In a reference record, the referenced pull request is the target. In a merge record, the merged pull request is the source. Both runs used the same question and graph. The displayed fragments identify the key used to group merge events before matching prior references. The two executions yielded 0 and 21 rows, respectively. Neither issued query received a deterministic edit.
@@ -28,4 +28,4 @@ To verify the public source, add `--questions-zip /path/to/OSDB_STKG_3500_QUESTI
 
 **Figure 6.** The left panel counts paired changes in correctness on the same 500 question IDs. The right panel compares two offline policies on the recorded GLM L1 outputs. For each threshold, it retains the saved two-stage outcome for outputs at or below the threshold. Above the threshold it either counts the question as undelivered or uses its saved NoNotes grade. The threshold uses total output tokens, including reasoning, on the final L1 attempt. Changing a live model's generation cap could produce a different output. The 2,048-token fallback point gives 281 correct out of 500 under this replay.
 
-**Table 5.** The JSON report gives the first supported divergence and overlapping query-difference counts among 180 executed wrong answers in the 200-question audit, MindTheQuery draft and repair scores over 2,410 questions, and per-graph rates. A question keeps its last observed grade in later turns. `all_missed` uses the eleven Table 1 configurations. The JSON separately shows the fourteen-configuration sensitivity check. It also returns the OSDB difficulty-band note flips and the paired component increments used in the text. Counts and exact denominators are retained alongside displayed graph percentages.
+**Table 6.** The JSON report gives the first supported divergence and overlapping query-difference counts among 180 executed wrong answers in the 200-question audit, MindTheQuery draft and repair scores over 2,410 questions, and per-graph rates. A question keeps its last observed grade in later turns. `all_missed` uses the eleven Table 3 configurations. The JSON separately shows the fourteen-configuration sensitivity check. It also returns the OSDB difficulty-band note flips and the paired component increments used in the text. Counts and exact denominators are retained alongside displayed graph percentages.

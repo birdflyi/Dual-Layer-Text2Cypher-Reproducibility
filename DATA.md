@@ -1,6 +1,6 @@
 # Data and result index
 
-The identifiers and report keys in this index retain the original release schema. For the current paper's numbering and commands, use the [v3.3 evidence map](EVIDENCE_MAP.md).
+The identifiers and report keys in this index retain the original release schema. For the current paper's numbering and commands, use the [v3.4 evidence map](EVIDENCE_MAP.md).
 
 | Additional v2 file | Contents |
 | --- | --- |
@@ -44,21 +44,21 @@ Every compressed JSON Lines file in data/ has one JSON object per line. Cross-fi
 | no_notes_pure / no_notes | Dual-layer generation contract with an empty notes object, before / after full checks |
 | pure | Dual-layer generation with notes, before full checks |
 
-## Original five-table report keys
+## Numerical report keys
 
-The table numbers below belong to the original five-table report. The [paper-to-evidence map](EVIDENCE_MAP.md) gives the current ten-table numbering.
+These names identify stable outputs of the replay. For manuscript sections and table panels, see the [v3.4 paper-to-evidence map](EVIDENCE_MAP.md).
 
-| Paper result | Report keys and evidence |
+| Result | Report keys and evidence |
 | --- | --- |
-| Table 1 | accuracy gives correct counts in benchmark_order, micro and macro percentages. Divide each count by its benchmark denominator to recover the five displayed columns. paired_changes gives matrices, rescues, losses and exact unadjusted p-values per benchmark and pooled. |
-| Table 2A and the main component figure | accuracy and paired_changes give the six configurations and five component comparisons. For no_notes to ours, use the W>C and C>W cells of transitions to count gains and losses between comparable answers, and M>C and C>M for nondelivery. Add C>C, all gains and all losses to recover the coverage of the union of the two recorded outputs. |
-| Table 2B | rule_attribution counts applications and correctness changes per rule, benchmark and the union of affected items. A rescued draft can appear under more than one rule. |
-| Table 3A | error_sample groups terminal causes, earliest supported divergences and overlapping query-level flags. syntax_execution_other_missing combines two recorded terminal categories. Layer-1 denotes intent; Layer-2 denotes the final query. mixed_or_review denotes unresolved cases. |
-| Table 3B | feedback pools the per-item initial, first-feedback and final results and counts valid empty drafts among those triggering repair. The single-feedback arm inherits its draft when no eligible error occurs. |
-| Table 4 and cost figure | cost gives all eleven item-level cost series, medians, complete-usage medians, missing usage and both definitions of the observed frontier. Only the one-time ten schema judgments and their 2,131 tokens are reported from a separate total. Per-call records for that setup are outside this package. |
-| Table 5A | subsets groups counts and paired changes by the three official ZOGRASCOPE splits and three OSDB strata. historical_strata checks the original selection ranks and final seven historical votes against the frozen labels. |
-| Table 5B | graph_bootstrap gives the four 95% intervals in bootstrap_pair_order. Draw 10,000 graph samples with replacement for each benchmark, pool the selected questions, and take linear 2.5% and 97.5% quantiles. The RNG uses the recorded PCG64 initial state for seed 20261205 and NumPy-compatible bounded integer draws. |
-| Table 5C and sensitivity panel | qwen and thinking_off give per-benchmark counts, aggregate totals and same-item comparisons. Both use the frozen panel drawn by proportional graph allocation and a SHA-256 tie-break with seed ch7-causal-note-500-v1. |
+| Matched-resource accuracy | accuracy gives correct counts in benchmark_order, micro and macro percentages. Divide each count by its benchmark denominator to recover the five displayed columns. paired_changes gives matrices, rescues, losses and exact unadjusted p-values per benchmark and pooled. |
+| Component comparisons | accuracy and paired_changes give the six configurations and five component comparisons. For no_notes to ours, use the W>C and C>W cells of transitions to count gains and losses between comparable answers, and M>C and C>M for nondelivery. Add C>C, all gains and all losses to recover the coverage of the union of the two recorded outputs. |
+| Per-rule checks | rule_attribution counts applications and correctness changes per rule, benchmark and the union of affected items. A rescued draft can appear under more than one rule. |
+| Error localization (Table 6A) | error_sample groups terminal causes, earliest supported divergences and overlapping query-level flags. syntax_execution_other_missing combines two recorded terminal categories. Layer-1 denotes intent; Layer-2 denotes the final query. mixed_or_review denotes unresolved cases. |
+| MindTheQuery trajectories (Table 6B) | feedback pools the per-item initial, first-feedback and final results and counts valid empty drafts among those triggering repair. The single-feedback arm inherits its draft when no eligible error occurs. |
+| Inference cost and token Pareto frontier (Table 5) | cost gives all eleven item-level cost series, medians, complete-usage medians, missing usage and both definitions of the observed frontier. Only the one-time ten schema judgments and their 2,131 tokens are reported from a separate total. Per-call records for that setup are outside this package. |
+| OSDB strata and ZOGRASCOPE splits | subsets groups counts and paired changes by the three official ZOGRASCOPE splits and three OSDB strata. historical_strata checks the original selection ranks and final seven historical votes against the frozen labels. |
+| Graph-bootstrap intervals | graph_bootstrap gives the four 95% intervals in bootstrap_pair_order. Draw 10,000 graph samples with replacement for each benchmark, pool the selected questions, and take linear 2.5% and 97.5% quantiles. The RNG uses the recorded PCG64 initial state for seed 20261205 and NumPy-compatible bounded integer draws. |
+| Cross-model and decoding sensitivity panels | qwen and thinking_off give per-benchmark counts, aggregate totals and same-item comparisons. Both use the frozen panel drawn by proportional graph allocation and a SHA-256 tie-break with seed ch7-causal-note-500-v1. |
 | OSDB note-flip audit | osdb_note_flips reproduces the 397 coded cases and their 252/145 directions. The primary categories partition the cases. Counts of empty results and the literal indicator can overlap those categories. |
 | Architecture diagram and case narratives | These describe the algorithm or selected examples. Outcome labels and counts are available for quantitative checks; visual layout, prose and individual raw database rows are outside numeric replay. |
 
