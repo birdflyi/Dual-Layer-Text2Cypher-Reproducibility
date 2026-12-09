@@ -1,6 +1,6 @@
 # Execution accuracy and resource use for Text-to-Cypher
 
-**Artifact v2.0.1 | Paper v3.4.** Use this release to verify accuracy attribution, inference cost and failure modes across five benchmarks. It includes the primary 15,371-question evaluation and three additional backbones evaluated on the same 500 questions. The primary and transfer evaluations cover three model families in total. [Versioned download](https://github.com/birdflyi/Dual-Layer-Text2Cypher-Reproducibility/releases/tag/v2.0.1) · [Paper-to-evidence map](EVIDENCE_MAP.md) · [Earlier v1.0.0 archive](https://archive.softwareheritage.org/swh:1:rev:9748ebafdf568d52be67a061a9ca92b8da35f2a6/)
+**Artifact v2.0.2 | Paper v4.4.** Use this release to verify accuracy attribution, inference cost and failure modes across five benchmarks. It includes the primary 15,371-question evaluation and three additional backbones evaluated on the same 500 questions. The primary and transfer evaluations cover three model families in total. [Versioned download](https://github.com/birdflyi/Dual-Layer-Text2Cypher-Reproducibility/releases/tag/v2.0.2) · [Paper-to-evidence map](EVIDENCE_MAP.md) · [Earlier v1.0.0 archive](https://archive.softwareheritage.org/swh:1:rev:9748ebafdf568d52be67a061a9ca92b8da35f2a6/)
 
 This artifact reproduces the numerical results for 15,371 questions across five benchmarks. It contains item-level outcomes, graph and split keys, historical difficulty votes, recorded inference usage, coded audit observations, and locators into the public inputs. It also includes the study's zero-feedback system prompts and an executable method example. The offline analysis needs only Python 3.9 or later and its standard library.
 
@@ -8,17 +8,18 @@ Start with the [reproduction notes](REPRODUCTION_NOTES.md) for the expected outp
 
 ## Run from the extracted folder
 
-The first command rebuilds the five-benchmark results. The next two reconstruct the paired comparisons and the cross-family evaluation. Output keys from the original release remain stable. Use the evidence map to find the corresponding v3.4 table or figure.
+The first command rebuilds the five-benchmark results. The remaining commands reconstruct the paired comparisons, the cross-family evaluation and the Text2GQL repair trajectories. Output keys from the original release remain stable. Use the evidence map to find the corresponding v4.4 table or figure.
 
 ```sh
 python -I -S -B reproduce.py --output results.json
 python -I -S -B scripts/replay_paired_findings.py --output paired.json
 python -I -S -B scripts/replay_transfer.py --output transfer.json
+python -I -S -B text2gql/replay.py --output text2gql-results.json
 ```
 
-Table 5 (§5.3) reports inference cost and the token Pareto frontier from `results.json`. Table 6 (§5.4) reports error localization, repair turns and the MindTheQuery graph breakdown from `paired.json`.
+Table 5 and Figure 4 include the measured NoNotes + 1-FB cost. Table 4 reports the four note-by-feedback cells. The [note/feedback replay](NOTE_FEEDBACK.md) explains how frozen first drafts and eligible repairs support this comparison. The [Text2GQL guide](text2gql/README.md) documents the trajectory coverage and the limits of score replay.
 
-Expect a printed accuracy table and three JSON reports. The scripts check the file digests, join datasets by item ID, and verify the integer numerators, panel membership and graph-bootstrap summaries. All three numerical replays run offline. You can write their outputs outside the extracted folder. To redraw the six paper figures, install Matplotlib and follow the figure guide. [Field and result index](DATA.md) · [Figure commands](FIGURE_REPLAY.md)
+Expect a printed accuracy table and four JSON reports. The scripts check the file digests, join datasets by item ID, and verify the integer numerators, panel membership and graph-bootstrap summaries. The numerical replays run offline. You can write their outputs outside the extracted folder. To redraw the four paper figures, install Matplotlib and follow the figure guide. [Field and result index](DATA.md) · [Figure commands](FIGURE_REPLAY.md)
 
 Run the method example separately to inspect its requests and observe a query correction on a synthetic graph. Details and its supported checks are in [the method guide](method/README.md).
 

@@ -16,6 +16,9 @@ MATCHED = (("enhanced_direct", "ours"), ("dynamic", "ours_five"),
            ("direct_fb", "ours_fb"), ("adaptive", "ours_adaptive"))
 COMPONENT = (("direct", "no_notes_pure"), ("no_notes_pure", "pure"),
              ("no_notes", "ours"), ("no_notes_pure", "no_notes"), ("pure", "ours"))
+NOTE_PAIRS = (("no_notes", "no_notes_fb"), ("ours", "ours_fb"),
+              ("no_notes_fb", "ours_fb"), ("direct_fb", "no_notes_fb"),
+              ("adaptive", "no_notes_fb"))
 
 
 def require(condition, detail):
@@ -56,18 +59,22 @@ def summarize_scores(rows):
     return {m: score(rows, m) for m in rows[0]["grades"]}
 
 
-def pair(rows, before, after):
-    matrix = Counter((r["grades"][before], r["grades"][after]) for r in rows)
-    gain = sum(n for (a, b), n in matrix.items() if a != "C" and b == "C")
-    loss = sum(n for (a, b), n in matrix.items() if a == "C" and b != "C")
+def exact_mcnemar(gain, loss):
     size = gain + loss
     term = tail = 1
     for j in range(1, min(gain, loss) + 1):
         term = term * (size - j + 1) // j
         tail += term
+    return min(1., 2 * tail / 2**size)
+
+
+def pair(rows, before, after):
+    matrix = Counter((r["grades"][before], r["grades"][after]) for r in rows)
+    gain = sum(n for (a, b), n in matrix.items() if a != "C" and b == "C")
+    loss = sum(n for (a, b), n in matrix.items() if a == "C" and b != "C")
     return {"rescued": gain, "lost": loss, "net": gain - loss,
             "delta_pp": 100 * (gain - loss) / len(rows),
-            "exact_mcnemar_p": min(1., 2 * tail / 2**size),
+            "exact_mcnemar_p": exact_mcnemar(gain, loss),
             "transitions": {a + ">" + b: n for (a, b), n in sorted(matrix.items())}}
 
 
@@ -140,9 +147,97 @@ def rule_results(items):
     return summary
 
 
-def cost_results(items, frozen):
+def attach_note_feedback(items):
+    """Join the two actual error-trigger lists. Other questions inherit the checked draft."""
+    repairs = unique(records("note_feedback"))
+    require(len(repairs) == 294 and repairs.keys() <= items.keys(), "Repair ID coverage")
+    for identifier, item in items.items():
+        grades = item["grades"]
+        row = repairs.get(identifier)
+        repair = row["no_notes_repair"] if row else None
+        notes_sends = row["notes_repair_sends"] if row else 0
+        require(not row or repair or notes_sends, "Empty repair record")
+        require(type(notes_sends) is int and 0 <= notes_sends <= 2, "Notes repair sends")
+        if notes_sends:
+            require(grades["ours"] == "M", "Ineligible notes draft")
+        else:
+            require(grades["ours_fb"] == grades["ours"], "Untriggered notes draft changed")
+        if repair is None:
+            grades["no_notes_fb"] = grades["no_notes"]
+            continue
+        require(grades["no_notes"] == "M" and repair["grade"] in {"C", "W", "M"}, "NoNotes repair grades")
+        require(type(repair["same_source_node"]) is bool, "Repair route classification")
+        sends = repair["sends"]
+        require(len(sends) in (1, 2) and (len(sends) == 1 or sends[0]["finish"] == "length"), "Resend budget")
+        for send in sends:
+            require(send["finish"] in {"stop", "length"}, "Unknown finish label")
+            require(all(type(send[k]) is int and send[k] >= 0 for k in ("input", "output", "reasoning")),
+                    "Repair token counts")
+            require(send["reasoning"] <= send["output"], "Repair reasoning tokens exceed output")
+        require(sends[-1]["finish"] != "length" or repair["grade"] == "M", "Undelivered repair grade")
+        grades["no_notes_fb"] = repair["grade"]
+    return repairs
+
+
+def note_feedback_report(items, repairs):
+    panels = {"All": list(items.values()), **by_group(items.values(), "benchmark")}
+    result = {}
+    for label, rows in panels.items():
+        counts = Counter()
+        rescue_patterns = Counter()
+        by_route = defaultdict(Counter)
+        for item in rows:
+            g = item["grades"]
+            row = repairs.get(item["id"])
+            nr = row["no_notes_repair"] if row else None
+            ns = row["notes_repair_sends"] if row else 0
+            ng = bool(nr and g["no_notes_fb"] == "C")
+            og = bool(ns and g["ours_fb"] == "C")
+            counts["both_triggered"] += bool(nr and ns)
+            counts["no_notes_triggered"] += bool(nr)
+            counts["notes_triggered"] += bool(ns)
+            counts["notes_sends"] += ns
+            if ng or og:
+                pattern = "both" if ng and og else "no_notes_only" if ng else "notes_only"
+                rescue_patterns[pattern] += 1
+                if nr and ns:
+                    rescue_patterns["shared_triggers_" + pattern] += 1
+            if nr:
+                route = "same_source_node" if nr["same_source_node"] else "different_source_node"
+                by_route[route][nr["grade"]] += 1
+                counts["repair_terminal_" + nr["grade"]] += 1
+                for send in nr["sends"]:
+                    counts["no_notes_sends"] += 1
+                    counts["no_notes_prompt_tokens"] += send["input"]
+                    counts["no_notes_completion_tokens"] += send["output"]
+                    counts["no_notes_reasoning_tokens"] += send["reasoning"]
+                    counts["no_notes_length_sends"] += send["finish"] == "length"
+        counts["no_notes_total_tokens"] = counts["no_notes_prompt_tokens"] + counts["no_notes_completion_tokens"]
+        result[label] = dict(n=len(rows), counts=counts, repair_grades_by_route=by_route,
+                             rescue_patterns=rescue_patterns,
+                             increment_comparison_p=exact_mcnemar(rescue_patterns["notes_only"],
+                                                                  rescue_patterns["no_notes_only"]),
+                             shared_trigger_comparison_p=exact_mcnemar(rescue_patterns["shared_triggers_notes_only"],
+                                                                       rescue_patterns["shared_triggers_no_notes_only"]))
+    pooled = result["All"]["counts"]
+    require((pooled["no_notes_triggered"], pooled["notes_triggered"], pooled["both_triggered"]) ==
+            (174, 200, 80), "Trigger overlap")
+    require((pooled["no_notes_sends"], pooled["no_notes_total_tokens"], pooled["notes_sends"]) ==
+            (182, 3294846, 215), "Incremental repair cost")
+    return result
+
+
+def cost_results(items, frozen, repairs):
     rows = unique(records("cost"))
     require(rows.keys() == items.keys(), "Incomplete cost coverage")
+    for identifier, row in rows.items():
+        calls, inp, out, missing = row["usage"]["no_notes"]
+        extra = repairs.get(identifier, {}).get("no_notes_repair")
+        if extra:
+            calls += len(extra["sends"])
+            inp += sum(s["input"] for s in extra["sends"])
+            out += sum(s["output"] for s in extra["sends"])
+        row["usage"]["no_notes_fb"] = [calls, inp, out, missing]
     methods = next(iter(rows.values()))["usage"].keys()
     results = {}
     for m in methods:
@@ -150,7 +245,7 @@ def cost_results(items, frozen):
         require(all(len(v) == 4 and v[0] >= v[3] and min(v) >= 0 for v in values), "Cost vector")
         calls, inp, out, missing = map(sum, zip(*values))
         complete = [v[1] + v[2] for v in values if v[3] == 0]
-        results[m] = dict(correct=score(items.values(), m), calls=calls, calls_per_item=calls / len(items),
+        results[m] = dict(n=len(items), correct=score(items.values(), m), calls=calls, calls_per_item=calls / len(items),
                           prompt_tokens=inp, completion_tokens=out, observed_tokens=inp + out,
                           median_per_item=statistics.median(v[1] + v[2] for v in values), missing=missing,
                           complete_items=len(complete), complete_median=statistics.median(complete))
@@ -168,7 +263,18 @@ def cost_results(items, frozen):
             e = frozen[m]
             require((row["calls"], row["observed_tokens"], row["missing"], row["main_frontier"]) ==
                     (e["physical_calls"], e["observed_tokens"], e["missing_usage"], e["pareto_on_observed_totals"]), m)
+    new = results["no_notes_fb"]
+    require((new["correct"], new["calls"], new["observed_tokens"], new["median_per_item"], new["missing"]) ==
+            (8766, 16392, 119562492, 3673, 0), "NoNotes + 1-FB complete cost")
     return results
+
+
+def load_cost_report():
+    """Load the same per-method cost data used by the full replay, without running bootstrap."""
+    items = unique(records("items"))
+    repairs = attach_note_feedback(items)
+    frozen = json.loads((DATA / "published_checks.json").read_bytes())["cost"]
+    return cost_results(items, frozen, repairs)
 
 
 def error_audit(all_items):
@@ -287,14 +393,16 @@ def run():
         for method, grade in r["grades"].items():
             allowed = {"C", "N"} if method == "ri" and "band" in r else {"C", "W", "M"}
             require(grade in allowed, "Unknown item outcome")
+    repairs = attach_note_feedback(items)
     summary = {}
-    for m, expected in f["correct"].items():
+    expected_counts = dict(f["correct"], no_notes_fb=[1970, 1487, 1976, 1056, 2277])
+    for m, expected in expected_counts.items():
         counts = [score(groups[b], m) for b in BENCHMARKS]
         require(counts == expected, "Benchmark numerator for " + m)
         summary[m] = {"correct_by_benchmark": counts, "total_correct": sum(counts),
                       "micro_pct": 100 * sum(counts) / len(items),
                       "macro_pct": statistics.mean(100 * c / n for c, n in zip(counts, SIZES))}
-    allpairs = MATCHED + COMPONENT + (("direct", "ours"), ("ours", "ours_five"))
+    allpairs = MATCHED + COMPONENT + NOTE_PAIRS + (("direct", "ours"), ("ours", "ours_five"))
     strata = selection(items)
     slices = {**by_group(groups["OSDB-STKG"], "band"), **by_group(groups["ZOGRASCOPE"], "split")}
     clusters = {}
@@ -320,7 +428,8 @@ def run():
     return {"benchmark_order": BENCHMARKS, "accuracy": summary,
             "paired_changes": {b: contrast_set(rs, allpairs) for b, rs in dict(groups, All=list(items.values())).items()},
             "rule_attribution": rule_results(items.values()), "error_sample": error_audit(items),
-            "feedback": feedback(items), "cost": cost_results(items, f["cost"]), "historical_strata": strata,
+            "feedback": feedback(items), "note_feedback": note_feedback_report(items, repairs),
+            "cost": cost_results(items, f["cost"], repairs), "historical_strata": strata,
             "subsets": {s: dict(n=len(rs), correct=summarize_scores(rs), pairs=contrast_set(rs, MATCHED + COMPONENT)) for s, rs in slices.items()},
             "documented_zog_development": seen, "cypherbench_panel_review": codes,
             "bootstrap_pair_order": MATCHED, "graph_bootstrap": clusters, **panels, "osdb_note_flips": note_audit(items),
@@ -334,7 +443,7 @@ if __name__ == "__main__":
     report = run()
     if args.output:
         args.output.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n", encoding="utf8")
-    print("Verified 15,371 items, 14 configurations, 11 item-level cost series, 200 audited errors,")
+    print("Verified 15,371 items, 15 configurations, 12 item-level cost series, 200 audited errors,")
     print("three feedback trajectories per MTQ item, 397 OSDB flips, two 500-item panels and graph intervals.")
     print("Table 5 (section 5.3): inference cost and token Pareto frontier in the cost report.")
     print("Table 6 (section 5.4): error localization, repair turns and per-graph breakdown via scripts/replay_paired_findings.py.")

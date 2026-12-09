@@ -58,7 +58,7 @@ Use the frozen panel IDs for every arm. Create the question, schema and retrieva
 
 Use temperature 0 and top-p 1 for these comparisons. Provider defaults can change between builds. Record the exact request fields, stage, finish reason and returned usage. Preserve the original content before decoding. Count completion tokens once, including any reasoning tokens already reported inside them. A missing reasoning breakdown is unknown.
 
-Compare strict admission with the single supported wrapper adaptation on the same responses. Where specified, the fail-open policy uses the saved note-free answer for that item when no admissible note is available. That answer still receives its actual evaluation grade. For the GLM B comparison, reasoning effort and the output limit changed together. Figure 6 replays thresholds on observed lengths and saved answers. A prospective early-stop policy would require separate measurements.
+Compare strict admission with the single supported wrapper adaptation on the same responses. Where specified, the fail-open policy uses the saved note-free answer for that item when no admissible note is available. That answer still receives its actual evaluation grade. For the GLM B comparison, reasoning effort and the output limit changed together. The historical v3.4 Figure 6 replays thresholds on observed lengths and saved answers. A prospective early-stop policy would require separate measurements.
 
 ## Make a fresh run recoverable
 

@@ -1,6 +1,6 @@
 # Paper evidence and reproduction boundaries
 
-The identifiers in parentheses refer to the **v3.4** manuscript. Use the topic to match later layouts. Accuracy, cost and failure modes answer different questions: whether a result was correct, what resources generated it, and what the frozen observations allow an auditor to localize. None of these requires a running inference service to check the reported numbers.
+Table and figure numbers follow the **printed v4.4 manuscript** (eight tables and four figures). The mapping below gives the public input and replay for each empirical finding. Installations of a model or graph engine are required only for fresh execution.
 
 ## Reproduce a finding
 
@@ -8,38 +8,51 @@ In the OSDB-STKG Cypher-RI ledger, N combines incorrect and undelivered answers 
 
 From the extracted archive root, run `python -I -S -B reproduce.py --output results.json`. A reference result is 8,801/15,371 for the zero-feedback checked dual layer and 9,013/15,371 with shared hints and up to two repairs. Micro accuracy pools eligible questions; macro accuracy averages five benchmark percentages equally. **C** is correct, **W** is a comparable wrong result, and **M** is an undelivered or uncomparable answer. Both W and M stay in the denominator. A successful empty result can be C or W. The separate [data dictionary](DATA.md) defines grade, cost and trajectory fields.
 
-For the updated analyses, run both commands from the same directory. They read the frozen per-item observations and write machine-readable summaries.
+For the paired findings, cross-family panels and Text2GQL repair analysis, run the following commands from the same directory. They read the frozen per-item observations and write machine-readable summaries.
 
 ```sh
 python -I -S -B scripts/replay_paired_findings.py --output paired.json
 python -I -S -B scripts/replay_transfer.py --output transfer.json
+python -I -S -B text2gql/replay.py --output text2gql.json
 ```
 
 | Topic in the paper | Input or executable check | What the reader can establish |
 |---|---|---|
 | Layer interface and checks (Table 1) | [Frozen method and synthetic smoke test](method/README.md), [prompt templates](data/prompt_templates.json) | Inspect the optional semantic aspects, slot interpretation and deterministic operators. The guidance permits flexible JSON. The smoke test exercises operator behavior on supplied drafts. |
 | Benchmark cohort (Table 2) | [Item identities and grades](data/items.jsonl.gz), [upstream acquisition](#recover-the-benchmark-inputs) | Count eligible items and distinct benchmark/graph pairs. The distribution is 15,371 items on 713 graphs or repository snapshots. Domain and query-challenge labels describe the workloads. |
-| Accuracy under matched resources (Table 3) | `results.json → accuracy, paired_changes` | Reproduce eleven rows across five benchmarks. Ten use the shared DeepSeek backbone. Cypher-RI uses independent author weights and its 4,192-token protocol. Compare within example, hint and feedback tiers. A win count across cells measures the direction of observed changes. |
-| Contribution of prompt, note and checks (Table 4) | `accuracy, paired_changes, rule_attribution`; [paired-results script](scripts/replay_paired_findings.py) | The single-stage generation contract gained 807 net correct answers. Adding a note to the checked contract gained 98 net (686 rescued, 588 lost). Checks on the identical note-free and note-conditioned drafts rescued 186 and 179 respectively, each with zero **observed** regressions. The two fixed-draft contrasts use different draft sets. A rule firing can overlap another rule. |
-| Inference cost and token Pareto frontier (Table 5, §5.3) | `cost, sealed_summary_only`; [per-item usage](data/cost.jsonl.gz) | Count physical calls, recorded tokens and median per-item tokens. Completion usage includes reported reasoning. Missing usage makes a token total a lower bound. Separately reported one-time schema preparation is an aggregate checkpoint. |
-| Error localization, repair turns and results by graph (Table 6, §5.4) | `error_sample, feedback`; [coded failures](data/errors.jsonl.gz), [MindTheQuery turn grades](data/feedback.jsonl.gz), [paired-results script](scripts/replay_paired_findings.py) | Reconstruct the stratified audit (40 per benchmark) and turn-to-turn outcomes. Stage labels are human judgments on sampled failures. On MindTheQuery, distinguish correct empty drafts from truncated repairs and actual repair turns from inherited final grades. |
+| Accuracy under matched resources (Table 3) | `results.json → accuracy, paired_changes` | Reproduce thirteen rows across five benchmarks. Twelve use the shared DeepSeek build, including NoNotes with and without error-only feedback. Cypher-RI uses independent author weights and its 4,192-token protocol. Compare within example, hint and feedback tiers. The 19/20 count compares the note-enabled system with each tier’s designated external comparator. |
+| Contribution of prompt, note and checks (Table 4) | `accuracy, paired_changes, rule_attribution`; [paired-results script](scripts/replay_paired_findings.py) | The single-stage generation contract gained 807 net correct answers. Adding a note to the checked contract gained 98 net (686 rescued, 588 lost). Checks on the identical note-free and note-conditioned drafts rescued 186 and 179 respectively, each with zero **observed** regressions. The two fixed-draft contrasts use different draft sets. A rule firing can overlap another rule. The error-only feedback arms add 63 correct with no losses for NoNotes and 83 with no losses for Ours, each relative to its own frozen first drafts. The [supplement](data/note_feedback.jsonl.gz) supplies the per-item repair evidence. |
+| Inference cost and token Pareto frontier (Table 5, §5.3) | `cost, sealed_summary_only`; [per-item usage](data/cost.jsonl.gz) and [per-item repair increments](data/note_feedback.jsonl.gz) | Count physical calls, recorded tokens and median per-item tokens. Completion usage includes reported reasoning. Missing usage makes a token total a lower bound. Separately reported one-time schema preparation is an aggregate checkpoint. |
+| Error localization, repair turns and results by graph (Table 6, §5.4) | `error_sample, feedback`; [coded failures](data/errors.jsonl.gz), [MindTheQuery turn grades](data/feedback.jsonl.gz), [paired-results script](scripts/replay_paired_findings.py), [Text2GQL turn replay](text2gql/README.md) | Reconstruct the stratified audit (40 per benchmark) and turn-to-turn outcomes. Stage labels are human judgments on sampled failures. On MindTheQuery, distinguish correct empty drafts from truncated repairs and actual repair turns from inherited final grades. Recover the Text2GQL score sequences (1,497 → 1,560 → 1,567 for Ours + Adaptive and 1,428 → 1,551 → 1,557 for Adaptive) and break down repairs by their observed trigger. |
 | Strata, generalization splits and intervals (Table 7) | `historical_strata, subsets, graph_bootstrap, documented_zog_development`; [stratification votes](data/historical_votes.jsonl.gz) | Reproduce official ZOGRASCOPE splits and OSDB's frozen vote bands. Graph-cluster intervals resample graphs, which gives no cross-graph generalization estimate for single-graph ZOGRASCOPE. Documented development exposure is a lower bound. |
 | Cross-family accuracy and stage costs (Table 8) | [Transfer replay](scripts/replay_transfer.py), [original Qwen4 panel IDs and grades](data/qwen.jsonl.gz) | Compare three additional backbones on the same 500 items. Separate original strict admission, wrapper normalization, fallback to the existing note-free answer, and a new measured generation policy. Admission and database correctness have different denominators. |
-| Interface, budget and repair recommendations (Table 9) | [Transfer replay](scripts/replay_transfer.py), `results.json → feedback, cost`, [reproduction notes](REPRODUCTION_NOTES.md) | Regenerate measured counts and inspect which quantities were recorded. The GLM threshold comparison reuses saved grades and observed Layer-1 lengths; it estimates answer changes under routing. A threshold-replay point supplies no measured latency or cost for a deployed policy. The recommendations are the authors' synthesis. |
-| Related-work positioning (Table 10) | [Coded matrix, legend and ten primary sources](TABLE10_SOURCES.md) | Inspect each editorial coverage judgment and the meaning of its axis. No model or database is involved. |
 
-Rendering commands for all six figures are collected in the [figure guide](FIGURE_REPLAY.md). The table below identifies the observations behind each plot.
+The [figure guide](FIGURE_REPLAY.md) gives the commands for all four printed figures. The table below identifies the observations behind each plot.
 
 | Figure topic | Evidence and interpretation |
 |---|---|
 | Entity role across two record types (Figure 1) | [Running-example source](scripts/make_fig1_running_example.py). The selected OSDB case returns 21 expected rows with a note and zero without. The join must use the same PR in both events. The case illustrates a possible mechanism; the corpus-wide frequency is a separate estimate. |
 | Stage architecture and diagnosis (Figure 2) | [Method contract](method/README.md) and `error_sample`. Both generation stages receive the original question and public schema. Frozen answers enter evaluation and retrospective diagnosis. Only the printed audit counts are empirical. |
 | Paired gains and losses (Figure 3) | `paired_changes` for the component contrasts in Table 4. Count C-to-non-C and non-C-to-C on the same IDs. The 807 gain belongs to contract replacement. |
-| Cost versus delivered accuracy (Figure 4) | `accuracy, cost`. Plot recorded prompt plus completion usage against pooled accuracy; flag rows with missing usage. An unobserved receipt cannot establish a true zero cost. |
+| Cost versus delivered accuracy (Figure 4) | `accuracy, cost`. Plot recorded prompt plus completion usage against pooled accuracy; flag rows with missing usage. The dashed staircase covers ten baseline/note configurations. The solid staircase also includes the two NoNotes configurations. NoNotes + 1-FB delivers 8,766 correct answers at 119,562,492 recorded tokens. |
+
+The Figure 1 renderer checks the [released case record](data/fig1_osdb_case.json). It can also check the source question against the upstream v1.0.0 questions ZIP. Figure 2 combines a designed architecture diagram with the empirical counts in its diagnostic strip. Figure 3 redraws the five measured paired contrasts. Fonts, annotation geometry and diagrams are presentation choices. The [figure guide](FIGURE_REPLAY.md) distinguishes the archived observations behind each figure from the work needed for a fresh model or database execution.
+
+## Evidence retained from earlier layouts
+
+The following identifiers refer to tables and figures in older drafts. They remain useful as supporting analyses.
+
+| Historical table | Input or executable check | What the reader can establish |
+|---|---|---|
+| Interface, budget and repair recommendations (Table 9) | [Transfer replay](scripts/replay_transfer.py), `results.json → feedback, cost`, [reproduction notes](REPRODUCTION_NOTES.md) | Regenerate measured counts and inspect which quantities were recorded. The GLM threshold comparison reuses saved grades and observed Layer-1 lengths; it estimates answer changes under routing. A threshold-replay point supplies no measured latency or cost for a deployed policy. The recommendations are the authors' synthesis. |
+| Related-work positioning (Table 10) | [Coded matrix, legend and ten primary sources](TABLE10_SOURCES.md) | Inspect each editorial coverage judgment and the meaning of its axis. No model or database is involved. |
+
+| Historical figure | Evidence and interpretation |
+|---|---|
 | OSDB bands and ZOGRASCOPE splits (Figure 5) | `historical_strata, subsets`. Incremental note gains on OSDB are 10, 22 and 75 in easy, middle and hard bands. On ZOGRASCOPE distinguish Ours vs. checked Direct from Ours vs. checked NoNotes. |
 | Cross-family changes and threshold replay (Figure 6) | [Boundary-figure source](scripts/make_fig6_boundary.py) and [transfer replay](scripts/replay_transfer.py). The left panel compares observed outcomes; the right panel switches between two stored answers using the saved GLM first-stage output length. |
 
-The diagram of the entity role in Figure 1 uses a [reduced case record](data/fig1_osdb_case.json), including excerpts and recorded row counts. The renderer also accepts the v1.0.0 questions ZIP to check the source question. Rendering this case does not re-execute either query. For Figure 6, [Qwen3.8](data/qwen38_27b.jsonl.gz) and [GLM](data/glm_flash.jsonl.gz) supplement the pre-existing Qwen4 ledger. When auditing format and length claims, distinguish what each service recorded: an observed zero-length-truncation count does not independently measure every form of JSON wrapper drift.
+For the historical Figure 6, [Qwen3.8](data/qwen38_27b.jsonl.gz) and [GLM](data/glm_flash.jsonl.gz) supplement the Qwen4 ledger. The retained terminal Layer-1 lengths and grades permit offline threshold comparisons. They provide no deployment latency or cost for the hypothetical routing policy.
 
 ## Recover the benchmark inputs
 

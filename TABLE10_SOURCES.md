@@ -1,4 +1,4 @@
-# Table 10 | Scope of the related-work comparison
+# Related-work comparison (historical v3.4 Table 10)
 
 This is the authors' qualitative coding of ten representative papers and the present study, transcribed from the v3.3 manuscript. Each linked paper is the source to consult when reviewing a code. The table documents coverage of evaluation questions; it contains no model predictions, ranks, measured effect sizes or claims of acceptance for the present manuscript.
 
