@@ -1,0 +1,218 @@
+{
+  "adaptive_minus_ours_rescues_by_first_trigger": {
+    "EXPLAIN_ERROR": 57,
+    "QUERY_ERROR": -1,
+    "empty_result": 3
+  },
+  "arms": {
+    "adaptive": {
+      "all_repair_triggers": {
+        "EXPLAIN_ERROR": 392,
+        "QUERY_ERROR": 77,
+        "empty_result": 141
+      },
+      "by_first_trigger": {
+        "EXPLAIN_ERROR": {
+          "first_triggered": 355,
+          "lost_by_final": 0,
+          "rescued_by_final": 100
+        },
+        "QUERY_ERROR": {
+          "first_triggered": 59,
+          "lost_by_final": 0,
+          "rescued_by_final": 5
+        },
+        "empty_result": {
+          "first_triggered": 98,
+          "lost_by_final": 0,
+          "rescued_by_final": 24
+        }
+      },
+      "correct_drafts_sent_to_repair": 0,
+      "final_rescues_already_correct_in_other_draft": 94,
+      "first_repair_origins": 512,
+      "flips": [
+        {
+          "from": 0,
+          "gained": 123,
+          "lost": 0,
+          "to": 1
+        },
+        {
+          "from": 1,
+          "gained": 6,
+          "lost": 0,
+          "to": 2
+        },
+        {
+          "from": 0,
+          "gained": 129,
+          "lost": 0,
+          "to": 2
+        }
+      ],
+      "logical_repairs": 610,
+      "physical_send_references": 803,
+      "scores_by_turn": [
+        {
+          "C": 1428,
+          "M": 498,
+          "W": 1857
+        },
+        {
+          "C": 1551,
+          "M": 238,
+          "W": 1994
+        },
+        {
+          "C": 1557,
+          "M": 225,
+          "W": 2001
+        }
+      ]
+    },
+    "ours_adaptive": {
+      "all_repair_triggers": {
+        "EXPLAIN_ERROR": 213,
+        "QUERY_ERROR": 69,
+        "empty_result": 171
+      },
+      "by_first_trigger": {
+        "EXPLAIN_ERROR": {
+          "first_triggered": 182,
+          "lost_by_final": 0,
+          "rescued_by_final": 43
+        },
+        "QUERY_ERROR": {
+          "first_triggered": 59,
+          "lost_by_final": 0,
+          "rescued_by_final": 6
+        },
+        "empty_result": {
+          "first_triggered": 122,
+          "lost_by_final": 0,
+          "rescued_by_final": 21
+        }
+      },
+      "correct_drafts_sent_to_repair": 0,
+      "final_rescues_already_correct_in_other_draft": 35,
+      "first_repair_origins": 363,
+      "flips": [
+        {
+          "from": 0,
+          "gained": 63,
+          "lost": 0,
+          "to": 1
+        },
+        {
+          "from": 1,
+          "gained": 7,
+          "lost": 0,
+          "to": 2
+        },
+        {
+          "from": 0,
+          "gained": 70,
+          "lost": 0,
+          "to": 2
+        }
+      ],
+      "logical_repairs": 453,
+      "physical_send_references": 616,
+      "scores_by_turn": [
+        {
+          "C": 1497,
+          "M": 380,
+          "W": 1906
+        },
+        {
+          "C": 1560,
+          "M": 273,
+          "W": 1950
+        },
+        {
+          "C": 1567,
+          "M": 269,
+          "W": 1947
+        }
+      ]
+    }
+  },
+  "distinct_items_entering_repair": 654,
+  "first_repair_opportunity": {
+    "adaptive_only": {
+      "adaptive": {
+        "already_correct_in_other_draft": 92,
+        "turn1_gains": 97
+      },
+      "n": 291,
+      "ours_adaptive": {
+        "already_correct_in_other_draft": 0,
+        "turn1_gains": 0
+      }
+    },
+    "both": {
+      "adaptive": {
+        "already_correct_in_other_draft": 0,
+        "turn1_gains": 26
+      },
+      "n": 221,
+      "ours_adaptive": {
+        "already_correct_in_other_draft": 0,
+        "turn1_gains": 25
+      }
+    },
+    "neither": {
+      "adaptive": {
+        "already_correct_in_other_draft": 0,
+        "turn1_gains": 0
+      },
+      "n": 3129,
+      "ours_adaptive": {
+        "already_correct_in_other_draft": 0,
+        "turn1_gains": 0
+      }
+    },
+    "ours_only": {
+      "adaptive": {
+        "already_correct_in_other_draft": 0,
+        "turn1_gains": 0
+      },
+      "n": 142,
+      "ours_adaptive": {
+        "already_correct_in_other_draft": 32,
+        "turn1_gains": 38
+      }
+    }
+  },
+  "n": 3783,
+  "paired_margins": [
+    {
+      "budget": 0,
+      "only_correct": {
+        "adaptive": 149,
+        "ours_adaptive": 218
+      },
+      "ours_minus_adaptive": 69
+    },
+    {
+      "budget": 1,
+      "only_correct": {
+        "adaptive": 128,
+        "ours_adaptive": 137
+      },
+      "ours_minus_adaptive": 9
+    },
+    {
+      "budget": 2,
+      "only_correct": {
+        "adaptive": 126,
+        "ours_adaptive": 136
+      },
+      "ours_minus_adaptive": 10
+    }
+  ],
+  "protocol": "same",
+  "total_logical_repairs": 1063,
+  "total_physical_send_references": 1419
+}

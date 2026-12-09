@@ -1,6 +1,6 @@
 # Data and result index
 
-The identifiers and report keys in this index retain the original release schema. For the current paper's numbering and commands, use the [v3.4 evidence map](EVIDENCE_MAP.md).
+The identifiers and report keys in this index retain the original release schema. For the current paper's numbering and commands, use the [v4.4 evidence map](EVIDENCE_MAP.md).
 
 | Additional v2 file | Contents |
 | --- | --- |
@@ -46,7 +46,7 @@ Every compressed JSON Lines file in data/ has one JSON object per line. Cross-fi
 
 ## Numerical report keys
 
-These names identify stable outputs of the replay. For manuscript sections and table panels, see the [v3.4 paper-to-evidence map](EVIDENCE_MAP.md).
+These names identify stable outputs of the replay. For manuscript sections and table panels, see the [v4.4 paper-to-evidence map](EVIDENCE_MAP.md).
 
 | Result | Report keys and evidence |
 | --- | --- |
@@ -55,7 +55,7 @@ These names identify stable outputs of the replay. For manuscript sections and t
 | Per-rule checks | rule_attribution counts applications and correctness changes per rule, benchmark and the union of affected items. A rescued draft can appear under more than one rule. |
 | Error localization (Table 6A) | error_sample groups terminal causes, earliest supported divergences and overlapping query-level flags. syntax_execution_other_missing combines two recorded terminal categories. Layer-1 denotes intent; Layer-2 denotes the final query. mixed_or_review denotes unresolved cases. |
 | MindTheQuery trajectories (Table 6B) | feedback pools the per-item initial, first-feedback and final results and counts valid empty drafts among those triggering repair. The single-feedback arm inherits its draft when no eligible error occurs. |
-| Inference cost and token Pareto frontier (Table 5) | cost gives all eleven item-level cost series, medians, complete-usage medians, missing usage and both definitions of the observed frontier. Only the one-time ten schema judgments and their 2,131 tokens are reported from a separate total. Per-call records for that setup are outside this package. |
+| Inference cost and token Pareto frontier (Table 5) | cost gives all eleven item-level cost series, medians, complete-usage medians, missing usage and both definitions of the observed frontier. The additional NoNotes + 1-FB series is derived from its frozen base and the new sparse repair ledger. Only the one-time ten schema judgments and their 2,131 tokens are reported from a separate total. Per-call records for that setup are outside this package. |
 | OSDB strata and ZOGRASCOPE splits | subsets groups counts and paired changes by the three official ZOGRASCOPE splits and three OSDB strata. historical_strata checks the original selection ranks and final seven historical votes against the frozen labels. |
 | Graph-bootstrap intervals | graph_bootstrap gives the four 95% intervals in bootstrap_pair_order. Draw 10,000 graph samples with replacement for each benchmark, pool the selected questions, and take linear 2.5% and 97.5% quantiles. The RNG uses the recorded PCG64 initial state for seed 20261205 and NumPy-compatible bounded integer draws. |
 | Cross-model and decoding sensitivity panels | qwen and thinking_off give per-benchmark counts, aggregate totals and same-item comparisons. Both use the frozen panel drawn by proportional graph allocation and a SHA-256 tie-break with seed ch7-causal-note-500-v1. |
@@ -92,3 +92,5 @@ The Cypher-RI weight revision is 9cddff46203737c647302081145a9dccfc35cd03. The f
 fce05243da2acb264de08edfaa1e68b992371c8b380f7bbf8582909f7f621a35
 8a8245e86c4b8f61efbcce3664156324086a7a186c3a28850e3ebae01dc83aad
 ```
+
+The separate OSDB score commit documents its original columns. The new NoNotes + 1-FB result (2,277/3,500 on OSDB) is derived from the five-benchmark release ledger, described in [the repair guide](NOTE_FEEDBACK.md).

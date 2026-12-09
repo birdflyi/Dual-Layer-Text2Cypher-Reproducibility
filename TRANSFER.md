@@ -1,5 +1,6 @@
 # Cross-model transfer and routing replay
 
+The table and figure numbers below follow the archived v3.4 layout. For paper v4.4 use [the evidence map](EVIDENCE_MAP.md), including the transfer results in Table 8.
 Run from the repository root with Python 3 and its standard library.
 
 ```sh
