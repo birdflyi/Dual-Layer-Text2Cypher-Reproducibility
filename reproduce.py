@@ -441,12 +441,33 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, help="Write all recalculated cells and comparisons as JSON.")
     args = parser.parse_args()
     report = run()
+    import importlib.util, sys
+    def extension(name):
+        spec = importlib.util.spec_from_file_location(name, ROOT / "scripts" / (name + ".py"))
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        return module
+    report["submission"] = extension("replay_submission").load_report(sys.modules[__name__])
+    require(report["submission"] == json.loads((ROOT/"results/submission_replay.json").read_bytes()), "Submission replay mismatch")
+    report["development_exposure"] = extension("replay_development_exposure").analyze(DATA/"items.jsonl.gz", DATA/"development_exposure.jsonl.gz")
+    require(report["development_exposure"] == json.loads((ROOT/"results/development_subsets.json").read_bytes()), "Development replay mismatch")
+    mtq_zr = report["submission"]["zero_row_policies"]["MindTheQuery"]
+    require(mtq_zr["adaptive"]["K"] == 251 and mtq_zr["adaptive"]["valid"] == 172 and mtq_zr["adaptive"]["K"] - mtq_zr["adaptive"]["valid"] == 79,
+            "MTQ Adaptive false-empty count (79 of 251)")
+    require(mtq_zr["ours_adaptive"]["K"] == 209 and mtq_zr["ours_adaptive"]["valid"] == 166 and mtq_zr["ours_adaptive"]["K"] - mtq_zr["ours_adaptive"]["valid"] == 43,
+            "MTQ Notes+Checks+Adaptive false-empty count (43 of 209)")
+    zog_aud = report["development_exposure"]["zog_official_id_audit"]
+    require(zog_aud["distinct_official_ids"] == 2652 and zog_aud["unexposed_distinct_official_ids"] == 2094 and zog_aud["unexposed_records"] == 2585,
+            "ZOG deduplicated and unexposed denominators")
+    require(zog_aud["checks_without_notes"] == {"R": 117, "H": 0, "net": 117} and zog_aud["checks_with_notes"] == {"R": 126, "H": 0, "net": 126},
+            "ZOG 2,585 unexposed check gains and zero harm")
+    report["table2"] = extension("replay_table2").run(ROOT)
+    require(report["table2"] == json.loads((ROOT/"results/table2.json").read_bytes()), "Table 2 profile mismatch")
+    report["lineage"] = extension("replay_lineage").run(ROOT)
     if args.output:
         args.output.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n", encoding="utf8")
     print("Verified 15,371 items, 15 configurations, 12 item-level cost series, 200 audited errors,")
     print("three feedback trajectories per MTQ item, 397 OSDB flips, two 500-item panels and graph intervals.")
-    print("Table 5 (section 5.3): inference cost and token Pareto frontier in the cost report.")
-    print("Table 6 (section 5.4): error localization, repair turns and per-graph breakdown via scripts/replay_paired_findings.py.")
     print("Configuration            Correct     Micro     Macro")
     for m, r in report["accuracy"].items():
         print(f"{m:23} {r['total_correct']:7d} {r['micro_pct']:8.2f}% {r['macro_pct']:8.2f}%")

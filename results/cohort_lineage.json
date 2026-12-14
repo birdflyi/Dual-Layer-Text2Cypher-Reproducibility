@@ -1,0 +1,48 @@
+{
+  "error_sample": {
+    "n": 200,
+    "grades": {
+      "W": 180,
+      "M": 20
+    },
+    "empty_W": 47,
+    "query_source": {
+      "fivebank_same_1203/independent_r1/zero": 122,
+      "old97_paired_1204": 38,
+      "unified_aux_1204/archive_inputs/zgen": 39,
+      "unified_aux_1204/archive_inputs/zretry": 1
+    },
+    "selection": "old97_paired_1204 / ours W or M; 40 per benchmark",
+    "seed": "ch7-stage-diag-200-v1"
+  },
+  "historical_votes": {
+    "n": 3500,
+    "bands": {
+      "middle": 1072,
+      "easy": 1050,
+      "hard": 1378
+    },
+    "keys": [
+      "direct",
+      "direct-feedback",
+      "ours",
+      "dynamic-icl",
+      "exact-fig3",
+      "adaptive-public",
+      "cypher-ri"
+    ]
+  },
+  "reference_stats": {
+    "n": 3500,
+    "counts": {
+      "event_time": 3208,
+      "distinct": 2179,
+      "multiple_match": 1067
+    },
+    "source_sha": "337563fbca7cf58e5474f376c0996a63c21d219768dee1cf121ec6fa78ec9921"
+  },
+  "unchanged_correctness": {
+    "all": 14097,
+    "external": 10994
+  }
+}

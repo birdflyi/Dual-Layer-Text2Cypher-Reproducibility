@@ -1,6 +1,6 @@
 # Data and result index
 
-The identifiers and report keys in this index retain the original release schema. For the current paper's numbering and commands, use the [v4.4 evidence map](EVIDENCE_MAP.md).
+The identifiers and report keys in this index retain the original release schema. For the current paper's numbering and commands, use the [current evidence map](EVIDENCE_MAP.md).
 
 | Additional v2 file | Contents |
 | --- | --- |
@@ -36,7 +36,8 @@ Every compressed JSON Lines file in data/ has one JSON object per line. Cross-fi
 | --- | --- |
 | ri | Cypher-RI, author weights and 4,192-token context |
 | filter | Schema Filtering |
-| direct / enhanced_direct | Direct / Enhanced Direct with the public checks |
+| direct | Benchmark-specific original prompt, native parsing and read-only guard. |
+| enhanced_direct | Same Direct draft with public checks and read-only guard. |
 | ours | Enhanced Dual-Layer, with generated note and full checks |
 | dynamic / ours_five | Dynamic ICL / dual-layer with the same five retrieved examples |
 | direct_fb / ours_fb | Direct / dual-layer with one error-triggered repair |

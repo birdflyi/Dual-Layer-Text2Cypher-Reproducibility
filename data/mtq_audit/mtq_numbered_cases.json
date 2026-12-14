@@ -1,0 +1,1033 @@
+{
+  "mindthequery:7a4191d2cd7b969bddee6e1d": {
+    "selector": "original_index 798",
+    "source": {
+      "id": "mindthequery:7a4191d2cd7b969bddee6e1d",
+      "release_mtq_index_0based": 1153,
+      "graph": "healthcare",
+      "source_file": "Train_Test_Splits/Manual/healthcare/test/Complex_Retrieval_test.json",
+      "source_index_0based": 10,
+      "upstream_uid": "healthcare_data_3_1_2_6_Complex_Retrieval_798",
+      "original_index": 798,
+      "upstream_id": 570,
+      "ref_query_sha256": "ebe6b3e888683c3729cf58b7f72e54551cdf83b4256f553975b4c986531d2687",
+      "reference_rows": 0,
+      "order_rule": "BAG",
+      "frozen_policy_concerns": [],
+      "upstream_annotation": "manual",
+      "upstream_manual_logical": "1",
+      "upstream_manual_result": "0"
+    },
+    "trajectories": [
+      {
+        "configuration": "adaptive",
+        "turn": 0,
+        "final": false,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          2,
+          2
+        ],
+        "flags": [
+          "both_empty_equal_arity"
+        ],
+        "query_sha": "1d370955aaae13ef61ccbf9acd9b1e98126b5e0593e193bbad5ab861ad23605f",
+        "score_sha": "a83fe0c07bdf0678c630f4ee62f4e829bde9748a34071fa22ed903140594a5bd",
+        "reference_sha": "9c8c3cda1334a1b704fb5176940060cd9ae79f9998397b65afc332664c46f001",
+        "answer_sha": "5539210032a9b0e51d871e5ba1106f94f9744c6cddb9caae483680870d732b15",
+        "score_reply_sha": "c64f07cf71a81b71334fcca54bb36794af773cf36f6aadac4e446df1db63f653"
+      },
+      {
+        "configuration": "adaptive",
+        "turn": 1,
+        "final": false,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          2,
+          2
+        ],
+        "flags": [
+          "both_empty_equal_arity"
+        ],
+        "query_sha": "5a97b0e02353366924b684b0365457ac01c696eb18d5b7903f90b91da08fb7b4",
+        "score_sha": "5a61f202c9ee3c39ccc68f87512427b5403c8f5486fdf084d3b5d18eb1bdc62d",
+        "reference_sha": "c9d041e1d3f0321c2250ef8a0310ecc10441496562cf05e3db7632504a21d42b",
+        "answer_sha": "6fcc74f94707bdcb982e17f7171eba0fb2af6a05b247f1c4f3cba28da5cd908b",
+        "score_reply_sha": "0d7ac32b9eeb9345c6dd01edaa5439dc1d73285017c52294d3695f3bcecefba7"
+      },
+      {
+        "configuration": "adaptive",
+        "turn": 2,
+        "final": true,
+        "grade": "M",
+        "reason": "MODEL_OUTPUT_LENGTH",
+        "query_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "score_sha": "46d89e53f01051a257aab85134504f0e9563554c95322fb61b73ed5c1d2036a5"
+      },
+      {
+        "configuration": "enhanced_direct",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          2,
+          2
+        ],
+        "flags": [
+          "both_empty_equal_arity",
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "a194e6ca05a566f7b51c6f0fad68ff087412a5247519152cd0c791d70bffd7ab",
+        "score_sha": "aed056d4f8689eff7f0b40df35553d56531db867732acbcaec537e3c724ffbd3",
+        "reference_sha": "8d8bfb65f85eacc61b814a6e114128414f7cefad203133777e91ca7d763a1ac6",
+        "answer_sha": "1d8d215d0714fa423a5408870887c4c331376d380fe5301882faf6e5ec3c92a8",
+        "score_reply_sha": "3e38f7b9b13fb71edfa12397064a0e3c688e00a104c398ca202b50604e712639"
+      },
+      {
+        "configuration": "ours",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          2,
+          2
+        ],
+        "flags": [
+          "both_empty_equal_arity"
+        ],
+        "query_sha": "9a46da8a8efed9f26f238ef7e9ebf38e6d6304cd4156a0957bab46eca177f32b",
+        "score_sha": "4b6e80ad067b3108ba604c8916852911ee29ad845d7eefd5f95d16def1ff4dfb",
+        "reference_sha": "e6da1a2a4720cca85ae7dcec1b2db846a99802f2ac77d4e5c7f92a5dba45b2ef",
+        "answer_sha": "39c8a4aac32677f9577b05605d55b04dcc0c151e4542127725011eda25f99a5a",
+        "score_reply_sha": "c6a0655b44c7f30d9e960e19c43d84a7a8f11e83f905010c86f71a18a305797c"
+      },
+      {
+        "configuration": "ours_adaptive",
+        "turn": 0,
+        "final": false,
+        "grade": "W",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          1,
+          2
+        ],
+        "flags": [
+          "both_empty_arity_only_rejection"
+        ],
+        "query_sha": "731e36eadf98d137891a8b0250615c47f5d301c11268d1687c7819de82444bb9",
+        "score_sha": "ba59389ecee3a254f9c9ae3219ba48de3fd9b84ab8d5a84cb0d543fe12f5d2f3",
+        "reference_sha": "69f73246493b578870f06419d188cddb431840e7fbd532701509eda6fdd73071",
+        "answer_sha": "4c06e880d3089f9ee1245ebc1ae8233f2cc63b4c984395554781109b6eb943d3",
+        "score_reply_sha": "25c057ecc9db160ae3b0357b045d89e0fa5dcd9125c6f628cfc9b81b84d3a484"
+      },
+      {
+        "configuration": "ours_adaptive",
+        "turn": 1,
+        "final": false,
+        "grade": "W",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          1,
+          2
+        ],
+        "flags": [
+          "both_empty_arity_only_rejection"
+        ],
+        "query_sha": "ed23b96bbdae72996bd7cd4d0e423f030424f744804a170877aee5ae33c11dbc",
+        "score_sha": "99dde7afda6aeff83bc6deeb77d2d43c560c3d7cda3eeaf73151694bb742b312",
+        "reference_sha": "39011efa92596172256d2f3d3f3378173257d221a47b2bb30f60ae3e936ebb65",
+        "answer_sha": "8bf71044bc2220fe69615285ad81e02f62f35eaee94e2d1e59bb1b091239471a",
+        "score_reply_sha": "cb037312837e9dd92eb775043ab85399314624e185750a9c38d74622ae3fd62c"
+      },
+      {
+        "configuration": "ours_adaptive",
+        "turn": 2,
+        "final": true,
+        "grade": "M",
+        "reason": "MODEL_OUTPUT_LENGTH",
+        "query_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "score_sha": "3419a6dd4df77735faecd0d2695cbd5121df8b03fc8f582fd5b162801e646567"
+      }
+    ]
+  },
+  "mindthequery:72600f446e27b985dd7c4f7c": {
+    "selector": "release 1-based 1074",
+    "source": {
+      "id": "mindthequery:72600f446e27b985dd7c4f7c",
+      "release_mtq_index_0based": 1073,
+      "graph": "bloom50",
+      "source_file": "Train_Test_Splits/Automated/bloom50/test/Complex_Retrieval_test.json",
+      "source_index_0based": 67,
+      "upstream_uid": "bloom50_data_3_5_2_6_Complex_Retrieval_88",
+      "original_index": 88,
+      "upstream_id": null,
+      "ref_query_sha256": "571c46755348fc5f2e6a7459faa2cd19d8794b405660d523ebeea5b99ea5cd8d",
+      "reference_rows": 3,
+      "order_rule": "BAG",
+      "frozen_policy_concerns": [],
+      "upstream_annotation": "automated",
+      "upstream_automated_runtime_passed": 1,
+      "upstream_automated_result_passed": 1,
+      "upstream_automated_content_passed": 1
+    },
+    "trajectories": [
+      {
+        "configuration": "adaptive",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          3,
+          3
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "e3219e62af56c4466bba4f290e8291029e5a817c7db936ccaf67f3774a2efc9f",
+        "score_sha": "67685ce8c1b9870a81100de1b52c18e55ea447a6b0536ad893c6a91a8817aa2b",
+        "reference_sha": "4e9a7ba5cdc972cc8aee6d7ee698dde8b0c59ff2c6217902a03b92d11add1283",
+        "answer_sha": "928536639c49a2deb37385b72cb05988f61752c2233845ecf5ecc6ff01dffe42",
+        "score_reply_sha": "0a9e6f71ed1c3e9cb80c04e58a765734fb54654b7571a7496ae63c759377fb92"
+      },
+      {
+        "configuration": "enhanced_direct",
+        "turn": 0,
+        "final": true,
+        "grade": "W",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          3
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [],
+        "query_sha": "ec85e6a83a6623fedf0d3d4b6494255d39da90deb63eea1128350b3457f2747d",
+        "score_sha": "b294d7217d764a3a7a1a92839edbf6aa7734c72690fd887fffb90b423963aa07",
+        "reference_sha": "e8c45dfb907b96c938d4d572f77e8cdfd9d5cae79465030374bda91fdbc3a873",
+        "answer_sha": "236fc90e296383e89313fdd787fc634abb0bb2a9657bd82a5d5423d7fed3363c",
+        "score_reply_sha": "cf9abe8fe878339076f76f39d2543488e0a97ddefb1f224f507bd333b12d6fa3"
+      },
+      {
+        "configuration": "ours",
+        "turn": 0,
+        "final": true,
+        "grade": "W",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          3
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [],
+        "query_sha": "ad90103d9ace6242565922b86d3a893675ab44c0d7d978cd19bf9d14ab9f501f",
+        "score_sha": "fd5d6254b95f2e98af41280d542e9d3dda23a23c9d31116e77e08ad56c4c86aa",
+        "reference_sha": "170ea7d70bcbabba6beb7f649e8da187d2b859534ab735096d55b51b3975ce2d",
+        "answer_sha": "313b2bc3c74b46588bb71bee5c8d15321f06bb744a8247e718faeec3ed29d978",
+        "score_reply_sha": "75ca0eed0ee51441b37c09ddbe9543877cf15a592596663a785e7ad9de986c1b"
+      },
+      {
+        "configuration": "ours_adaptive",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          3,
+          3
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "eefba774f48b9bd74269e057706af9ddb2b6586cd63eb427743b247e89f69076",
+        "score_sha": "9e5f1333fbc3f410281cc3938a359138a5a1b842d3baf31682da06d2cc183748",
+        "reference_sha": "30d5d63a8642b5a9ec5a23c058adf4203fc1f5de179be22932b86aff90398980",
+        "answer_sha": "4c0a50b60dc543c6a5f42b941d600c33872c5e9473aa7ebe50db0f4495dd393c",
+        "score_reply_sha": "2a540212f5c0362214df26f66b54232fd57a3eb70a8f3a908b6e16b123fc1538"
+      }
+    ]
+  },
+  "mindthequery:729a8fabe8baa5bae5e5003d": {
+    "selector": "release 0-based 1074",
+    "source": {
+      "id": "mindthequery:729a8fabe8baa5bae5e5003d",
+      "release_mtq_index_0based": 1074,
+      "graph": "healthcare",
+      "source_file": "Train_Test_Splits/Manual/healthcare/test/Complex_Retrieval_test.json",
+      "source_index_0based": 89,
+      "upstream_uid": "healthcare_data_3_1_2_6_Complex_Retrieval_907",
+      "original_index": 907,
+      "upstream_id": 649,
+      "ref_query_sha256": "a266a6449f43e18d9e1d2e97bc58ddde14994e4819735b3b72157cfbcd7aa901",
+      "reference_rows": 0,
+      "order_rule": "BAG",
+      "frozen_policy_concerns": [],
+      "upstream_annotation": "manual",
+      "upstream_manual_logical": "1",
+      "upstream_manual_result": "0"
+    },
+    "trajectories": [
+      {
+        "configuration": "adaptive",
+        "turn": 0,
+        "final": false,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [
+          "both_empty_equal_arity",
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "f18335199a84ca968aced3f7ad5e5ca2996d7cc1c9e48b2f345df371c66c3424",
+        "score_sha": "42a5dc5da850a565fb2cab2282eda1afe347ac8cd060966a323e5c792cc78770",
+        "reference_sha": "76e084d7cced7c2d4f4fca3c1153bb08b2c807e3dbb33f82483043d83fafa25b",
+        "answer_sha": "e09877b935c4eab7e1708ee7e0aa360f44d0e09ac53e923e0e8f89a96622ffa5",
+        "score_reply_sha": "8a636ffaa644643157405b62b0f1214d4ee54df5153c3618086768766793b89c"
+      },
+      {
+        "configuration": "adaptive",
+        "turn": 1,
+        "final": false,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [
+          "both_empty_equal_arity",
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "b961a58bd9ab84e696e4f00d4e7d5af748d0a02ea4b666be83dc06fa79625a00",
+        "score_sha": "61a987d78c74d348e752fccdcf9b43b26a33b6eb4a3e04918f280773eade181e",
+        "reference_sha": "cd2c7443ae6e360eba53dcab928694bf647bce42ea671d06400887de328fc8e4",
+        "answer_sha": "72e4048af77b007c7b4d97fe0cef4f8137bda4b331d7a9600533631568f0cf36",
+        "score_reply_sha": "734dc39d9c484cd7307ecef219de402cc0cf45ddadc96d8a78efa31e57d726b7"
+      },
+      {
+        "configuration": "adaptive",
+        "turn": 2,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [
+          "both_empty_equal_arity",
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "0f932f1792576cbadd71a678fcc37db3978a7e3c3c359155081b0f0be1c51a3a",
+        "score_sha": "22967600c2aee7cd85689260833ba6e722c51c2f89c99400b8b1859c044dd4d7",
+        "reference_sha": "afd04e454b09e01b4980e1f19154aab831d55ad92753a08ee505bae5d89b33aa",
+        "answer_sha": "4dcd6559602f538b0a5081bd442c1e6162a6b436ccdb64a2709b91031bc80b6d",
+        "score_reply_sha": "d094d09b1163d8d24852e87c1f29bcda6306c72e4d53ac5fff02158d902b2ef1"
+      },
+      {
+        "configuration": "enhanced_direct",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [
+          "both_empty_equal_arity",
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "3f13ad6781258d2322b8b9f416bf0644e46006d6ad3f12468fa7c994976dec91",
+        "score_sha": "a5de1f1359824668d8bf0cb809db04d84aea2ed3ca9d6082f5dd1aeccb6918c2",
+        "reference_sha": "e158cd75633894c57327dbd1cc35679838490e7d128492150050f04d720d80ed",
+        "answer_sha": "d673198713855271b47afe64da6af26ec686217128ce1c45fa6cf7edbfcdcbc0",
+        "score_reply_sha": "333ab87c6b0b97b517b3bb6372fce8c4ec4ca19f93f6a3e61367e08780f2b12f"
+      },
+      {
+        "configuration": "ours",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [
+          "both_empty_equal_arity"
+        ],
+        "query_sha": "f34d2437d5930d5161c281ec86b936c8dbf533bc5893fb1ba35845635d4c7652",
+        "score_sha": "a5de1f1359824668d8bf0cb809db04d84aea2ed3ca9d6082f5dd1aeccb6918c2",
+        "reference_sha": "81f8485f45fb2f80e1bb0d15cb7f41357a525fa2655d3dab6693c2a171e7a99a",
+        "answer_sha": "82e28b0a1966c05085bb73a5fb640ccfac89c7770ac21f07e975a4bd36d97fe8",
+        "score_reply_sha": "7b0774711002b824c3438da1a33a5fbbe5610cd151c03e7ed4bb2d8bf5161e1a"
+      },
+      {
+        "configuration": "ours_adaptive",
+        "turn": 0,
+        "final": false,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [
+          "both_empty_equal_arity"
+        ],
+        "query_sha": "a266a6449f43e18d9e1d2e97bc58ddde14994e4819735b3b72157cfbcd7aa901",
+        "score_sha": "0512eae270def3dd0e19ab7ffc7351ea22d9729a596ff01cb643b226d9aa9660",
+        "reference_sha": "9495e28a62875014e47ace4ea06cd7860926b099cd410c2f80028d36719cfe87",
+        "answer_sha": "1b97576fdcd3ef0026c109b1b72358569174d690ad134ba6f497dc41568dac1e",
+        "score_reply_sha": "a84e0fecbf4bf006c9cd525cd594e445c9cd715ec566c52f8c8426f9bda06077"
+      },
+      {
+        "configuration": "ours_adaptive",
+        "turn": 1,
+        "final": false,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [
+          "both_empty_equal_arity"
+        ],
+        "query_sha": "f0b7e07ec40156df2c94b30c4f657f35d82603979d445cafdde039d2c0c5886d",
+        "score_sha": "b45fb1422e18c834dbf53978a5ecab255a8995b38df79c037622e4863b3b8be4",
+        "reference_sha": "782595b081a5a9ddb3a5f54ac095474a1d02c9b621f79c9bedd976d7c4b4daeb",
+        "answer_sha": "170e5fd11fb8e64e6397156759e71780d99e84418109cb39b498ca2265691a5f",
+        "score_reply_sha": "23500f1eb6bf4e7ce0e24c46f5e372f9919c11703e4197bbf0e687bedd1754fa"
+      },
+      {
+        "configuration": "ours_adaptive",
+        "turn": 2,
+        "final": true,
+        "grade": "M",
+        "reason": "MODEL_OUTPUT_LENGTH",
+        "query_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "score_sha": "16bc71f217ad5d3c12c17739add4c12b9962f08482ee29de953b7fe0c6f4698c"
+      }
+    ]
+  },
+  "mindthequery:592473e931ea06703f00ab9d": {
+    "selector": "release 0-based 798",
+    "source": {
+      "id": "mindthequery:592473e931ea06703f00ab9d",
+      "release_mtq_index_0based": 798,
+      "graph": "healthcare",
+      "source_file": "Train_Test_Splits/Manual/healthcare/test/Complex_Retrieval_test.json",
+      "source_index_0based": 211,
+      "upstream_uid": "healthcare_data_3_1_2_6_Complex_Retrieval_1079",
+      "original_index": 1079,
+      "upstream_id": 771,
+      "ref_query_sha256": "f41fe2cad140b311f90250cbbb7956f374d2f32fc9f5bea77c61576f5024313f",
+      "reference_rows": 1,
+      "order_rule": "BAG",
+      "frozen_policy_concerns": [],
+      "upstream_annotation": "manual",
+      "upstream_manual_logical": "1",
+      "upstream_manual_result": "1"
+    },
+    "trajectories": [
+      {
+        "configuration": "adaptive",
+        "turn": 0,
+        "final": true,
+        "grade": "W",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          1,
+          1
+        ],
+        "arity": [
+          1,
+          2
+        ],
+        "flags": [],
+        "query_sha": "baa19c0e6c8d4a06b0070c464a619eee54c299aedd52ecacfda4890a487e6010",
+        "score_sha": "7bbccd1b6eea623a8bec0ecfd58807b9575d7f5eea980e0ed5135b620000ff7f",
+        "reference_sha": "f568741700c9e5fe29306022e5ae3dc234d557e45a1b933e9c88e409fae33e37",
+        "answer_sha": "48cadeda4afbfc108bae9fb891425abb913f73f47edc1ad233a7a1b99780e6f5",
+        "score_reply_sha": "bc2424c435f947526a6adc8843adb67e4a77a7a4f7da70ac88b0c80ed44ebeab"
+      },
+      {
+        "configuration": "enhanced_direct",
+        "turn": 0,
+        "final": true,
+        "grade": "W",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          1
+        ],
+        "arity": [
+          1,
+          2
+        ],
+        "flags": [],
+        "query_sha": "5b187db6b267df643cd77e1918d67719dd4cbf925f134a43bd372c5ee984fb91",
+        "score_sha": "88f61b221fe58eba544f9c5a33f43a250b223e6ee44bd66ab5c17a344727a9a8",
+        "reference_sha": "f3c567747ed72044f4f27e79ecf1295b3756a5c98c2ec4383c933858451fae5e",
+        "answer_sha": "6b52796c25d6d3973d1f2858d8933f108a1c4e3f277b457e3e632cdac4368d47",
+        "score_reply_sha": "2f7ab2c22eaed756a75dfb84186cf624593f56a4a7cbd78464cd58a815c3db30"
+      },
+      {
+        "configuration": "ours",
+        "turn": 0,
+        "final": true,
+        "grade": "W",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          1,
+          1
+        ],
+        "arity": [
+          1,
+          2
+        ],
+        "flags": [],
+        "query_sha": "01b48d621e5a7e780538fcf038ee22a31960603f5e1e2bf30b7c142ec6f4aa97",
+        "score_sha": "88f61b221fe58eba544f9c5a33f43a250b223e6ee44bd66ab5c17a344727a9a8",
+        "reference_sha": "dd62c523689765b39a09814f5da04f58a838bef789fa6ce07cb3477ef1331547",
+        "answer_sha": "3e36bb7b84e34d4b9e45e3cf7ebf8aa868db23cba1870daf379429f6429d7595",
+        "score_reply_sha": "5de48cb7e84933f998876d9a6c9110ef84c603d0830775db324230e8704f91db"
+      },
+      {
+        "configuration": "ours_adaptive",
+        "turn": 0,
+        "final": true,
+        "grade": "W",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          1,
+          1
+        ],
+        "arity": [
+          1,
+          2
+        ],
+        "flags": [],
+        "query_sha": "cf20b0790d10807e1df7099649587a4b2684955bbb3aed7e01ba10d267b97453",
+        "score_sha": "ea884a0600a0c71942128b4e9e7a0c2b4ca5f630fd0941ce9ad33f6fbb928b21",
+        "reference_sha": "28160a717a2cf39f3bc0dba364ecfd87116cc88c798cafa1a837a5c393562ec8",
+        "answer_sha": "fba97bfa4507720fec7b4745dba2df423f3cf9295025adfdf49024ad80436115",
+        "score_reply_sha": "35f48f1a87e3a440cb19dabdaddff1ad40e818e579a46ed241db8799c7ec078f"
+      }
+    ]
+  },
+  "mindthequery:58b9bce79958af0f9edf44a4": {
+    "selector": "additional release 1-based 798",
+    "source": {
+      "id": "mindthequery:58b9bce79958af0f9edf44a4",
+      "release_mtq_index_0based": 797,
+      "graph": "wwc",
+      "source_file": "Train_Test_Splits/Automated/wwc/test/Simple_Aggregation_test.json",
+      "source_index_0based": 20,
+      "upstream_uid": "wwc_data_3_3_2_6_Simple_Aggregation_228",
+      "original_index": 228,
+      "upstream_id": null,
+      "ref_query_sha256": "e1c9cf823810b7f17cc2f241319332f7a4719eeccc5f8be14fc0380d4d188a6f",
+      "reference_rows": 1,
+      "order_rule": "BAG",
+      "frozen_policy_concerns": [],
+      "upstream_annotation": "automated",
+      "upstream_automated_runtime_passed": 1,
+      "upstream_automated_result_passed": 1,
+      "upstream_automated_content_passed": 1
+    },
+    "trajectories": [
+      {
+        "configuration": "adaptive",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          1,
+          1
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "8f29271e3cf25a62978ad2745583b9d3d490e78d2bd0381c4211c7d7584e57f2",
+        "score_sha": "b77cf79bd0934242cad8a1a7581763cb9cf2ee6888ee0972f8b1be7f40ed01d1",
+        "reference_sha": "45cc94fc766bdf118ca8b1f0fd2f3e032ed51cf8c98402f4b441c5d60202f43a",
+        "answer_sha": "2148346771f08cd8f95be61bcd6c469a423d09fa317c923bbb878adbacb08d6b",
+        "score_reply_sha": "5561a4a36803dd0ce9f029e6b067e423e5f40c9245abdd7646984c2171a987ac"
+      },
+      {
+        "configuration": "enhanced_direct",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          1,
+          1
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "a4483c6df078237aade51f603101f4af92f9b082c057c370d7d49f3afdbe3aa3",
+        "score_sha": "474c066900dca3b629f1a3b9ed9647cde256445733e620ab000e01e5ceb5a5a3",
+        "reference_sha": "d9bdb94bb9da1d89fb976c28962459f28225704fdfee26bd4d79e9a79d3e2528",
+        "answer_sha": "87253bb96ffd05b48da1afb9cd025b9845fd8e010421f80b6d3536c4ef2c5157",
+        "score_reply_sha": "346587a812e21639400ebecda7c6cadef93c2b32cea551d416cd22fcfa6cc03c"
+      },
+      {
+        "configuration": "ours",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          1,
+          1
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "63366541ffb330090ea4f822552120db2dc05d8f698870c491dddf2e6413d36c",
+        "score_sha": "b6b93c9786b5d32723fa9f9875d7803d372a531722cf4ad194d937a00ad953e0",
+        "reference_sha": "f146e095561f9a0f61673e45ef2b94b3130f9a6a1f42bdd17b1f5d520efba1b6",
+        "answer_sha": "8c1c2a23ef165dcad7d44081c7d3683bfb1e54bddf7239b04b866fd88e7a8bbb",
+        "score_reply_sha": "4e45540f72b948dc5e7c305c85c33e4099609e9f57a54582122b703b961dce56"
+      },
+      {
+        "configuration": "ours_adaptive",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          1,
+          1
+        ],
+        "arity": [
+          1,
+          1
+        ],
+        "flags": [
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "63366541ffb330090ea4f822552120db2dc05d8f698870c491dddf2e6413d36c",
+        "score_sha": "296e962137919ad098859c3a197bc829341a24babfb4d159cf40fc8723a1d3d3",
+        "reference_sha": "f146e095561f9a0f61673e45ef2b94b3130f9a6a1f42bdd17b1f5d520efba1b6",
+        "answer_sha": "8c1c2a23ef165dcad7d44081c7d3683bfb1e54bddf7239b04b866fd88e7a8bbb",
+        "score_reply_sha": "4e45540f72b948dc5e7c305c85c33e4099609e9f57a54582122b703b961dce56"
+      }
+    ]
+  },
+  "mindthequery:0e1676dbde806c269570a438": {
+    "selector": "original_index 1074",
+    "source": {
+      "id": "mindthequery:0e1676dbde806c269570a438",
+      "release_mtq_index_0based": 131,
+      "graph": "healthcare",
+      "source_file": "Train_Test_Splits/Manual/healthcare/test/Complex_Retrieval_test.json",
+      "source_index_0based": 208,
+      "upstream_uid": "healthcare_data_3_1_2_6_Complex_Retrieval_1074",
+      "original_index": 1074,
+      "upstream_id": 768,
+      "ref_query_sha256": "13af445ace87d8acca7cf9544b60e4ee783c97b96ca1942efa6aa67193647c7f",
+      "reference_rows": 0,
+      "order_rule": "BAG",
+      "frozen_policy_concerns": [],
+      "upstream_annotation": "manual",
+      "upstream_manual_logical": "1",
+      "upstream_manual_result": "0"
+    },
+    "trajectories": [
+      {
+        "configuration": "adaptive",
+        "turn": 0,
+        "final": false,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          2,
+          2
+        ],
+        "flags": [
+          "both_empty_equal_arity",
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "127cce97d2678ac3439f8329366ac40f1c10f4033202e845cc651e8c44a705db",
+        "score_sha": "0c86e9d509533d055a31b6e0a6d06d81896e83c8211582961265db5bc0655b8f",
+        "reference_sha": "8fd73a75b357753e915a5944c5cfc5ba191710086678626b647ba458dcff19d2",
+        "answer_sha": "6b712990e2202e24e2a642c624a026f9e61d0d8dabcacaf62b4d74f0a2e91ac4",
+        "score_reply_sha": "7ce5b74d855b1bdaef832c241b1566db4bfd2e93f50507e9aac97e087e994668"
+      },
+      {
+        "configuration": "adaptive",
+        "turn": 1,
+        "final": false,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          2,
+          2
+        ],
+        "flags": [
+          "both_empty_equal_arity",
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "cdb66a3854049e93bce220d4e67b5af5730c6f9eacbbb3c71e460d39480d9920",
+        "score_sha": "c6d2a2b5f192e5f68b59217ca7946c233c7f065f55c5c9f65073ba2c9e70c860",
+        "reference_sha": "5e26e6303ddd841b8b4101bf4b04e0e65baadbf41dea0a631a361d11e465608c",
+        "answer_sha": "0158c1754757b4166a3415902223072f4cc0f6c8a039954a07b90a8358174092",
+        "score_reply_sha": "a2ad4b99e09d477810b787287d4c98f5df350036f646b3a956fd1fc504deb234"
+      },
+      {
+        "configuration": "adaptive",
+        "turn": 2,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          2,
+          2
+        ],
+        "flags": [
+          "both_empty_equal_arity",
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "9a62be1081d6bd8dac65bd15c0057b9084d3bc062865de3628b7735e83ce1878",
+        "score_sha": "30d09b4694e37e8c54722cea01799b380a9ba8e4eec618e9f72e5dd047a312af",
+        "reference_sha": "d91c835704c3bac32c1da28573f046b07eacb9bb7cec5cfe2c96467fe00dbef1",
+        "answer_sha": "73de74ac25391cc0c3772f0054e01c143f5e68c8bb516ffebb23ce39368e8d96",
+        "score_reply_sha": "bd358890b57178ff6f5c0b7bcd7bdb3ceb6dabe1d55f16524bbf5db8df0b584a"
+      },
+      {
+        "configuration": "enhanced_direct",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          2,
+          2
+        ],
+        "flags": [
+          "both_empty_equal_arity",
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "4fc74891c3f262507fd5352f0e7dca3a1b02548043a5da5e4b1bae5f316dcec6",
+        "score_sha": "4ef087249daa527333c8bee06cf7a50d8dd90ad76bda0c69c3f5648361454dd4",
+        "reference_sha": "88405e8b44f1412589a352900a9cf442d70eb44dc51fc6eaa5b1375e9bec5b04",
+        "answer_sha": "f0e21b26b0253f18942a5e1bccc051bacb2644ea6f2c4ab9aa11cbe5d03b6af2",
+        "score_reply_sha": "e6a3f73b8fe7cfd996e4e8a0eb419bff69f6bcf40bdf8c4a53d90d232529ceb7"
+      },
+      {
+        "configuration": "ours",
+        "turn": 0,
+        "final": true,
+        "grade": "W",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          1,
+          2
+        ],
+        "flags": [
+          "both_empty_arity_only_rejection"
+        ],
+        "query_sha": "d97a297c6dc4861bc4c7a62fed2610e3d8493bd09e95c39842093bce19533e03",
+        "score_sha": "8b6e827f107cf02796ec2f09088205ec9d8d081082c165344b437d72ccd23952",
+        "reference_sha": "4f67ca6794d7fb0ced5d5a4f92fd25b91e2d81ec187c41d45703173320694552",
+        "answer_sha": "7644cdd32f56833e76f571dd8045d734d8d8e673925572e8ca711ae98a95cc4d",
+        "score_reply_sha": "34275e47a975531259902ea1bf85d36cd8b597ec9e92af6a641f0a06d1088f64"
+      },
+      {
+        "configuration": "ours_adaptive",
+        "turn": 0,
+        "final": false,
+        "grade": "W",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          1,
+          2
+        ],
+        "flags": [
+          "both_empty_arity_only_rejection"
+        ],
+        "query_sha": "dbe7d9f4efb313446062e072ffde0d16e8e7ba0a2902689eb0e86d3c52e1ea8a",
+        "score_sha": "56293de0de28be9e9bed856ce04d978ec6e63bbedc72d5060546a2694fcb2b39",
+        "reference_sha": "ac79c768d68ae97795bc6bd62bf2a68905be48f03e2973986c9bb538c26815c3",
+        "answer_sha": "e12bf431560d7ecae471cc4664aebbdab66605e83bfd1aa5dde5358a97b4a2c2",
+        "score_reply_sha": "f0add0d6c8f97d272f56af4dc5267117da2c650fe2c01238a93f1f5f057c6b05"
+      },
+      {
+        "configuration": "ours_adaptive",
+        "turn": 1,
+        "final": false,
+        "grade": "W",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          1,
+          2
+        ],
+        "flags": [
+          "both_empty_arity_only_rejection"
+        ],
+        "query_sha": "d9464a59cd395ea5ccb46b636e24ad40fe837e7ab44f946faf8dd7f6ddb3cb58",
+        "score_sha": "5c65ac12160c09c7ea26bca2a23e4d3bb98aebe1ef9679b8ca07916312a8b283",
+        "reference_sha": "74945290b6401b88560b4332b83e6967518e252760f6b0ef1754488a1c95dc12",
+        "answer_sha": "428c1bebce4fa03fc1990eca035c2e910a65378b29ade66050d5e500c3c63c7e",
+        "score_reply_sha": "dd8a01c9f8871aa48b668f6cab14dca28cd720fa45880587f6edbb678d64cd75"
+      },
+      {
+        "configuration": "ours_adaptive",
+        "turn": 2,
+        "final": true,
+        "grade": "W",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          0,
+          0
+        ],
+        "arity": [
+          1,
+          2
+        ],
+        "flags": [
+          "both_empty_arity_only_rejection"
+        ],
+        "query_sha": "56f6713e71e34b027b084eca5d15fc0aae7d7b71971e1410673d907c86ea084f",
+        "score_sha": "9700afe5fce924901a21ac3b0154fc549fd82f2fa95367598c00017d393ff2ee",
+        "reference_sha": "e1e6c92f64ad969f713f460720026b26b047e666ea172fba183af9c3786ec802",
+        "answer_sha": "603abc46928e347db6798547d7366bcbe97f4e58052f03ba279ae9098e5a1a10",
+        "score_reply_sha": "3465f4525accdc2a478f66d9bd5cc26f52cc80bed0c68b41c0f00e1ce1394d2c"
+      }
+    ]
+  },
+  "mindthequery:ccf4cfd48dc7808d7382e5ea": {
+    "selector": "upstream entry id 798",
+    "source": {
+      "id": "mindthequery:ccf4cfd48dc7808d7382e5ea",
+      "release_mtq_index_0based": 1913,
+      "graph": "healthcare",
+      "source_file": "Train_Test_Splits/Manual/healthcare/test/Complex_Retrieval_test.json",
+      "source_index_0based": 238,
+      "upstream_uid": "healthcare_data_3_1_2_6_Complex_Retrieval_1116",
+      "original_index": 1116,
+      "upstream_id": 798,
+      "ref_query_sha256": "3a734a08b7dc42d564c077cf5388bf50aa7d435ec706937d63e4da63e47c93d6",
+      "reference_rows": 38,
+      "order_rule": "BAG",
+      "frozen_policy_concerns": [],
+      "upstream_annotation": "manual",
+      "upstream_manual_logical": "1",
+      "upstream_manual_result": "1"
+    },
+    "trajectories": [
+      {
+        "configuration": "adaptive",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          38,
+          38
+        ],
+        "arity": [
+          2,
+          2
+        ],
+        "flags": [
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "409fea5138e3eb886a736ecb059f1550b9f92289f99185dea76840241221f05f",
+        "score_sha": "c441a03eb2a116c07367b62b5ed602406ffc3ae26089167b96b4510e3c553c40",
+        "reference_sha": "f37e4b6a23f59a074348dc05a54b06f8c807a6e12963e7703eb2ad0240e70f0b",
+        "answer_sha": "eed5553d66fef602c2bb239e72f9d1f91689646841f74cbb77e7f75f6c307bf0",
+        "score_reply_sha": "869d9cee6a9b37b1caa8b2dd057b41e0732367358c630194a5f6b52c52a94558"
+      },
+      {
+        "configuration": "enhanced_direct",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          38,
+          38
+        ],
+        "arity": [
+          2,
+          2
+        ],
+        "flags": [
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "e89aea0dcb9dc481797ce16c2da1fa288159ba98e1fcd13cb861bf924dad5301",
+        "score_sha": "a5de1f1359824668d8bf0cb809db04d84aea2ed3ca9d6082f5dd1aeccb6918c2",
+        "reference_sha": "38bc6aac6a5b10da0b551273bb7dc21bda2d732a58453990648bfe1731b8352f",
+        "answer_sha": "b48a942fc6b8e890cc107bdeff6c651adb8411cee844333224699cde8730b0bf",
+        "score_reply_sha": "5a41e23b9a64c2ade556595c17a4b7660f8a92921d49d51eb63c3bc34c620530"
+      },
+      {
+        "configuration": "ours",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          38,
+          38
+        ],
+        "arity": [
+          2,
+          2
+        ],
+        "flags": [
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "455a25269466c89c482ee7c41b0c8adbb1779d5d869df2b412cd3de4268c4271",
+        "score_sha": "a5de1f1359824668d8bf0cb809db04d84aea2ed3ca9d6082f5dd1aeccb6918c2",
+        "reference_sha": "fe7724c704e5019686b3eff2cd39c3dc522082645d9c93fd15390d9208972970",
+        "answer_sha": "a8f75ba20c6dd9e0eea5a957430f653d7c5f72c4f0444ddc1503521fa7efbcac",
+        "score_reply_sha": "10d2ccda99cca8f7c21a4b4f295bc42b8534548ace2a2686ecdc55f3abef1553"
+      },
+      {
+        "configuration": "ours_adaptive",
+        "turn": 0,
+        "final": true,
+        "grade": "C",
+        "reason": "FROZEN_SAME_CAPTURE",
+        "rows": [
+          38,
+          38
+        ],
+        "arity": [
+          2,
+          2
+        ],
+        "flags": [
+          "accepted_different_column_labels"
+        ],
+        "query_sha": "455a25269466c89c482ee7c41b0c8adbb1779d5d869df2b412cd3de4268c4271",
+        "score_sha": "d0b59c2a6986e13aae2f51dce76a8ff201baa613d4b5987abbe764eb67c27260",
+        "reference_sha": "fe7724c704e5019686b3eff2cd39c3dc522082645d9c93fd15390d9208972970",
+        "answer_sha": "a8f75ba20c6dd9e0eea5a957430f653d7c5f72c4f0444ddc1503521fa7efbcac",
+        "score_reply_sha": "10d2ccda99cca8f7c21a4b4f295bc42b8534548ace2a2686ecdc55f3abef1553"
+      }
+    ]
+  }
+}

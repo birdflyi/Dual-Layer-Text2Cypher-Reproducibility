@@ -1,0 +1,2881 @@
+{
+  "code_sha256": {
+    "final_supplements_1205/deepseek_run.py": "a78f346c57f15627fb8fabfe14df85b730b58c93cab91fab06f8f654564aca8d",
+    "fivebank_same_1203/independent_r1/adaptive/run.py": "80424f9c182c2c56496cf40d62065e4535cd50ab46eff9a35333be9fa9d283c9",
+    "fivebank_same_1203/independent_r1/dependencies/ch7_single_current/src/adaptive_protocol.py": "ae3c82725fa41ac14d78f537cfdcade732a846723f3e9b7b0e782cab1fb535dd",
+    "fivebank_same_1203/independent_r1/zero/run_pairs.py": "2e8cc7b643611fbfaed67c05484867c3e0e7c9b9c008ddd177f0a71d33e9681b",
+    "nonotes_feedback_1209/prep.py": "6b8b967a1ee0d9e6a7e87158e166b840da6fd7bf5970705de93668215b702205",
+    "nonotes_feedback_1209/repair.py": "543aec4f8d5c1c6ce8e84f9ca68d6cd52dd8d33e16d9451ac03cbabd781a6b02",
+    "unified_aux_1204/derive.py": "edfbd149edc19c0da93e911c4998996ffee4dfea4005ec53eaa6eeabfc558706",
+    "unified_aux_1204/generate.py": "b8eafc7b53fad4e4addb972db9ca80c4ee2c60874f4c961c986e031fd8467432"
+  },
+  "samples": [
+    {
+      "arm": "zero",
+      "bench": "Text2GQL",
+      "complete_messages_equal_q_schema_only_constructor": true,
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "chat_template_kwargs",
+        "model",
+        "top_p"
+      ],
+      "id": "text2gql:00036c9131f9bcf1ef37d542",
+      "matched_claim": true,
+      "matching_input_ledger": [
+        "zero"
+      ],
+      "max_tokens": 1100,
+      "messages": [
+        {
+          "content_sha": "e152036c22b31f0811fc55768f27626f0d6064bb6a1e1521de82dc50b9736364",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "f35fcc4477a51b78dcb9b25b3a555f0ad981e017cd1f576b31cad6c239024bbd",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "candidate_notice",
+        "database_dialect",
+        "entity_candidates",
+        "graph",
+        "question",
+        "schema",
+        "task_id"
+      ],
+      "question_exact": true,
+      "schema_exact": true,
+      "schema_sha": "7e0684b8b5ea559385315e5c997a5050d5918c13c67e9ff1bfc690978ab66b14",
+      "sections": [
+        "Optional public building blocks",
+        "Public graph dictionary",
+        "Complete public database schema"
+      ],
+      "stage": "intent",
+      "temperature": 0,
+      "thinking": {
+        "thinking": false
+      },
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/zero/out/dual/00036c9131f9bcf1ef37d542/turn0/intent/attempt1/request.json",
+      "wire_sha": "911a9795dda8a739173bd3f58074df7ab98aadfb47467cc7b12bba147c207d56"
+    },
+    {
+      "arm": "zero",
+      "bench": "MindTheQuery",
+      "complete_messages_equal_q_schema_only_constructor": true,
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "chat_template_kwargs",
+        "model",
+        "top_p"
+      ],
+      "id": "mindthequery:00038d17c641d3608881a797",
+      "matched_claim": true,
+      "matching_input_ledger": [
+        "zero",
+        "adaptive"
+      ],
+      "max_tokens": 1100,
+      "messages": [
+        {
+          "content_sha": "e152036c22b31f0811fc55768f27626f0d6064bb6a1e1521de82dc50b9736364",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "ea292739d6d695c90c13ded16a9fa27a22ae52cab434bfe9d71ae5558570ec73",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "question_exact": true,
+      "schema_exact": true,
+      "schema_sha": "03018e94ad0cd11a28bcf7ea6fe3d4ca9ef4a4b1976c9b062cb2a3ee357d2ef8",
+      "sections": [
+        "Optional public building blocks",
+        "Public graph dictionary",
+        "Complete public database schema"
+      ],
+      "stage": "intent",
+      "temperature": 0,
+      "thinking": {
+        "thinking": false
+      },
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/zero/out/dual/00038d17c641d3608881a797/turn0/intent/attempt1/request.json",
+      "wire_sha": "0b939379a90db6be7e08b2dee1203d1da178e3c90b186e613aa17cbc09b59b07"
+    },
+    {
+      "arm": "zero",
+      "bench": "OSDB-STKG",
+      "complete_messages_equal_q_schema_only_constructor": true,
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "chat_template_kwargs",
+        "model",
+        "top_p"
+      ],
+      "id": "osdb-hard:00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5",
+      "matched_claim": true,
+      "matching_input_ledger": [
+        "zero",
+        "adaptive"
+      ],
+      "max_tokens": 1100,
+      "messages": [
+        {
+          "content_sha": "e152036c22b31f0811fc55768f27626f0d6064bb6a1e1521de82dc50b9736364",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "a22b85cf199ee799ffeb92446fb0f446c8876cb4c350cec36fbe8c6bb31b664c",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "question_exact": true,
+      "schema_exact": true,
+      "schema_sha": "4b96452eafd82846573c9a3b093333f16e8af6bff2ccbcc169f8493078edb4f4",
+      "sections": [
+        "Optional public building blocks",
+        "Public graph dictionary",
+        "Complete public database schema"
+      ],
+      "stage": "intent",
+      "temperature": 0,
+      "thinking": {
+        "thinking": false
+      },
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/zero/out/dual/00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5/turn0/intent/attempt1/request.json",
+      "wire_sha": "c2810455e5d2edb0041eedeb2829d7d5207b71dba6f070e5a3bcc7211031b83f"
+    },
+    {
+      "arm": "zero",
+      "bench": "CypherBench",
+      "complete_messages_equal_q_schema_only_constructor": true,
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "chat_template_kwargs",
+        "model",
+        "top_p"
+      ],
+      "id": "cypherbench:00274b724e93db47af94d35f",
+      "matched_claim": true,
+      "matching_input_ledger": [
+        "zero"
+      ],
+      "max_tokens": 1100,
+      "messages": [
+        {
+          "content_sha": "e152036c22b31f0811fc55768f27626f0d6064bb6a1e1521de82dc50b9736364",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "546e382867f61b54a5fb4330946e4c2b17fb183f54fe8d126de8a58015fd6323",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "auxiliary",
+        "question",
+        "schema"
+      ],
+      "question_exact": true,
+      "schema_exact": true,
+      "schema_sha": "308eb91e859d7f35d82aa3956cc524835c1b69b0612159721997b0e94ffeeb8a",
+      "sections": [
+        "Optional public building blocks",
+        "Public graph dictionary",
+        "Complete public database schema"
+      ],
+      "stage": "intent",
+      "temperature": 0,
+      "thinking": {
+        "thinking": false
+      },
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/zero/out/dual/00274b724e93db47af94d35f/turn0/intent/attempt1/request.json",
+      "wire_sha": "8ca15b817e0dc5cea67bdefa5a5b42c0df8cf7608be9523d007803281b767225"
+    },
+    {
+      "arm": "zero",
+      "bench": "Text2GQL",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "text2gql:00036c9131f9bcf1ef37d542",
+      "markers": {
+        "\"entity_candidates\"": true,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "16008640473e1b402fd45cacc1aa53fb135e3bd64721e010fd92decdbf4db7c7",
+          "json_keys": [
+            "public",
+            "notes"
+          ],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "candidate_notice",
+        "database_dialect",
+        "entity_candidates",
+        "graph",
+        "question",
+        "schema",
+        "task_id"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/zero/out/dual/00036c9131f9bcf1ef37d542/turn0/generation/attempt1/request.json",
+      "wire_sha": "563b5695406afd49bada872f68147d47c36e6b22c89789366a5476f2ad3e196c"
+    },
+    {
+      "arm": "zero",
+      "bench": "MindTheQuery",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "mindthequery:00038d17c641d3608881a797",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "00ebef5e4cbb01ae7476f9b92bb59fd319a73cb57149397189010dcdacfd72e7",
+          "json_keys": [
+            "public",
+            "notes"
+          ],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/zero/out/dual/00038d17c641d3608881a797/turn0/generation/attempt1/request.json",
+      "wire_sha": "637214d61469b8ddc65bddce1fa3beafa4d6e8fcacc79b482c05ffeb8060e1fc"
+    },
+    {
+      "arm": "zero",
+      "bench": "OSDB-STKG",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "osdb-hard:00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "4feffeb3d6bf6c0b8fcbe9491f421ff90e9dca242d5b6927689ba48c03569a53",
+          "json_keys": [
+            "public",
+            "notes"
+          ],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/zero/out/dual/00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5/turn0/generation/attempt1/request.json",
+      "wire_sha": "d9d88c3c7f61ef3644da2debc5f6460674589d7baedd620d4d7e2f03f5f84a27"
+    },
+    {
+      "arm": "zero",
+      "bench": "CypherBench",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "cypherbench:00274b724e93db47af94d35f",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "1f5bad8c0c1bdf72df54db188eba82b0961b4b36e1eefa0e85b3e7738195eb2e",
+          "json_keys": [
+            "public",
+            "notes"
+          ],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "auxiliary",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/zero/out/dual/00274b724e93db47af94d35f/turn0/generation/attempt1/request.json",
+      "wire_sha": "287377749da6499391dfe48a9fadcceb16edc8105f0f2a330a545c0c7dec261d"
+    },
+    {
+      "arm": "adaptive_notes",
+      "bench": "ZOGRASCOPE",
+      "complete_messages_equal_q_schema_only_constructor": true,
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "chat_template_kwargs",
+        "model",
+        "top_p"
+      ],
+      "id": "zograscope:0002fd11bde0134d941c6753",
+      "matched_claim": true,
+      "matching_input_ledger": [
+        "adaptive"
+      ],
+      "max_tokens": 1100,
+      "messages": [
+        {
+          "content_sha": "e152036c22b31f0811fc55768f27626f0d6064bb6a1e1521de82dc50b9736364",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "111708fbed25fb85c629afcc184446738fca706bb2bbfbfabdd232c40fc47be8",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "question_exact": true,
+      "schema_exact": true,
+      "schema_sha": "867d7356dc926547e784d835254b65d89a83c91b91e839735a04d34fc114fb76",
+      "sections": [
+        "Optional public building blocks",
+        "Public graph dictionary",
+        "Complete public database schema"
+      ],
+      "stage": "intent",
+      "temperature": 0,
+      "thinking": {
+        "thinking": false
+      },
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/0002fd11bde0134d941c6753/turn0/intent/attempt1/request.json",
+      "wire_sha": "a0b98210fc8e389240d78ad35e4025cf261d78fece79797d8cc080f6dcc58b25"
+    },
+    {
+      "arm": "adaptive_notes",
+      "bench": "MindTheQuery",
+      "complete_messages_equal_q_schema_only_constructor": true,
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "chat_template_kwargs",
+        "model",
+        "top_p"
+      ],
+      "id": "mindthequery:00038d17c641d3608881a797",
+      "matched_claim": true,
+      "matching_input_ledger": [
+        "zero",
+        "adaptive"
+      ],
+      "max_tokens": 1100,
+      "messages": [
+        {
+          "content_sha": "e152036c22b31f0811fc55768f27626f0d6064bb6a1e1521de82dc50b9736364",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "ea292739d6d695c90c13ded16a9fa27a22ae52cab434bfe9d71ae5558570ec73",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "question_exact": true,
+      "schema_exact": true,
+      "schema_sha": "03018e94ad0cd11a28bcf7ea6fe3d4ca9ef4a4b1976c9b062cb2a3ee357d2ef8",
+      "sections": [
+        "Optional public building blocks",
+        "Public graph dictionary",
+        "Complete public database schema"
+      ],
+      "stage": "intent",
+      "temperature": 0,
+      "thinking": {
+        "thinking": false
+      },
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/00038d17c641d3608881a797/turn0/intent/attempt1/request.json",
+      "wire_sha": "7bc4d14bbd93666844d7a7fa2fb9093ca0cdf9e49ec33c8253d1c0e01d619ef2"
+    },
+    {
+      "arm": "adaptive_notes",
+      "bench": "OSDB-STKG",
+      "complete_messages_equal_q_schema_only_constructor": true,
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "chat_template_kwargs",
+        "model",
+        "top_p"
+      ],
+      "id": "osdb-hard:00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5",
+      "matched_claim": true,
+      "matching_input_ledger": [
+        "zero",
+        "adaptive"
+      ],
+      "max_tokens": 1100,
+      "messages": [
+        {
+          "content_sha": "e152036c22b31f0811fc55768f27626f0d6064bb6a1e1521de82dc50b9736364",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "a22b85cf199ee799ffeb92446fb0f446c8876cb4c350cec36fbe8c6bb31b664c",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "question_exact": true,
+      "schema_exact": true,
+      "schema_sha": "4b96452eafd82846573c9a3b093333f16e8af6bff2ccbcc169f8493078edb4f4",
+      "sections": [
+        "Optional public building blocks",
+        "Public graph dictionary",
+        "Complete public database schema"
+      ],
+      "stage": "intent",
+      "temperature": 0,
+      "thinking": {
+        "thinking": false
+      },
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5/turn0/intent/attempt1/request.json",
+      "wire_sha": "c2810455e5d2edb0041eedeb2829d7d5207b71dba6f070e5a3bcc7211031b83f"
+    },
+    {
+      "arm": "adaptive_notes",
+      "bench": "CypherBench",
+      "complete_messages_equal_q_schema_only_constructor": true,
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "chat_template_kwargs",
+        "model",
+        "top_p"
+      ],
+      "id": "cypherbench:00274b724e93db47af94d35f",
+      "matched_claim": true,
+      "matching_input_ledger": [
+        "adaptive"
+      ],
+      "max_tokens": 1100,
+      "messages": [
+        {
+          "content_sha": "e152036c22b31f0811fc55768f27626f0d6064bb6a1e1521de82dc50b9736364",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "e08cebb18de23c1b5310ca9b1e0e395c548b85a5745aa55fde5b6a3ba619697b",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "auxiliary",
+        "question",
+        "schema"
+      ],
+      "question_exact": true,
+      "schema_exact": true,
+      "schema_sha": "308eb91e859d7f35d82aa3956cc524835c1b69b0612159721997b0e94ffeeb8a",
+      "sections": [
+        "Optional public building blocks",
+        "Public graph dictionary",
+        "Complete public database schema"
+      ],
+      "stage": "intent",
+      "temperature": 0,
+      "thinking": {
+        "thinking": false
+      },
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/00274b724e93db47af94d35f/turn0/intent/attempt1/request.json",
+      "wire_sha": "e416d70bd4943cf006d543039c0cdc954b13109d9ebdc4cb5ca8d57bc839774e"
+    },
+    {
+      "arm": "adaptive_notes",
+      "bench": "ZOGRASCOPE",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "zograscope:0002fd11bde0134d941c6753",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": true
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "89c5db70185c23fb3125d7fb0e2193698ddd908e169151bb3b21d032eeb5c309",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/0002fd11bde0134d941c6753/turn0/generation/attempt1/request.json",
+      "wire_sha": "00b2090afb2879bb2c116f69a7dfdf20b8fc31f17c4fb497de23fab3645f4d0c"
+    },
+    {
+      "arm": "adaptive_notes",
+      "bench": "MindTheQuery",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "mindthequery:00038d17c641d3608881a797",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": true
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "1b14da76c17359bd368851a6c2abfb9f3f2ebc44cc14c30b38b87776e8d6d867",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/00038d17c641d3608881a797/turn0/generation/attempt1/request.json",
+      "wire_sha": "5944605460ff356458085605c1d19af647ea2a8dcee9f33b70c733d4860bff19"
+    },
+    {
+      "arm": "adaptive_notes",
+      "bench": "OSDB-STKG",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "osdb-hard:00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": true
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "9b8530b4586c65fa09a4e2fcafeb8afea87a8ab2fce264960d4d5c0e1d92f192",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5/turn0/generation/attempt1/request.json",
+      "wire_sha": "31d5c5bbaa6c222393fa151c607967ce7d5353b50462f02a20483cb81bf94e1d"
+    },
+    {
+      "arm": "adaptive_notes",
+      "bench": "CypherBench",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "cypherbench:00274b724e93db47af94d35f",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": true
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "0c48d917ea965f39452cf534db0dec186cb17bfe6f1faccef3a368f012f5f540",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "auxiliary",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/00274b724e93db47af94d35f/turn0/generation/attempt1/request.json",
+      "wire_sha": "49872142593b5c8e75afd1eaaf84b3a5331e0fb9f4c36da96dbae1e7031d68ed"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_dual",
+      "bench": "ZOGRASCOPE",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "zograscope:00134c658c222da2e902a117",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "6bc843907f640f4340c9339974d8089062da6f5bc94401bee44288d0532b4d4b",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/00134c658c222da2e902a117/turn1/repair/attempt1/request.json",
+      "wire_sha": "3022c6e26e64b7c9ea38e71ccc0370f7d1f1d3178e96be50f809c6022cd5d4a4"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_dual",
+      "bench": "OSDB-STKG",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "osdb-endpoint:0085fd8c0ceefad05da2838f437917965e04cfc80464aa05ca428b1c2a27b0e8",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "4ac3a632fc09d19d443fc16a7186edc7809429d8c30e7439dae66fc6eabcde9c",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/0085fd8c0ceefad05da2838f437917965e04cfc80464aa05ca428b1c2a27b0e8/turn1/repair/attempt1/request.json",
+      "wire_sha": "7b7e9b93a27242300d7eda110618a2d9d90eeba5a2902f9e6e8ca0966b8ca622"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_dual",
+      "bench": "CypherBench",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "cypherbench:016aef5d314519d7b8a9e009",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "79f858cd7f2def4ed2cde289109b7a1f4db33de806b27937e65bcaa9594b2a0a",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "auxiliary",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/016aef5d314519d7b8a9e009/turn1/repair/attempt1/request.json",
+      "wire_sha": "83172c4556f877b8764715d7392a5ea55ae17ae84d3604dc8e08d2d8ac1e6efe"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_dual",
+      "bench": "MindTheQuery",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "mindthequery:03bbbc806879af9736ac6dfd",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "3264367cc673d2645bbc5b602bea0471feaa944c001e7555e0515cc5bf369a0d",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/03bbbc806879af9736ac6dfd/turn1/repair/attempt1/request.json",
+      "wire_sha": "9b0c76732f1f1f62dea161f0ab5982beec58d8a3966ac0de900740afdbab1313"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_adaptive",
+      "bench": "ZOGRASCOPE",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "zograscope:00134c658c222da2e902a117",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "329664e0b96e44e811b5a72af6c391c3ddac537cfffca4cf1560b6d385e4c12c",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/adaptive/00134c658c222da2e902a117/turn1/repair/attempt1/request.json",
+      "wire_sha": "062b96cf437cecdfea7d66187d21e9da7668fea13187657fb77bee01122e5f93"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_adaptive",
+      "bench": "OSDB-STKG",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "osdb-hard:006e76393a0af488a807d908db5fa13fb1cc324713217f1110dccd220f4cc5f1",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "5cdd5d003a4bc6f6af0c02b7933cec8667b09f7ac68db1724da23c42ffe7970c",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/adaptive/006e76393a0af488a807d908db5fa13fb1cc324713217f1110dccd220f4cc5f1/turn1/repair/attempt1/request.json",
+      "wire_sha": "339ddf359f7629d1e6f61957579eefc9e4e6220f897afab4736e3cb5f1a4f63f"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_adaptive",
+      "bench": "CypherBench",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "cypherbench:0217a606bb8133e6fefbc382",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "2982d36a82d5e8eda116bfe74ca5a89abc7c836d3b0ae4bd281b0bd1261876f9",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "auxiliary",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/adaptive/0217a606bb8133e6fefbc382/turn1/repair/attempt1/request.json",
+      "wire_sha": "57e9558163fbd5d7b6c8d6a187d65008a1cb74e7418543f89f597296067b1b25"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_adaptive",
+      "bench": "MindTheQuery",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "mindthequery:03bbbc806879af9736ac6dfd",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "b80f65d2a327185102692ec960a33cd1605b2e6c2c0d92d9ce51bd62cc58062c",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/adaptive/03bbbc806879af9736ac6dfd/turn1/repair/attempt1/request.json",
+      "wire_sha": "dcb797ca78164a77456a7366b4887239045f1444e64ff3575bf49fb096da55c9"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_dual",
+      "bench": "ZOGRASCOPE",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "zograscope:00134c658c222da2e902a117",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "5d9a2c59b645c256cc7848be97947198246976a416f0837cb2060fc2c34d353e",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 2,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/00134c658c222da2e902a117/turn2/repair/attempt1/request.json",
+      "wire_sha": "de50be51eda7b9913ef31f6b4b0e0d2a1da556e919f6b0a651e62ddb3d901e4c"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_dual",
+      "bench": "OSDB-STKG",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "osdb-endpoint:010829f0be7c7ae1fbf3f07b2bca935a2fb8ca91e810acd1a26af305b6d431b8",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ace25e718af37d02a7becd8d9a9e0d1c2bca621b36ccb24ffcd41057c112f41d",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 2,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/010829f0be7c7ae1fbf3f07b2bca935a2fb8ca91e810acd1a26af305b6d431b8/turn2/repair/attempt1/request.json",
+      "wire_sha": "452253dae2740208892f770cabc0cdb9211792d22ae7f9de08b94b29a81956bf"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_dual",
+      "bench": "CypherBench",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "cypherbench:0217a606bb8133e6fefbc382",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "66a559e5fc73a6e5b2af1b5b3d925dbf5af1962d2361bb8f255a90de47debe8d",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "auxiliary",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 2,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/0217a606bb8133e6fefbc382/turn2/repair/attempt1/request.json",
+      "wire_sha": "744477d9eaea77efa6e55c998d39cc4eb90bb12145dca3bd98bdf80323f95199"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_dual",
+      "bench": "MindTheQuery",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "mindthequery:03bbbc806879af9736ac6dfd",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "bde2525bf4dd295bb4c834f2295a7584a69188cf97afb454bb81cd029804f5b7",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 2,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/dual/03bbbc806879af9736ac6dfd/turn2/repair/attempt1/request.json",
+      "wire_sha": "5503dc75fef7b19d36d747a311584a5ed1f9397ac71843837394a25e17c0a1f9"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_adaptive",
+      "bench": "ZOGRASCOPE",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "zograscope:00134c658c222da2e902a117",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "f121f42c0d79133c02cb74de73c48f3ee52d6b6fc6d1d8ebb27b94948564af85",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 2,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/adaptive/00134c658c222da2e902a117/turn2/repair/attempt1/request.json",
+      "wire_sha": "d6edc7f50628651db4ce395371d72dc955e7a59a16619b313b7fe5b139e7d648"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_adaptive",
+      "bench": "OSDB-STKG",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "osdb-hard:00f65b37ef9678107b9b837798c4cf6a451ca1d00796d065e7a6fbe93d723c26",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "1e695d5fd7fa1f368262420454185f8a4782ba742ff7332a9a806c186793bf08",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 2,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/adaptive/00f65b37ef9678107b9b837798c4cf6a451ca1d00796d065e7a6fbe93d723c26/turn2/repair/attempt1/request.json",
+      "wire_sha": "69ec5f634f59c10e7779ee9989da4eca67b3dc94447b6b60fb45c11f8c5ebd8c"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_adaptive",
+      "bench": "CypherBench",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "cypherbench:0217a606bb8133e6fefbc382",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "2d51a4a67a917c153d09f277faba3b996985e9231a03005c4473526346117199",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "auxiliary",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 2,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/adaptive/0217a606bb8133e6fefbc382/turn2/repair/attempt1/request.json",
+      "wire_sha": "577afc77e2460c80a3d73b3a54d56612f839b55db748f7210fd2c1ddf4a85b39"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "adaptive_adaptive",
+      "bench": "MindTheQuery",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "has_question": true,
+      "id": "mindthequery:061c1f09cb50519ce1e7360e",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "62ea1efd648dff2fee385d577ecfdb78c35664a4b9497e1f9527176fb5f99129",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 2,
+      "wire": "fivebank_same_1203/independent_r1/adaptive/out/adaptive/061c1f09cb50519ce1e7360e/turn2/repair/attempt1/request.json",
+      "wire_sha": "6f9d19367b7782f7433c8fb81e60a4868de519f670c5dc02cfb724694d0572aa"
+    },
+    {
+      "arm": "five",
+      "bench": "ZOGRASCOPE",
+      "complete_messages_equal_q_schema_only_constructor": true,
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "chat_template_kwargs",
+        "model",
+        "top_p"
+      ],
+      "id": "zograscope:0002fd11bde0134d941c6753",
+      "matched_claim": true,
+      "matching_input_ledger": [
+        "adaptive"
+      ],
+      "max_tokens": 1100,
+      "messages": [
+        {
+          "content_sha": "e152036c22b31f0811fc55768f27626f0d6064bb6a1e1521de82dc50b9736364",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "111708fbed25fb85c629afcc184446738fca706bb2bbfbfabdd232c40fc47be8",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "question_exact": true,
+      "schema_exact": true,
+      "schema_sha": "867d7356dc926547e784d835254b65d89a83c91b91e839735a04d34fc114fb76",
+      "sections": [
+        "Optional public building blocks",
+        "Public graph dictionary",
+        "Complete public database schema"
+      ],
+      "stage": "intent",
+      "temperature": 0,
+      "thinking": {
+        "thinking": false
+      },
+      "top_p": 1,
+      "turn": 0,
+      "wire": "unified_aux_1204/archive_inputs/zgen/out/dual/0002fd11bde0134d941c6753/turn0/intent/attempt1/request.json",
+      "wire_sha": "8cb71404b98e9bf1103f875e9a7db6081228e09b4baa109b6427939f27d38e1f"
+    },
+    {
+      "arm": "five",
+      "bench": "Text2GQL",
+      "complete_messages_equal_q_schema_only_constructor": true,
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "chat_template_kwargs",
+        "model",
+        "top_p"
+      ],
+      "id": "text2gql:00036c9131f9bcf1ef37d542",
+      "matched_claim": true,
+      "matching_input_ledger": [
+        "zero"
+      ],
+      "max_tokens": 1100,
+      "messages": [
+        {
+          "content_sha": "e152036c22b31f0811fc55768f27626f0d6064bb6a1e1521de82dc50b9736364",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "f35fcc4477a51b78dcb9b25b3a555f0ad981e017cd1f576b31cad6c239024bbd",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "candidate_notice",
+        "database_dialect",
+        "entity_candidates",
+        "graph",
+        "question",
+        "schema",
+        "task_id"
+      ],
+      "question_exact": true,
+      "schema_exact": true,
+      "schema_sha": "7e0684b8b5ea559385315e5c997a5050d5918c13c67e9ff1bfc690978ab66b14",
+      "sections": [
+        "Optional public building blocks",
+        "Public graph dictionary",
+        "Complete public database schema"
+      ],
+      "stage": "intent",
+      "temperature": 0,
+      "thinking": {
+        "thinking": false
+      },
+      "top_p": 1,
+      "turn": 0,
+      "wire": "unified_aux_1204/out/ours_five/00036c9131f9bcf1ef37d542/turn0/intent/attempt1/request.json",
+      "wire_sha": "9c7464cb4ce387818b25841fc888d88a3728998df9e5905053b420544c005aab"
+    },
+    {
+      "arm": "five",
+      "bench": "MindTheQuery",
+      "complete_messages_equal_q_schema_only_constructor": true,
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "chat_template_kwargs",
+        "model",
+        "top_p"
+      ],
+      "id": "mindthequery:00038d17c641d3608881a797",
+      "matched_claim": true,
+      "matching_input_ledger": [
+        "zero",
+        "adaptive"
+      ],
+      "max_tokens": 1100,
+      "messages": [
+        {
+          "content_sha": "e152036c22b31f0811fc55768f27626f0d6064bb6a1e1521de82dc50b9736364",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "ea292739d6d695c90c13ded16a9fa27a22ae52cab434bfe9d71ae5558570ec73",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "question_exact": true,
+      "schema_exact": true,
+      "schema_sha": "03018e94ad0cd11a28bcf7ea6fe3d4ca9ef4a4b1976c9b062cb2a3ee357d2ef8",
+      "sections": [
+        "Optional public building blocks",
+        "Public graph dictionary",
+        "Complete public database schema"
+      ],
+      "stage": "intent",
+      "temperature": 0,
+      "thinking": {
+        "thinking": false
+      },
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/zero/out/dual/00038d17c641d3608881a797/turn0/intent/attempt1/request.json",
+      "wire_sha": "0b939379a90db6be7e08b2dee1203d1da178e3c90b186e613aa17cbc09b59b07"
+    },
+    {
+      "arm": "five",
+      "bench": "OSDB-STKG",
+      "complete_messages_equal_q_schema_only_constructor": true,
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "chat_template_kwargs",
+        "model",
+        "top_p"
+      ],
+      "id": "osdb-hard:00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5",
+      "matched_claim": true,
+      "matching_input_ledger": [
+        "zero",
+        "adaptive"
+      ],
+      "max_tokens": 1100,
+      "messages": [
+        {
+          "content_sha": "e152036c22b31f0811fc55768f27626f0d6064bb6a1e1521de82dc50b9736364",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "a22b85cf199ee799ffeb92446fb0f446c8876cb4c350cec36fbe8c6bb31b664c",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "question_exact": true,
+      "schema_exact": true,
+      "schema_sha": "4b96452eafd82846573c9a3b093333f16e8af6bff2ccbcc169f8493078edb4f4",
+      "sections": [
+        "Optional public building blocks",
+        "Public graph dictionary",
+        "Complete public database schema"
+      ],
+      "stage": "intent",
+      "temperature": 0,
+      "thinking": {
+        "thinking": false
+      },
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/zero/out/dual/00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5/turn0/intent/attempt1/request.json",
+      "wire_sha": "c2810455e5d2edb0041eedeb2829d7d5207b71dba6f070e5a3bcc7211031b83f"
+    },
+    {
+      "arm": "five",
+      "bench": "CypherBench",
+      "complete_messages_equal_q_schema_only_constructor": true,
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "chat_template_kwargs",
+        "model",
+        "top_p"
+      ],
+      "id": "cypherbench:00274b724e93db47af94d35f",
+      "matched_claim": true,
+      "matching_input_ledger": [
+        "zero"
+      ],
+      "max_tokens": 1100,
+      "messages": [
+        {
+          "content_sha": "e152036c22b31f0811fc55768f27626f0d6064bb6a1e1521de82dc50b9736364",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "546e382867f61b54a5fb4330946e4c2b17fb183f54fe8d126de8a58015fd6323",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "auxiliary",
+        "question",
+        "schema"
+      ],
+      "question_exact": true,
+      "schema_exact": true,
+      "schema_sha": "308eb91e859d7f35d82aa3956cc524835c1b69b0612159721997b0e94ffeeb8a",
+      "sections": [
+        "Optional public building blocks",
+        "Public graph dictionary",
+        "Complete public database schema"
+      ],
+      "stage": "intent",
+      "temperature": 0,
+      "thinking": {
+        "thinking": false
+      },
+      "top_p": 1,
+      "turn": 0,
+      "wire": "fivebank_same_1203/independent_r1/zero/out/dual/00274b724e93db47af94d35f/turn0/intent/attempt1/request.json",
+      "wire_sha": "8ca15b817e0dc5cea67bdefa5a5b42c0df8cf7608be9523d007803281b767225"
+    },
+    {
+      "arm": "five",
+      "bench": "ZOGRASCOPE",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "zograscope:0002fd11bde0134d941c6753",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "f69543c026f6054b4bbe57862a683ad39793e2e623aebf986054cbd5c0bdd3d5",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "unified_aux_1204/out/ours_five/0002fd11bde0134d941c6753/turn0/generation/attempt1/request.json",
+      "wire_sha": "7930933cd2a9d9c965d0e3fb096eede2d61e03fd03bfe6f4d51be6503d36e391"
+    },
+    {
+      "arm": "five",
+      "bench": "Text2GQL",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "text2gql:00036c9131f9bcf1ef37d542",
+      "markers": {
+        "\"entity_candidates\"": true,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "6449cf4cd208ca4474b3f86e9ba0db1d17bfd1f2be6720b314d4047452ea5ba8",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "candidate_notice",
+        "database_dialect",
+        "entity_candidates",
+        "graph",
+        "question",
+        "schema",
+        "task_id"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "unified_aux_1204/out/ours_five/00036c9131f9bcf1ef37d542/turn0/generation/attempt1/request.json",
+      "wire_sha": "bf304035f2261dabe2046854b11431c4d06c9893efb363850e8d0fee057a931c"
+    },
+    {
+      "arm": "five",
+      "bench": "MindTheQuery",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "mindthequery:00038d17c641d3608881a797",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "c0b0cff111e92829fc7f6e1810fb98e057ba89cf2a876c7255f56a1af2dd0d46",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "unified_aux_1204/out/ours_five/00038d17c641d3608881a797/turn0/generation/attempt1/request.json",
+      "wire_sha": "afa311094a073a4f7a073d9b9fcf6c7e132b21efaf352554f0d449903cf0ff49"
+    },
+    {
+      "arm": "five",
+      "bench": "OSDB-STKG",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "osdb-hard:00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "19916de9119dc306b475e45169e9ebb753d809878b73e4a2d51dc05649f11387",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "unified_aux_1204/out/ours_five/00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5/turn0/generation/attempt1/request.json",
+      "wire_sha": "2d1d190fcc5d358087d7987654847accf82392631f34c50f0f9d43b59c1ccc2f"
+    },
+    {
+      "arm": "five",
+      "bench": "CypherBench",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "cypherbench:00274b724e93db47af94d35f",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "d341c360fd16bd1b014f920819134e471b3a6ad4cc928e9cd0415343e186d891",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "auxiliary",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "unified_aux_1204/out/ours_five/00274b724e93db47af94d35f/turn0/generation/attempt1/request.json",
+      "wire_sha": "a4497997906119cdbbc18ccd2840c49cf04e8172a3bc892c4d57182f0b4ef336"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "ours_fb",
+      "bench": "OSDB-STKG",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "id": "osdb-endpoint:0042401711c09eb472c45633edf2c66c3c14adb1fa9163b5919a4a783d938865",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "1fdb2bf3273207ff30aa24cddeb566b46308ab84db15d76e3366045705c06a9b",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "5a2c4930a3b3b451ffd2b44380281f672bfaf177ac3f87ff40a22724eaa289ca",
+          "json_keys": [
+            "graph",
+            "question",
+            "schema"
+          ],
+          "role": "user"
+        },
+        {
+          "content_sha": "0af4a7bb8916898cdabb2b258330f02f79e4898ba3bb418807b2dbfad5b11432",
+          "json_keys": [],
+          "role": "assistant"
+        },
+        {
+          "content_sha": "637dfdf605b91b3e9238a6e797d4eef7251f736b65c8e68cecbd6f88134bd12d",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "unified_aux_1204/out/ours_fb/0042401711c09eb472c45633edf2c66c3c14adb1fa9163b5919a4a783d938865/turn1/repair/attempt1/request.json",
+      "wire_sha": "3fe377f8acc7fb16c6d1133639e8c44574e69d8b92856ea77900f5ce66d234ab"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "ours_fb",
+      "bench": "ZOGRASCOPE",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "id": "zograscope:0687c43ba4d77ac90c0706a5",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "1fdb2bf3273207ff30aa24cddeb566b46308ab84db15d76e3366045705c06a9b",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "15e8c2ba7dbe0288a13354ddfb0897b16b324b1766d20324d949e4bf7459e3b4",
+          "json_keys": [
+            "graph",
+            "input_variant",
+            "question",
+            "schema"
+          ],
+          "role": "user"
+        },
+        {
+          "content_sha": "2ff129730c18f2f14ae1775294d2712be2208e71a695604adcf85000b4e9299a",
+          "json_keys": [],
+          "role": "assistant"
+        },
+        {
+          "content_sha": "c35d5a846fb3f5f23af3695b7f103ed61db1266e1533a7523ae353c411620e51",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "unified_aux_1204/out/ours_fb/0687c43ba4d77ac90c0706a5/turn1/repair/attempt1/request.json",
+      "wire_sha": "ac8be20b7f2fae7fff54daf65df3b7f92aa974d5f63156064134c41fa0c50add"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "ours_fb",
+      "bench": "CypherBench",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "id": "cypherbench:2cebbf81524fcd0804080196",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "1fdb2bf3273207ff30aa24cddeb566b46308ab84db15d76e3366045705c06a9b",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "13cb516bd8d85be7cc9e65696e525bbedf969b96c40e16042fc7360d1fa29dd6",
+          "json_keys": [
+            "auxiliary",
+            "question",
+            "schema"
+          ],
+          "role": "user"
+        },
+        {
+          "content_sha": "125eef0fb2187dc6876f512147b33722017a57221708ffa051aab7c5cf2a548b",
+          "json_keys": [],
+          "role": "assistant"
+        },
+        {
+          "content_sha": "637dfdf605b91b3e9238a6e797d4eef7251f736b65c8e68cecbd6f88134bd12d",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "auxiliary",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "unified_aux_1204/out/ours_fb/2cebbf81524fcd0804080196/turn1/repair/attempt1/request.json",
+      "wire_sha": "bb8a25084905cbc514a01e3b1c2fc55c161c3b01cdc64cb7ec1276121d2a4b0b"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "ours_fb",
+      "bench": "MindTheQuery",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "id": "mindthequery:667ad119647b94cb9815ef3a",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "1fdb2bf3273207ff30aa24cddeb566b46308ab84db15d76e3366045705c06a9b",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "2cf0d3ea670e56009236c24b2dad621db8c4222bcb7d71ad0007a7d40fda1e63",
+          "json_keys": [
+            "graph",
+            "input_variant",
+            "question",
+            "schema"
+          ],
+          "role": "user"
+        },
+        {
+          "content_sha": "6c92f31e8bbfee3e702cc72fddc2dcaf94a0efe5c0be2f69bb2b52c2cad3ede3",
+          "json_keys": [],
+          "role": "assistant"
+        },
+        {
+          "content_sha": "f932b2d41b8102b8f279e45a9bbe1a63d72877cf1d06f9e258f8c034baadb5da",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "unified_aux_1204/out/ours_fb/667ad119647b94cb9815ef3a/turn1/repair/attempt1/request.json",
+      "wire_sha": "a87d2a4424959283493278847c4ac2d9658772f7cabe11777ef162d8456629e7"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "direct_fb",
+      "bench": "OSDB-STKG",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "id": "osdb-hard:00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ef3510dd3a2c0fc8177a48a92eb8836831cc64239dc379381e505aee6ba4f8ed",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "44256a8fcd61c51306c7070f1531d5aeaa90b4a3990d56735b99cea5eaf99a76",
+          "json_keys": [
+            "graph",
+            "question",
+            "schema"
+          ],
+          "role": "user"
+        },
+        {
+          "content_sha": "9af8695e60e1fb4bc11f4db58280283194fbc8cf625f6b6b408643aa1baafeb2",
+          "json_keys": [
+            "status",
+            "query"
+          ],
+          "role": "assistant"
+        },
+        {
+          "content_sha": "637dfdf605b91b3e9238a6e797d4eef7251f736b65c8e68cecbd6f88134bd12d",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "unified_aux_1204/out/direct_fb/00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5/turn1/repair/attempt1/request.json",
+      "wire_sha": "5753c91440c6461730a419d42bb01de87595f98f0cf91884904d5f33200104af"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "direct_fb",
+      "bench": "ZOGRASCOPE",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "id": "zograscope:23d1574718559c615b24800d",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "5e0c9dbb849e96bb5591bc87380e092fd69aff2c00bf4e726778721ab2b8ea6b",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "4b1ca65c9646857c44d57a430c03f36816f4f436a39bdb843539eaa3a58298a9",
+          "json_keys": [
+            "graph",
+            "question",
+            "schema"
+          ],
+          "role": "user"
+        },
+        {
+          "content_sha": "31df9873d7f368bd070872b75fc4102ca6572988260455347ed64213fbc624aa",
+          "json_keys": [],
+          "role": "assistant"
+        },
+        {
+          "content_sha": "7a792607e600c84a5c0ec461bd3aacceca2dff10884e6b0b7bf6b6ec6ab9f1ca",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "unified_aux_1204/out/direct_fb/23d1574718559c615b24800d/turn1/repair/attempt1/request.json",
+      "wire_sha": "744ec4ae5f299956e14dc1284c60d98430ee0aebdaadcf343eac3cbc2507256c"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "direct_fb",
+      "bench": "CypherBench",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "id": "cypherbench:4dacf055a9b3270beda94f8d",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "241244de56800716c0fcbd2284b931b684347f2edca2647c94684c82abaa6d29",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "6f615e6304d787905ef3fadd5e355d5fc7d56856ebd8a7966f51a0f1a03c0e05",
+          "json_keys": [],
+          "role": "user"
+        },
+        {
+          "content_sha": "88456285be53c3cc4ec7c9e70578b0f5faa44246f91805b342d326880f660fe8",
+          "json_keys": [],
+          "role": "assistant"
+        },
+        {
+          "content_sha": "637dfdf605b91b3e9238a6e797d4eef7251f736b65c8e68cecbd6f88134bd12d",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "auxiliary",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "unified_aux_1204/out/direct_fb/4dacf055a9b3270beda94f8d/turn1/repair/attempt1/request.json",
+      "wire_sha": "21f1b52dd6483bb7ac0bc0500cff6568b14e57e9bab1f71a4f22bb863c131815"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "direct_fb",
+      "bench": "MindTheQuery",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "id": "mindthequery:96aeadcc7e378ab11f3bed3a",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "5e0c9dbb849e96bb5591bc87380e092fd69aff2c00bf4e726778721ab2b8ea6b",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "a5977f4573753ba8d55ca59724380424b666882476d516349bbe2a65ba3ad9a1",
+          "json_keys": [
+            "graph",
+            "question",
+            "schema"
+          ],
+          "role": "user"
+        },
+        {
+          "content_sha": "067fb3280944ea7f5dabc32311115c6e56b0b14b4a38d9fc15b9c7cdd6d9b9c5",
+          "json_keys": [],
+          "role": "assistant"
+        },
+        {
+          "content_sha": "4f7a0de646f3b659b3e3ed8329674d7f30d36f2ebcab50e6342a2155cf351ba0",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "unified_aux_1204/out/direct_fb/96aeadcc7e378ab11f3bed3a/turn1/repair/attempt1/request.json",
+      "wire_sha": "59cbe8b5fcab50107c801601315d63ad42b8e4ade026526c538dbb7e40be08c2"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "no_notes_fb",
+      "bench": "OSDB-STKG",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "id": "osdb-hard:000d0bfc468e0c57c2fd26d52643953daa5ca52b50d519a25e85b9222f24155f",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "1fdb2bf3273207ff30aa24cddeb566b46308ab84db15d76e3366045705c06a9b",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "5ec606d04863a741d2ce350bcfbf81b244ccb5bdafec1ca48440bd0dad0e3887",
+          "json_keys": [
+            "graph",
+            "question",
+            "schema"
+          ],
+          "role": "user"
+        },
+        {
+          "content_sha": "19da2025292d5bde655ad920ce099087193866123d74e8e454da58b7b775c5b3",
+          "json_keys": [],
+          "role": "assistant"
+        },
+        {
+          "content_sha": "637dfdf605b91b3e9238a6e797d4eef7251f736b65c8e68cecbd6f88134bd12d",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "nonotes_feedback_1209/out/no_notes_fb/000d0bfc468e0c57c2fd26d52643953daa5ca52b50d519a25e85b9222f24155f/turn1/repair/attempt1/request.json",
+      "wire_sha": "5681fba4a01e3782948c424327febfd24ef40b3a85a32b157a6b138849d07f33"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "no_notes_fb",
+      "bench": "ZOGRASCOPE",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "id": "zograscope:0687c43ba4d77ac90c0706a5",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "1fdb2bf3273207ff30aa24cddeb566b46308ab84db15d76e3366045705c06a9b",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "15e8c2ba7dbe0288a13354ddfb0897b16b324b1766d20324d949e4bf7459e3b4",
+          "json_keys": [
+            "graph",
+            "input_variant",
+            "question",
+            "schema"
+          ],
+          "role": "user"
+        },
+        {
+          "content_sha": "92d126eed721053092e8128ee60d1b14a0b26d80b79d01011a0b02fd1fe0c439",
+          "json_keys": [],
+          "role": "assistant"
+        },
+        {
+          "content_sha": "c35d5a846fb3f5f23af3695b7f103ed61db1266e1533a7523ae353c411620e51",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "nonotes_feedback_1209/out/no_notes_fb/0687c43ba4d77ac90c0706a5/turn1/repair/attempt1/request.json",
+      "wire_sha": "ecf996d74a9dbfba5523f1da668d0a8df5bb4a31013410acc4c0fe601dc69b55"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "no_notes_fb",
+      "bench": "CypherBench",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "id": "cypherbench:3de3a4d242bca4925fddf542",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "1fdb2bf3273207ff30aa24cddeb566b46308ab84db15d76e3366045705c06a9b",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "264532bf3675c0806be0ec7a7037cb672686915049e40e2e89b412349a9afc02",
+          "json_keys": [
+            "auxiliary",
+            "question",
+            "schema"
+          ],
+          "role": "user"
+        },
+        {
+          "content_sha": "c171e2ccc12fed88d5f4166eb7a3cc9b14b6dca0dea937e1bd9358ba564e3ceb",
+          "json_keys": [],
+          "role": "assistant"
+        },
+        {
+          "content_sha": "637dfdf605b91b3e9238a6e797d4eef7251f736b65c8e68cecbd6f88134bd12d",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "auxiliary",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "nonotes_feedback_1209/out/no_notes_fb/3de3a4d242bca4925fddf542/turn1/repair/attempt1/request.json",
+      "wire_sha": "5aee373ec1381281e04d08b3ad3fed241ec671d9bd685537226548026188413f"
+    },
+    {
+      "any_notes_json_field": false,
+      "arm": "no_notes_fb",
+      "bench": "MindTheQuery",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "id": "mindthequery:a978c816a798d6be56188dd1",
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "1fdb2bf3273207ff30aa24cddeb566b46308ab84db15d76e3366045705c06a9b",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "af84c8e090792a434ad5aac64b7d087f22f998b788118921cd6a99a775a0e6dc",
+          "json_keys": [
+            "graph",
+            "input_variant",
+            "question",
+            "schema"
+          ],
+          "role": "user"
+        },
+        {
+          "content_sha": "3ecff0bbab0651b71372df64ea49f6ffc380ee46dcc1cddea07a5e6cd142bad8",
+          "json_keys": [],
+          "role": "assistant"
+        },
+        {
+          "content_sha": "9ecb3c62903eb140f0f4d8b86eac4629497c4f6cf0dddafc5ab14ff25ebc9766",
+          "json_keys": [],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "repair",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 1,
+      "wire": "nonotes_feedback_1209/out/no_notes_fb/a978c816a798d6be56188dd1/turn1/repair/attempt1/request.json",
+      "wire_sha": "41bebc619fcf07327f856da879c868b3eef60f6add82d054acb260877af0a3bb"
+    },
+    {
+      "arm": "no_notes",
+      "bench": "ZOGRASCOPE",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "zograscope:0002fd11bde0134d941c6753",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "e02ce3eadfad49d7925286192c9b6bc377bac77281ad1750ffabd6bd8816fc80",
+          "json_keys": [
+            "public",
+            "notes"
+          ],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "final_supplements_1205/out/no_notes/0002fd11bde0134d941c6753/turn0/generation/attempt1/request.json",
+      "wire_sha": "e5d1972aabc99c3a80b238536adc8d69a67f2cc03fcf23aa51caa60dccb35cd9"
+    },
+    {
+      "arm": "no_notes",
+      "bench": "Text2GQL",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "text2gql:00036c9131f9bcf1ef37d542",
+      "markers": {
+        "\"entity_candidates\"": true,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "6e9f8032713df2ee6573ef0364d4a8f994a1be6e83aab7b26629038cc5e5bb4d",
+          "json_keys": [
+            "public",
+            "notes"
+          ],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "candidate_notice",
+        "database_dialect",
+        "entity_candidates",
+        "graph",
+        "question",
+        "schema",
+        "task_id"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "final_supplements_1205/out/no_notes/00036c9131f9bcf1ef37d542/turn0/generation/attempt1/request.json",
+      "wire_sha": "becef99b5640e539e619c36b861f62918e03ccde23a994de1c70594efb80d820"
+    },
+    {
+      "arm": "no_notes",
+      "bench": "MindTheQuery",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "mindthequery:00038d17c641d3608881a797",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "e168f59da2904f6a1f128e20e173d2f81c30b43619d0be5e961e4389e7d049a5",
+          "json_keys": [
+            "public",
+            "notes"
+          ],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "input_variant",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "final_supplements_1205/out/no_notes/00038d17c641d3608881a797/turn0/generation/attempt1/request.json",
+      "wire_sha": "63ac9d9f71cce3acdf6af60d2883256576f80c56985e015d9168110c719cef0e"
+    },
+    {
+      "arm": "no_notes",
+      "bench": "OSDB-STKG",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "osdb-hard:00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "dfb0998835a39f44ff67164ce6954b4520508717a3d9bb999531b622738e0ab0",
+          "json_keys": [
+            "public",
+            "notes"
+          ],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "final_supplements_1205/out/no_notes/00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5/turn0/generation/attempt1/request.json",
+      "wire_sha": "41e654729c2510aa3ff45cfc53c5981ea64ed6218eedd21c9c2b03c20d704e34"
+    },
+    {
+      "arm": "no_notes",
+      "bench": "CypherBench",
+      "evidence": "physical_attempt",
+      "fields": [
+        "messages",
+        "temperature",
+        "max_tokens",
+        "model",
+        "top_p"
+      ],
+      "id": "cypherbench:00274b724e93db47af94d35f",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": true,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "ba2ff94212f0a47dbe37ba68077729e265a8004318aa5d481768957dcd8eda74",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "0962bb65352a98b121d8340f9076e6c561471e853a2fade9b409b7f44f8e7003",
+          "json_keys": [
+            "public",
+            "notes"
+          ],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "auxiliary",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "final_supplements_1205/out/no_notes/00274b724e93db47af94d35f/turn0/generation/attempt1/request.json",
+      "wire_sha": "0c2c4ce1cda8da1cef89acb87136c8bab902bd1fa9a166b0aeff6e2aea9f501a"
+    },
+    {
+      "arm": "osdb_no_refusal",
+      "bench": "OSDB-STKG",
+      "evidence": "physical_attempt",
+      "fields": [
+        "model",
+        "messages",
+        "temperature",
+        "top_p",
+        "max_tokens"
+      ],
+      "id": "osdb-hard:00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5",
+      "markers": {
+        "\"entity_candidates\"": false,
+        "\"notes\":": false,
+        "Examples:": false,
+        "Here are some hints": false
+      },
+      "matched_claim": true,
+      "max_tokens": 8192,
+      "messages": [
+        {
+          "content_sha": "5b7f9e03d8e60df6ad4fb3c0c6d29ba539316f0dc23fe6bc85dd9f58581a1a19",
+          "json_keys": [],
+          "role": "system"
+        },
+        {
+          "content_sha": "44256a8fcd61c51306c7070f1531d5aeaa90b4a3990d56735b99cea5eaf99a76",
+          "json_keys": [
+            "graph",
+            "question",
+            "schema"
+          ],
+          "role": "user"
+        }
+      ],
+      "public_keys": [
+        "graph",
+        "question",
+        "schema"
+      ],
+      "stage": "generation",
+      "temperature": 0,
+      "thinking": null,
+      "top_p": 1,
+      "turn": 0,
+      "wire": "final_supplements_1205/out/osdb_direct/00060f1e43824163d679fe744c8538e21d7fcebc7bae45cd0b5792340b340fa5/turn0/generation/attempt1/request.json",
+      "wire_sha": "cc99eeecdb6df6222b068a6b126b5d6fca99a1eace5d75a90f1dbb9f15399ea9"
+    }
+  ]
+}

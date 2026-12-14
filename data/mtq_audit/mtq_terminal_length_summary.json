@@ -1,0 +1,49 @@
+{
+  "benchmark": "MindTheQuery",
+  "batch": "fivebank_same_1203/independent_r1",
+  "upstream_revision": "90bad253a40594777015fd49ab2214ededefa1b9",
+  "hashes": {
+    "correction.py": "2a2c95b4a71b4ddf1b7190698efe4a11483c5d0d416848498eae940b9ad90aec",
+    "llm_tool.py": "639355edb5ab937566b3fb7741edf9981a361f4ef8bd6d0a9ca76513cf0665c2",
+    "main_cypher.py": "c73a0063c1d25fddc9ab512d396d6a03083d57badbbf06d74b754497fe6f1f06",
+    "run_movie_qa_cypher.py": "7b49c96fd371904d32f3f458800750554a4cca224e8e337f609f8c60186cfcad"
+  },
+  "arms": {
+    "adaptive": {
+      "length": 95,
+      "terminal_turn": {
+        "1": 42,
+        "2": 51,
+        "0": 2
+      },
+      "revision_eligible": 93,
+      "fired": 0,
+      "branch": {
+        "truthy_error_on_null": 93,
+        "outside_revision": 2
+      },
+      "raw_content_type": {
+        "null": 95
+      }
+    },
+    "ours_adaptive": {
+      "length": 104,
+      "terminal_turn": {
+        "2": 56,
+        "0": 14,
+        "1": 34
+      },
+      "revision_eligible": 90,
+      "fired": 0,
+      "branch": {
+        "truthy_error_on_null": 89,
+        "outside_revision": 14,
+        "truthy_partial_text": 1
+      },
+      "raw_content_type": {
+        "null": 100,
+        "text": 4
+      }
+    }
+  }
+}

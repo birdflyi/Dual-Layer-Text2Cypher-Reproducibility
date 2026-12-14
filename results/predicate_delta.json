@@ -1,0 +1,11 @@
+{
+  "lexical_where_event_time": 3105,
+  "literal_keyword_ids": [
+    "osdb:a6c7c940c6e1ddc597165d5fdd583ad5e3a07685882a3d0343ace4c45bd36b53",
+    "osdb:4082c008db1eb98038681f0ad16128baaa92fdc9ecf0f7b41d25fd2161f26598",
+    "osdb:593eee90c894a1f3f28fd0161be9276bf67e876d2b312cfe4ca7bcd8531e936a",
+    "osdb:b8f5779e2509ea12926266acd070961a81de3c2dd6dbaa77eee96c03bbb2253b"
+  ],
+  "n": 3500,
+  "raw_regex_where_event_time": 3101
+}

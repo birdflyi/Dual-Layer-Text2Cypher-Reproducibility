@@ -1,0 +1,244 @@
+{
+  "scope": "Two candidate examples for Figure 1. The audited active figure displays aggregate counts. File locators are relative to the named receipt archive or batch; full DB rows, prompts, and responses are omitted.",
+  "result_sha256_definition": "SHA-256 of compact, sorted-key UTF-8 JSON containing columns and rows in recorded order, without ASCII escaping (Text2GQL). MTQ observation/reference and score hashes cover the original file bytes.",
+  "examples": [
+    {
+      "id": "text2gql:1a11c0ba97c17154c83f9404",
+      "graph": "Financial_Payment",
+      "snapshot": "9e6e693f4c5bdad2fb4a40079b8988040685dbbe4de94a460d7039deef127920",
+      "question_sha256": "01861e447dd27126e63c0fe9726b9a5070ca739a68825eaa98438d90b6fb5dc6",
+      "public_location": {
+        "id": "text2gql:1a11c0ba97c17154c83f9404",
+        "file": "dataset/test/Financial_Payment/Cypher/FInancial_Financial_Payment_cypher.json",
+        "index": 451
+      },
+      "arms": {
+        "adaptive": {
+          "archive": "ADAPTIVE3783_RECEIPTS.tgz",
+          "archive_sha256": "581180a7c9757da8eda42e56b1b70a77dd7c9a20e9b9fe0be25f4c151cdafa34",
+          "turns": [
+            {
+              "turn": 0,
+              "grade": "W",
+              "query_sha256": "b77a7fcfb19ec399bf43178be437339f94ba567c7626a3e9d09214343e84457c",
+              "observation_status": "EXECUTED",
+              "observed_rows": 0,
+              "columns": 2,
+              "result_sha256": "fbfd7e60db55a189a8b122eea71b642852ad7c70d135ec31311316f9b81c9f02",
+              "query_member": "positions/adaptive/same/1a11c0ba97c17154c83f9404/turn0/query.json",
+              "observation_member": "positions/adaptive/same/1a11c0ba97c17154c83f9404/turn0/observation.json",
+              "query_fragment": "a.status = 'Completed'"
+            },
+            {
+              "turn": 1,
+              "grade": "C",
+              "query_sha256": "8fa3b58fc505e3d8df49a68dcb645147df02c994684753209cbbb94a80ee6d54",
+              "observation_status": "EXECUTED",
+              "observed_rows": 1422,
+              "columns": 2,
+              "result_sha256": "b65f52cc2e949dcdbe27956ffea3dd410af0fbafe2be67f6b2ce95cfa3f3213c",
+              "query_member": "positions/adaptive/same/1a11c0ba97c17154c83f9404/turn1/query.json",
+              "observation_member": "positions/adaptive/same/1a11c0ba97c17154c83f9404/turn1/observation.json",
+              "query_fragment": "t.status = 'Completed'"
+            }
+          ],
+          "repair_attempts": [
+            {
+              "attempt": 1,
+              "logical_request_sha": "935d5532e3c49293df33af6bac14b707961171b7dad876f044627e763ca143e5",
+              "wire_request_sha": null,
+              "response_sha": "b25336a527ca21fff5d97756d410007dba3eaaa8143aef996b83d868ea899b74",
+              "http": 200,
+              "finish": "stop"
+            }
+          ],
+          "trigger_class": "legal_empty",
+          "trigger_db_reply_sha256": "3c83cad119f11d6d693bf183393c465c7e4cbdb6dcb2f3d330b5c0f9d074bf27"
+        },
+        "ours_adaptive": {
+          "archive": "DUAL_RECEIPTS.tgz",
+          "archive_sha256": "6eae558b23ffa4e2e4fac293b538b25c22d4153ba0338bedaccb48442da0618c",
+          "turns": [
+            {
+              "turn": 0,
+              "grade": "W",
+              "query_sha256": "6745f0bc3ab5587b4cfde17cd56845c098e758068ed550d82f5f13b737b90b7f",
+              "observation_status": "EXECUTED",
+              "observed_rows": 0,
+              "columns": 2,
+              "result_sha256": "fbfd7e60db55a189a8b122eea71b642852ad7c70d135ec31311316f9b81c9f02",
+              "query_member": "positions/dual/same/1a11c0ba97c17154c83f9404/turn0/query.json",
+              "observation_member": "positions/dual/same/1a11c0ba97c17154c83f9404/turn0/observation.json",
+              "query_fragment": "a.status = 'Completed'"
+            },
+            {
+              "turn": 1,
+              "grade": "C",
+              "query_sha256": "8fa3b58fc505e3d8df49a68dcb645147df02c994684753209cbbb94a80ee6d54",
+              "observation_status": "EXECUTED",
+              "observed_rows": 1422,
+              "columns": 2,
+              "result_sha256": "b65f52cc2e949dcdbe27956ffea3dd410af0fbafe2be67f6b2ce95cfa3f3213c",
+              "query_member": "positions/dual/same/1a11c0ba97c17154c83f9404/turn1/query.json",
+              "observation_member": "positions/dual/same/1a11c0ba97c17154c83f9404/turn1/observation.json",
+              "query_fragment": "t.status = 'Completed'"
+            }
+          ],
+          "repair_attempts": [
+            {
+              "attempt": 1,
+              "logical_request_sha": "8f66995ebf7212b3728fe99c1a37f2eca07462cf7619c3ccc610b778b1f21a3e",
+              "wire_request_sha": null,
+              "response_sha": "797522a33d9e924f8606784207edc9354766617c6b8c8f16e8bc81970542d693",
+              "http": 200,
+              "finish": "stop"
+            }
+          ],
+          "trigger_class": "legal_empty",
+          "trigger_db_reply_sha256": "96f88493132cb51d9f22f255c5273269270b5d0f81eed7d5d8af82193d5f13d2"
+        }
+      }
+    },
+    {
+      "id": "mindthequery:aa38d9eb3a768e2be4c4d824",
+      "graph": "wwc",
+      "snapshot": "c1d076a06f28a8d0d56b05f2e633dc7abaeef98eb2bf5f540d203f2258099fd1",
+      "question_sha256": "fa0e66ea9d03241a1d02875203e1a9a83e6ea35887a4da96ffc75f34e0ee90e0",
+      "public_location": {
+        "id": "mindthequery:aa38d9eb3a768e2be4c4d824",
+        "json_index_0based": 188,
+        "source_file": "Train_Test_Splits/Manual/wwc/test/Complex_Retrieval_test.json",
+        "source_sha256": "1b690b967d07321402416c59fe66b196e61bb5ee92ea7e028cd7cf94f5f390db"
+      },
+      "arms": {
+        "adaptive": {
+          "source": "fivebank_same_1203/independent_r1",
+          "turns": [
+            {
+              "turn": 0,
+              "grade": "C",
+              "grade_reason": "FROZEN_SAME_CAPTURE",
+              "score_member": "adaptive/out/adaptive/aa38d9eb3a768e2be4c4d824/turn0/score.json",
+              "score_sha256": "8d3246696db0f8a0a14343560840d8bef1e0bd65932aea28be00506159852171",
+              "query_sha256": "17b8740f54e4f1df6ba881f0246a61331a1bb0a9653e1aa0e6ac36546b953fa6",
+              "attempts": [
+                {
+                  "stage": "generation",
+                  "attempt": "attempt1",
+                  "member": "adaptive/out/adaptive/aa38d9eb3a768e2be4c4d824/turn0/generation/attempt1/response.raw",
+                  "response_sha256": "371574635eade5deb079c195ab7d2a069362bd992bd05350be72e91ad91dc52e",
+                  "request_sha256": "9794376b6ef5a3ac220d069976b986f2d42dd77d42e177ad722ef6647aefb676",
+                  "finish": "stop",
+                  "completion_tokens": 331
+                }
+              ],
+              "observation_sha256": "075b314a049df8ac21e31f784b32b255dabe0f6a6eb1609f853c7f03cbd505f7",
+              "observed_rows": 0,
+              "observation_member": "adaptive/out/adaptive/aa38d9eb3a768e2be4c4d824/turn0/obs.json",
+              "reference_result_sha256": "e22c7ac21b02ad232246985a4eeab52ccc594efe67c67074a158058bac18a70e",
+              "reference_rows": 0,
+              "reference_member": "cpu/observations/0dd2925eebfe5eeebb2602d492314d9f084b8154b43f77256cfd925597ec5d8c/frozen_pair/reference.json",
+              "query_fragment": "m.date = date('2019-07-07') AND t.name = 'Argentina'"
+            },
+            {
+              "turn": 1,
+              "grade": "M",
+              "grade_reason": "MODEL_OUTPUT_LENGTH",
+              "score_member": "adaptive/out/adaptive/aa38d9eb3a768e2be4c4d824/turn1/score.json",
+              "score_sha256": "6ea783e4884c07e8a98b84c854d65dcc2e2714c1ae46ba28311291e8c2ced5f9",
+              "query_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "attempts": [
+                {
+                  "stage": "repair",
+                  "attempt": "attempt1",
+                  "member": "adaptive/out/adaptive/aa38d9eb3a768e2be4c4d824/turn1/repair/attempt1/response.raw",
+                  "response_sha256": "80d374f9454717ed253879aa345e821b0d4ce0b0cea9d92780788144de92fb0b",
+                  "request_sha256": "53e2d762ef442264479b6ef4bd5308b87c6f544ac372d0a8869d32f7556dbde5",
+                  "finish": "length",
+                  "completion_tokens": 8192
+                },
+                {
+                  "stage": "repair",
+                  "attempt": "attempt2",
+                  "member": "adaptive/out/adaptive/aa38d9eb3a768e2be4c4d824/turn1/repair/attempt2/response.raw",
+                  "response_sha256": "50562f589caae45d0a4694d7ec8c01e67694284c5ee48495e13caa064221de2b",
+                  "request_sha256": "53e2d762ef442264479b6ef4bd5308b87c6f544ac372d0a8869d32f7556dbde5",
+                  "finish": "length",
+                  "completion_tokens": 8192
+                }
+              ]
+            }
+          ]
+        },
+        "ours_adaptive": {
+          "source": "fivebank_same_1203/independent_r1",
+          "turns": [
+            {
+              "turn": 0,
+              "grade": "C",
+              "grade_reason": "FROZEN_SAME_CAPTURE",
+              "score_member": "adaptive/out/dual/aa38d9eb3a768e2be4c4d824/turn0/score.json",
+              "score_sha256": "88b8c27b1382e4fa056f3bedaadb9424bbf9ec6edc98aa85a46d6f8941079a35",
+              "query_sha256": "426bb78c346aff56a27e09aa84ea4720df4ce413409bfcd81990a265bc0b9945",
+              "attempts": [
+                {
+                  "stage": "generation",
+                  "attempt": "attempt1",
+                  "member": "adaptive/out/dual/aa38d9eb3a768e2be4c4d824/turn0/generation/attempt1/response.raw",
+                  "response_sha256": "243f03b2893a4aa54ddd8ce419549eae11e64e4b1893814a66189c650f2b254e",
+                  "request_sha256": "cc0ea8e7bd35aabfbd8842da2ffb1e86aac2ff8c980fedfb164a61da29c1f3a8",
+                  "finish": "stop",
+                  "completion_tokens": 652
+                },
+                {
+                  "stage": "intent",
+                  "attempt": "attempt1",
+                  "member": "adaptive/out/dual/aa38d9eb3a768e2be4c4d824/turn0/intent/attempt1/response.raw",
+                  "response_sha256": "4a016ed1268ded38a5cfee61f1c7b566227d8c809025f1eb511471e5095bd468",
+                  "request_sha256": "1c713c845aec905533b1096c28cb1d64893365b845fd7f21e6b5874a03060fe2",
+                  "finish": "stop",
+                  "completion_tokens": 96
+                }
+              ],
+              "observation_sha256": "8025e4a54160cde97b51529a6b2ec441c1a1c5546aa9cd78ad4d700f0fbf523c",
+              "observed_rows": 0,
+              "observation_member": "adaptive/out/dual/aa38d9eb3a768e2be4c4d824/turn0/obs.json",
+              "reference_result_sha256": "bb33654f12081e894e0064bcdf03bd5af87d7fe4aa51a4d234ae7f4adbe8e418",
+              "reference_rows": 0,
+              "reference_member": "cpu/observations/2ff053e1534db35c5b6f6c672929069fbfcac87334ae89a754e2253dfea98b24/frozen_pair/reference.json",
+              "query_fragment": "m.date = date('2019-07-07') AND t.name = 'Argentina'"
+            },
+            {
+              "turn": 1,
+              "grade": "M",
+              "grade_reason": "MODEL_OUTPUT_LENGTH",
+              "score_member": "adaptive/out/dual/aa38d9eb3a768e2be4c4d824/turn1/score.json",
+              "score_sha256": "e72280ff48678202d947293b0457a88704e8794714ed3ba81ac190606e16260e",
+              "query_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "attempts": [
+                {
+                  "stage": "repair",
+                  "attempt": "attempt1",
+                  "member": "adaptive/out/dual/aa38d9eb3a768e2be4c4d824/turn1/repair/attempt1/response.raw",
+                  "response_sha256": "4790e9390d921c606b01ba69c8e3cd735f7f1701242edc223f7ee14b9c0eb28d",
+                  "request_sha256": "2504df6cd211548ca6e6e4646bd353fe21520f115ee3f3e88faa06098ef5a1df",
+                  "finish": "length",
+                  "completion_tokens": 8192
+                },
+                {
+                  "stage": "repair",
+                  "attempt": "attempt2",
+                  "member": "adaptive/out/dual/aa38d9eb3a768e2be4c4d824/turn1/repair/attempt2/response.raw",
+                  "response_sha256": "b642f6b425259fcc484249d05fa9c4bb0b852708a746221417ad11bc04b13e52",
+                  "request_sha256": "2504df6cd211548ca6e6e4646bd353fe21520f115ee3f3e88faa06098ef5a1df",
+                  "finish": "length",
+                  "completion_tokens": 8192
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "OSDB-STKG": {
+    "no_notes": {
+      "N": 3500,
+      "rewritten": 6,
+      "R": 6,
+      "H": 0
+    },
+    "notes": {
+      "N": 3500,
+      "rewritten": 2,
+      "R": 2,
+      "H": 0
+    }
+  },
+  "All": {
+    "no_notes": {
+      "N": 15371,
+      "rewritten": 713,
+      "R": 186,
+      "H": 0
+    },
+    "notes": {
+      "N": 15371,
+      "rewritten": 693,
+      "R": 179,
+      "H": 0
+    }
+  },
+  "CypherBench": {
+    "no_notes": {
+      "N": 2328,
+      "rewritten": 8,
+      "R": 5,
+      "H": 0
+    },
+    "notes": {
+      "N": 2328,
+      "rewritten": 3,
+      "R": 3,
+      "H": 0
+    }
+  },
+  "MindTheQuery": {
+    "no_notes": {
+      "N": 2410,
+      "rewritten": 17,
+      "R": 16,
+      "H": 0
+    },
+    "notes": {
+      "N": 2410,
+      "rewritten": 17,
+      "R": 10,
+      "H": 0
+    }
+  },
+  "Text2GQL": {
+    "no_notes": {
+      "N": 3783,
+      "rewritten": 106,
+      "R": 19,
+      "H": 0
+    },
+    "notes": {
+      "N": 3783,
+      "rewritten": 99,
+      "R": 13,
+      "H": 0
+    }
+  },
+  "ZOGRASCOPE": {
+    "no_notes": {
+      "N": 3350,
+      "rewritten": 576,
+      "R": 140,
+      "H": 0
+    },
+    "notes": {
+      "N": 3350,
+      "rewritten": 572,
+      "R": 151,
+      "H": 0
+    }
+  }
+}

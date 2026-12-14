@@ -1,0 +1,293 @@
+{
+  "sources": {
+    "DEV750": {
+      "filename": "PREFIX750.jsonl",
+      "member": null,
+      "source_sha256": "a6a50fff78e6d3a0d4b9e0155699428607c1e9cb1867b79cbae705b00e15652b",
+      "kind": "eight_panels",
+      "source_count": 750,
+      "in_formal_evaluation": 570,
+      "in_projection": 750
+    },
+    "PREFIX200": {
+      "filename": "PREFIX200.jsonl",
+      "member": null,
+      "source_sha256": "281ad8947026e7b5e86e07c288835df8f722de355dcc2cf598848e73c8a699dc",
+      "kind": "eight_panels",
+      "source_count": 200,
+      "in_formal_evaluation": 152,
+      "in_projection": 200
+    },
+    "with_scope_v1": {
+      "filename": "PANEL.json",
+      "member": null,
+      "source_sha256": "617b08a7910214ac437a157206ef3d6fd13a0b713cac4d56b1fd31659efb9d60",
+      "kind": "eight_panels",
+      "source_count": 200,
+      "in_formal_evaluation": 148,
+      "in_projection": 200
+    },
+    "explicit_transfer200_v1": {
+      "filename": "PANEL.json",
+      "member": null,
+      "source_sha256": "db7a6c455fa4b955ee04e214ec06a4a931c21cac448ad0b5657fc2f07166cf59",
+      "kind": "eight_panels",
+      "source_count": 200,
+      "in_formal_evaluation": 172,
+      "in_projection": 200
+    },
+    "projection_transfer_v1": {
+      "filename": "PANEL200.json",
+      "member": null,
+      "source_sha256": "40f3ff731146c00fac47e080982ed25366c07555b489bc6c30405a910dc7b3cb",
+      "kind": "eight_panels",
+      "source_count": 200,
+      "in_formal_evaluation": 173,
+      "in_projection": 200
+    },
+    "decision200_a": {
+      "filename": "DECISION200_A.zip",
+      "member": "decision200_a/freeze.json",
+      "source_sha256": "56b8bc3594cc0f410f157f0ec71ac3c3b2d02685372ccb475f123264ef6caf49",
+      "kind": "eight_panels",
+      "source_count": 200,
+      "in_formal_evaluation": 169,
+      "in_projection": 200
+    },
+    "schema_only_replication100": {
+      "filename": "SCHEMA_ONLY_REPLICATION100.zip",
+      "member": "freeze.json",
+      "source_sha256": "a9ca3f5b99a2fd402a2db3b82cb096c530045a97efaa5d54a0b8a3bfc39f21d5",
+      "kind": "eight_panels",
+      "source_count": 100,
+      "in_formal_evaluation": 84,
+      "in_projection": 100
+    },
+    "OSDB_32K_PILOT128": {
+      "filename": "OSDB_32K_PILOT128.jsonl",
+      "member": null,
+      "source_sha256": "7c34bc383a8ad684bbfe1bca20a679d8eee60838e29be3d3efa2f3f5a9bb2fa4",
+      "kind": "eight_panels",
+      "source_count": 128,
+      "in_formal_evaluation": 33,
+      "in_projection": 128
+    },
+    "zog_development_280": {
+      "filename": "zog_development.jsonl.gz",
+      "member": null,
+      "source_sha256": "5db62e4cafbab069b11b5275ae3c45bd493465d8a3822d829e2cdca9bb434a47",
+      "kind": "zog_named",
+      "source_count": 280,
+      "in_formal_evaluation": 280,
+      "in_projection": 280
+    },
+    "osdb159_first_round": {
+      "filename": "OSDB159_FIRST_QUERIES.json",
+      "member": null,
+      "source_sha256": "8ebe69d76f9dda630e1e4ff86ff876d466c3ded91b437d9501c7991c37336475",
+      "kind": "targeted",
+      "source_count": 159,
+      "in_formal_evaluation": 31,
+      "in_projection": 44
+    },
+    "text2_compact200": {
+      "filename": "COMPACT_200_PAIRED_AUDIT.json",
+      "member": null,
+      "source_sha256": "bbe11753330d1efaf41f74b9106968dcacfd2b90da961d985f8f1033e4a9af4d",
+      "kind": "targeted",
+      "source_count": 200,
+      "in_formal_evaluation": 200,
+      "in_projection": 200
+    },
+    "binding_projection400": {
+      "filename": "binding_base.zip",
+      "member": "INPUTS.jsonl.gz",
+      "source_sha256": "38feaae3d9b033cb70d0e414be04d90d2311552e70f00f34232423fb46f19571",
+      "kind": "targeted",
+      "source_count": 400,
+      "in_formal_evaluation": 400,
+      "in_projection": 400
+    },
+    "text2_no_feedback215": {
+      "filename": "ITEMS215.jsonl",
+      "member": null,
+      "source_sha256": "1d17cafeea2b5e255264679256c7a75ac25de010da94119d7b551f86bc7d7860",
+      "kind": "targeted",
+      "source_count": 215,
+      "in_formal_evaluation": 215,
+      "in_projection": 215
+    },
+    "text2_units200": {
+      "filename": "TEXT2_200_IDS.json",
+      "member": null,
+      "source_sha256": "01af1b2c367eb5595d6d5fb042f9ef00c1ee455eeacfd7adc43676d0ba309902",
+      "kind": "targeted",
+      "source_count": 200,
+      "in_formal_evaluation": 200,
+      "in_projection": 200
+    },
+    "osdb_units100": {
+      "filename": "OSDB_100_IDS.json",
+      "member": null,
+      "source_sha256": "1176e541d3a85c42a7a9a95b8e24af6acbc61e29d4fe11ef3906d5b8e7c1f782",
+      "kind": "targeted",
+      "source_count": 100,
+      "in_formal_evaluation": 100,
+      "in_projection": 100
+    },
+    "text2_exclusive293": {
+      "filename": "TEXT2_EXCLUSIVE_293.jsonl",
+      "member": null,
+      "source_sha256": "02f9f33d5b53fea94e9df6da7751b083a17554948694ec522e24e6cd57c213c7",
+      "kind": "targeted",
+      "source_count": 293,
+      "in_formal_evaluation": 293,
+      "in_projection": 293
+    },
+    "cross_CypherBench_100": {
+      "filename": "CypherBench_100.jsonl.gz",
+      "member": null,
+      "source_sha256": "00665c20c1fb41dfe5ca70b1be66ef8182d6a863e61ab488c764eaee73bb29d8",
+      "kind": "targeted",
+      "source_count": 100,
+      "in_formal_evaluation": 100,
+      "in_projection": 100
+    },
+    "cross_MindTheQuery_100": {
+      "filename": "MindTheQuery_100.jsonl.gz",
+      "member": null,
+      "source_sha256": "f59f2f2ce85cba58b6bce34de9a660bc9ca9120bd76cbb886e469edcde287668",
+      "kind": "targeted",
+      "source_count": 100,
+      "in_formal_evaluation": 100,
+      "in_projection": 100
+    },
+    "cross_OSDB-STKG_100": {
+      "filename": "OSDB-STKG_100.jsonl.gz",
+      "member": null,
+      "source_sha256": "5bb803846b2845089042cb11384c4bba9e414c5b8adf255965ea05237e5da8fd",
+      "kind": "targeted",
+      "source_count": 100,
+      "in_formal_evaluation": 100,
+      "in_projection": 100
+    },
+    "cross_ZOGRASCOPE_100": {
+      "filename": "ZOGRASCOPE_100.jsonl.gz",
+      "member": null,
+      "source_sha256": "46275ffe40b2493cbe1b1c62aecf7efdb927f208f493217263134804ed010700",
+      "kind": "targeted",
+      "source_count": 100,
+      "in_formal_evaluation": 100,
+      "in_projection": 100
+    },
+    "battle_b1_text2_200": {
+      "filename": "TEXT2_200.jsonl.gz",
+      "member": null,
+      "source_sha256": "b983fb8e339ef3043b0f2ae0a4a306ef160c53ec166241c9f7ac4f9ea4d674a4",
+      "kind": "targeted",
+      "source_count": 200,
+      "in_formal_evaluation": 200,
+      "in_projection": 200
+    },
+    "decision_b_blind48": {
+      "filename": "DECISION200_B.zip",
+      "member": "decision200_b/cards.json",
+      "source_sha256": "833a16dd0df3ec10ef5bdf7dd3d263617aabeb5c5998e9d6b2d504b9da08b2b9",
+      "kind": "targeted",
+      "source_count": 48,
+      "in_formal_evaluation": 48,
+      "in_projection": 48
+    },
+    "intent_projection96": {
+      "filename": "PANEL.json",
+      "member": null,
+      "source_sha256": "9c2279e02d8fb9cbcdfddcc7eb2dea7ef0390fef358642317c44cab2465dc49c",
+      "kind": "targeted",
+      "source_count": 96,
+      "in_formal_evaluation": 96,
+      "in_projection": 96
+    },
+    "validation_fields196": {
+      "filename": "VALIDATION_COMMON_FIELDS196.zip",
+      "member": "validation_common_fields196/freeze.json",
+      "source_sha256": "0f2673f0dc0f467e7d18357782286ab543c512e271bd2871d67b926effcbcb29",
+      "kind": "targeted",
+      "source_count": 196,
+      "in_formal_evaluation": 196,
+      "in_projection": 196
+    },
+    "memo_budget148": {
+      "filename": "MEMO_BUDGET_VALIDATION.zip",
+      "member": "memo_budget_validation/freeze.json",
+      "source_sha256": "27e1ba946691642817f33334aa093581891aea6064a091b3fbd835fdde442aeb",
+      "kind": "targeted",
+      "source_count": 148,
+      "in_formal_evaluation": 86,
+      "in_projection": 86
+    },
+    "five_bank_development_backtest": {
+      "filename": "PAIR_BALANCE_17060.zip",
+      "member": "research_paired_balance/items.jsonl",
+      "source_sha256": "49193d33f8526b14c301c941da38b5005e6157451c367d1dc077f103255d65e6",
+      "kind": "whole_bank_analysis",
+      "source_count": 17060,
+      "in_formal_evaluation": 13011,
+      "in_projection": 13425
+    },
+    "zog_query_screen": {
+      "filename": "DECISION200_B.zip",
+      "member": "decision200_b/archive_zog.json",
+      "source_sha256": "3ab83bb633be6aa80fe87f421d3f2abb6fa3d5470793eb088d0db6661f9c9bb5",
+      "kind": "whole_bank_analysis",
+      "source_count": 3350,
+      "in_formal_evaluation": 3350,
+      "in_projection": 3350
+    },
+    "osdb_enhancement_backtest": {
+      "filename": "ENHANCED_FINAL.json",
+      "member": null,
+      "source_sha256": "b62829442bee62e735a7e9767c67748594c889d6c7c295deaee15cd79d9f6414",
+      "kind": "whole_bank_analysis",
+      "source_count": 3500,
+      "in_formal_evaluation": 3500,
+      "in_projection": 3500
+    },
+    "historical_vote_stratification": {
+      "filename": "historical_votes.jsonl.gz",
+      "member": null,
+      "source_sha256": "7213ee2cf547451757772ba4cf155ff26305abbee703ce195fad4c117d5287fc",
+      "kind": "stratification",
+      "source_count": 3500,
+      "in_formal_evaluation": 3500,
+      "in_projection": 3500
+    },
+    "postfreeze_cb_projection": {
+      "filename": "cypherbench_panel_review.jsonl.gz",
+      "member": null,
+      "source_sha256": "8a84126268bcc491abbf7d5db2f6af1132faa8057d7c7f17cf2b6e8921eadfa9",
+      "kind": "postfreeze",
+      "source_count": 17,
+      "in_formal_evaluation": 17,
+      "in_projection": 17
+    }
+  },
+  "legacy_99": {
+    "packages": 18,
+    "positions": 167,
+    "with_record": 99,
+    "projects": {
+      "duckdb": 35,
+      "redis": 32,
+      "elasticsearch": 14,
+      "iotdb": 18
+    },
+    "distinct_question_hashes": 69,
+    "distinct_project_question_keys": 71,
+    "distinct_id_hashes": 71,
+    "formal_question_hash_hits": 0,
+    "formal_id_or_task_id_hash_hits": 0,
+    "source_sha256": "a9f91610392dec0b82100fd3bdd63d0684635e6b7982c3db6c9a01916fd07db7",
+    "family_overlap": "unknown",
+    "identity_digest": "sha256 of compact UTF-8 JSON string, ensure_ascii=False"
+  }
+}

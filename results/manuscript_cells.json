@@ -1,0 +1,2805 @@
+{
+  "source_sha256": "4dd4360bf82e5ad5ecc73a1b622564a42abb6dead4788d0b0759e28dab74de94",
+  "active_tables": [
+    "tab:interface_rules",
+    "tab:benchmarks",
+    "tab:overall",
+    "tab:components",
+    "tab:systems"
+  ],
+  "active_figures": [
+    "fig:running",
+    "fig:architecture",
+    "fig:paired",
+    "fig:cost",
+    "tab:diagnosis",
+    "tab:crossmodel"
+  ],
+  "cells": {
+    "active floating tables": {
+      "paper": [
+        "tab:interface_rules",
+        "tab:benchmarks",
+        "tab:overall",
+        "tab:components",
+        "tab:systems"
+      ],
+      "ledger": [
+        "tab:interface_rules",
+        "tab:benchmarks",
+        "tab:overall",
+        "tab:components",
+        "tab:systems"
+      ],
+      "match": true
+    },
+    "active equation forms": {
+      "paper": [
+        "n=I(q,S),\\qquadc_0=\\mathit{Gen}(P,n),\\qquadc=V(c_0,P,n).\\label{eq:pipeline}",
+        "\\mathrm{CE}=1000\\cdot\\frac{G-H}{\\DeltaN},\\label{eq:ce}",
+        "\\DeltaC=K\\bigl[(1-\\rho)\\,r-\\rho\\,(h_t+h_s)\\bigr].\\label{eq:zerorow}"
+      ],
+      "ledger": [
+        "n=I(q,S),\\qquadc_0=\\mathit{Gen}(P,n),\\qquadc=V(c_0,P,n).\\label{eq:pipeline}",
+        "\\mathrm{CE}=1000\\cdot\\frac{G-H}{\\DeltaN},\\label{eq:ce}",
+        "\\DeltaC=K\\bigl[(1-\\rho)\\,r-\\rho\\,(h_t+h_s)\\bigr].\\label{eq:zerorow}"
+      ],
+      "match": true
+    },
+    "T5 header and system rows": {
+      "paper": 13,
+      "ledger": 13,
+      "match": true
+    },
+    "T5 distinct cited systems": {
+      "paper": 11,
+      "ledger": 11,
+      "match": true
+    },
+    "T5 unresolved citation keys": {
+      "paper": [],
+      "ledger": [],
+      "match": true
+    },
+    "T5 current revision limits": {
+      "paper": "1--2",
+      "ledger": "1--2",
+      "match": true
+    },
+    "active figures": {
+      "paper": 6,
+      "ledger": 6,
+      "match": true
+    },
+    "T1 direction setup calls": {
+      "paper": 10,
+      "ledger": 10,
+      "match": true
+    },
+    "T2 header": {
+      "paper": [
+        "Benchmark",
+        "Domain",
+        "Engine",
+        "Graphs",
+        "Questions",
+        "Schema",
+        "${\\geq}2$ \\texttt{MATCH}",
+        "Aggr.",
+        "Empty ref."
+      ],
+      "ledger": [
+        "Benchmark",
+        "Domain",
+        "Engine",
+        "Graphs",
+        "Questions",
+        "Schema",
+        "${\\geq}2$ \\texttt{MATCH}",
+        "Aggr.",
+        "Empty ref."
+      ],
+      "match": true
+    },
+    "T2 CypherBench name": {
+      "paper": "CypherBench",
+      "ledger": "CypherBench",
+      "match": true
+    },
+    "T2 CypherBench engine": {
+      "paper": "Neo4j",
+      "ledger": "Neo4j",
+      "match": true
+    },
+    "T2 CypherBench graph ledger": {
+      "paper": 7,
+      "ledger": 7,
+      "match": true
+    },
+    "T2 CypherBench reference ledger": {
+      "paper": [
+        2328,
+        0
+      ],
+      "ledger": [
+        2328,
+        0
+      ],
+      "match": true
+    },
+    "T2 CypherBench schema medians": {
+      "paper": [
+        6.0,
+        7.0
+      ],
+      "ledger": [
+        6,
+        7
+      ],
+      "match": true
+    },
+    "T2 CypherBench graphs": {
+      "paper": 7,
+      "ledger": 7,
+      "match": true
+    },
+    "T2 CypherBench questions": {
+      "paper": 2328,
+      "ledger": 2328,
+      "match": true
+    },
+    "T2 CypherBench multiple_match_pct": {
+      "paper": "24.6\\%",
+      "ledger": "24.6\\%",
+      "match": true
+    },
+    "T2 CypherBench aggregation_pct": {
+      "paper": "36.0\\%",
+      "ledger": "36.0\\%",
+      "match": true
+    },
+    "T2 CypherBench empty": {
+      "paper": 0,
+      "ledger": 0,
+      "match": true
+    },
+    "T2 CypherBench empty_pct": {
+      "paper": 0.0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "T2 Text2GQL name": {
+      "paper": "Text2GQL",
+      "ledger": "Text2GQL",
+      "match": true
+    },
+    "T2 Text2GQL engine": {
+      "paper": "TuGraph",
+      "ledger": "TuGraph",
+      "match": true
+    },
+    "T2 Text2GQL graph ledger": {
+      "paper": 6,
+      "ledger": 6,
+      "match": true
+    },
+    "T2 Text2GQL reference ledger": {
+      "paper": [
+        3783,
+        1
+      ],
+      "ledger": [
+        3783,
+        1
+      ],
+      "match": true
+    },
+    "T2 Text2GQL schema medians": {
+      "paper": [
+        7.5,
+        8.0
+      ],
+      "ledger": [
+        7.5,
+        8.0
+      ],
+      "match": true
+    },
+    "T2 Text2GQL graphs": {
+      "paper": 6,
+      "ledger": 6,
+      "match": true
+    },
+    "T2 Text2GQL questions": {
+      "paper": 3783,
+      "ledger": 3783,
+      "match": true
+    },
+    "T2 Text2GQL multiple_match_pct": {
+      "paper": "8.1\\%",
+      "ledger": "8.1\\%",
+      "match": true
+    },
+    "T2 Text2GQL aggregation_pct": {
+      "paper": "50.6\\%",
+      "ledger": "50.6\\%",
+      "match": true
+    },
+    "T2 Text2GQL empty": {
+      "paper": 1,
+      "ledger": 1,
+      "match": true
+    },
+    "T2 Text2GQL empty_pct": {
+      "paper": 0.03,
+      "ledger": 0.03,
+      "match": true
+    },
+    "T2 MindTheQuery name": {
+      "paper": "MindTheQuery",
+      "ledger": "MindTheQuery",
+      "match": true
+    },
+    "T2 MindTheQuery engine": {
+      "paper": "Neo4j",
+      "ledger": "Neo4j",
+      "match": true
+    },
+    "T2 MindTheQuery graph ledger": {
+      "paper": 3,
+      "ledger": 3,
+      "match": true
+    },
+    "T2 MindTheQuery reference ledger": {
+      "paper": [
+        2410,
+        202
+      ],
+      "ledger": [
+        2410,
+        202
+      ],
+      "match": true
+    },
+    "T2 MindTheQuery schema medians": {
+      "paper": [
+        8.0,
+        10.0
+      ],
+      "ledger": [
+        8,
+        10
+      ],
+      "match": true
+    },
+    "T2 MindTheQuery graphs": {
+      "paper": 3,
+      "ledger": 3,
+      "match": true
+    },
+    "T2 MindTheQuery questions": {
+      "paper": 2410,
+      "ledger": 2410,
+      "match": true
+    },
+    "T2 MindTheQuery multiple_match_pct": {
+      "paper": "31.3\\%",
+      "ledger": "31.3\\%",
+      "match": true
+    },
+    "T2 MindTheQuery aggregation_pct": {
+      "paper": "37.7\\%",
+      "ledger": "37.7\\%",
+      "match": true
+    },
+    "T2 MindTheQuery empty": {
+      "paper": 202,
+      "ledger": 202,
+      "match": true
+    },
+    "T2 MindTheQuery empty_pct": {
+      "paper": 8.4,
+      "ledger": 8.4,
+      "match": true
+    },
+    "T2 ZOGRASCOPE name": {
+      "paper": "ZOGRASCOPE",
+      "ledger": "ZOGRASCOPE",
+      "match": true
+    },
+    "T2 ZOGRASCOPE engine": {
+      "paper": "Neo4j",
+      "ledger": "Neo4j",
+      "match": true
+    },
+    "T2 ZOGRASCOPE graph ledger": {
+      "paper": 1,
+      "ledger": 1,
+      "match": true
+    },
+    "T2 ZOGRASCOPE reference ledger": {
+      "paper": [
+        3350,
+        0
+      ],
+      "ledger": [
+        3350,
+        0
+      ],
+      "match": true
+    },
+    "T2 ZOGRASCOPE schema medians": {
+      "paper": [
+        11.0,
+        17.0
+      ],
+      "ledger": [
+        11,
+        17
+      ],
+      "match": true
+    },
+    "T2 ZOGRASCOPE graphs": {
+      "paper": 1,
+      "ledger": 1,
+      "match": true
+    },
+    "T2 ZOGRASCOPE questions": {
+      "paper": 3350,
+      "ledger": 3350,
+      "match": true
+    },
+    "T2 ZOGRASCOPE multiple_match_pct": {
+      "paper": "29.6\\%",
+      "ledger": "29.6\\%",
+      "match": true
+    },
+    "T2 ZOGRASCOPE aggregation_pct": {
+      "paper": "24.6\\%",
+      "ledger": "24.6\\%",
+      "match": true
+    },
+    "T2 ZOGRASCOPE empty": {
+      "paper": 0,
+      "ledger": 0,
+      "match": true
+    },
+    "T2 ZOGRASCOPE empty_pct": {
+      "paper": 0.0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "T2 OSDB-STKG name": {
+      "paper": "OSDB-STKG",
+      "ledger": "OSDB-STKG",
+      "match": true
+    },
+    "T2 OSDB-STKG engine": {
+      "paper": "Neo4j",
+      "ledger": "Neo4j",
+      "match": true
+    },
+    "T2 OSDB-STKG graph ledger": {
+      "paper": 696,
+      "ledger": 696,
+      "match": true
+    },
+    "T2 OSDB-STKG reference ledger": {
+      "paper": [
+        3500,
+        0
+      ],
+      "ledger": [
+        3500,
+        0
+      ],
+      "match": true
+    },
+    "T2 OSDB-STKG schema medians": {
+      "paper": [
+        11.0,
+        1.0
+      ],
+      "ledger": [
+        11.0,
+        1.0
+      ],
+      "match": true
+    },
+    "T2 OSDB-STKG graphs": {
+      "paper": 696,
+      "ledger": 696,
+      "match": true
+    },
+    "T2 OSDB-STKG questions": {
+      "paper": 3500,
+      "ledger": 3500,
+      "match": true
+    },
+    "T2 OSDB-STKG multiple_match_pct": {
+      "paper": "30.5\\%",
+      "ledger": "30.5\\%",
+      "match": true
+    },
+    "T2 OSDB-STKG aggregation_pct": {
+      "paper": "62.4\\%",
+      "ledger": "62.4\\%",
+      "match": true
+    },
+    "T2 OSDB-STKG empty": {
+      "paper": 0,
+      "ledger": 0,
+      "match": true
+    },
+    "T2 OSDB-STKG empty_pct": {
+      "paper": 0.0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "T2 Total name": {
+      "paper": "Total",
+      "ledger": "Total",
+      "match": true
+    },
+    "T2 Total schema not pooled": {
+      "paper": "--",
+      "ledger": "--",
+      "match": true
+    },
+    "T2 Total graphs": {
+      "paper": 713,
+      "ledger": 713,
+      "match": true
+    },
+    "T2 Total questions": {
+      "paper": 15371,
+      "ledger": 15371,
+      "match": true
+    },
+    "T2 Total multiple_match_pct": {
+      "paper": "24.0\\%",
+      "ledger": "24.0\\%",
+      "match": true
+    },
+    "T2 Total aggregation_pct": {
+      "paper": "43.4\\%",
+      "ledger": "43.4\\%",
+      "match": true
+    },
+    "T2 Total empty": {
+      "paper": 203,
+      "ledger": 203,
+      "match": true
+    },
+    "T2 Total empty_pct": {
+      "paper": 1.32,
+      "ledger": 1.32,
+      "match": true
+    },
+    "T2 rows": {
+      "paper": 6,
+      "ledger": 6,
+      "match": true
+    },
+    "T3 rows": {
+      "paper": 13,
+      "ledger": 13,
+      "match": true
+    },
+    "T3 ri CypherBench": {
+      "paper": "68.13",
+      "ledger": "68.13",
+      "match": true
+    },
+    "T3 ri Text2GQL": {
+      "paper": "32.41",
+      "ledger": "32.41",
+      "match": true
+    },
+    "T3 ri MindTheQuery": {
+      "paper": "66.18",
+      "ledger": "66.18",
+      "match": true
+    },
+    "T3 ri ZOGRASCOPE": {
+      "paper": "2.72",
+      "ledger": "2.72",
+      "match": true
+    },
+    "T3 ri Ext-4": {
+      "paper": "37.89",
+      "ledger": "37.89",
+      "match": true
+    },
+    "T3 ri OSDB-STKG": {
+      "paper": "0.46",
+      "ledger": "0.46",
+      "match": true
+    },
+    "T3 ri OSDB-Rw_pct": {
+      "paper": "0.34",
+      "ledger": "0.34",
+      "match": true
+    },
+    "T3 ri All-5": {
+      "paper": "29.37",
+      "ledger": "29.37",
+      "match": true
+    },
+    "T3 filter CypherBench": {
+      "paper": "45.75",
+      "ledger": "45.75",
+      "match": true
+    },
+    "T3 filter Text2GQL": {
+      "paper": "33.89",
+      "ledger": "33.89",
+      "match": true
+    },
+    "T3 filter MindTheQuery": {
+      "paper": "71.45",
+      "ledger": "71.45",
+      "match": true
+    },
+    "T3 filter ZOGRASCOPE": {
+      "paper": "20.33",
+      "ledger": "20.33",
+      "match": true
+    },
+    "T3 filter Ext-4": {
+      "paper": "40.01",
+      "ledger": "40.01",
+      "match": true
+    },
+    "T3 filter OSDB-STKG": {
+      "paper": "63.49",
+      "ledger": "63.49",
+      "match": true
+    },
+    "T3 filter OSDB-Rw_pct": {
+      "paper": "75.24",
+      "ledger": "75.24",
+      "match": true
+    },
+    "T3 filter All-5": {
+      "paper": "45.36",
+      "ledger": "45.36",
+      "match": true
+    },
+    "T3 direct CypherBench": {
+      "paper": "77.66",
+      "ledger": "77.66",
+      "match": true
+    },
+    "T3 direct Text2GQL": {
+      "paper": "37.88",
+      "ledger": "37.88",
+      "match": true
+    },
+    "T3 direct MindTheQuery": {
+      "paper": "81.24",
+      "ledger": "81.24",
+      "match": true
+    },
+    "T3 direct ZOGRASCOPE": {
+      "paper": "28.54",
+      "ledger": "28.54",
+      "match": true
+    },
+    "T3 direct Ext-4": {
+      "paper": "51.85",
+      "ledger": "51.85",
+      "match": true
+    },
+    "T3 direct OSDB-STKG": {
+      "paper": "44.43",
+      "ledger": "44.43",
+      "match": true
+    },
+    "T3 direct OSDB-Rw_pct": {
+      "paper": "49.98",
+      "ledger": "49.98",
+      "match": true
+    },
+    "T3 direct All-5": {
+      "paper": "50.16",
+      "ledger": "50.16",
+      "match": true
+    },
+    "T3 enhanced_direct CypherBench": {
+      "paper": "78.01",
+      "ledger": "78.01",
+      "match": true
+    },
+    "T3 enhanced_direct Text2GQL": {
+      "paper": "38.22",
+      "ledger": "38.22",
+      "match": true
+    },
+    "T3 enhanced_direct MindTheQuery": {
+      "paper": "81.45",
+      "ledger": "81.45",
+      "match": true
+    },
+    "T3 enhanced_direct ZOGRASCOPE": {
+      "paper": "28.78",
+      "ledger": "28.78",
+      "match": true
+    },
+    "T3 enhanced_direct Ext-4": {
+      "paper": "52.14",
+      "ledger": "52.14",
+      "match": true
+    },
+    "T3 enhanced_direct OSDB-STKG": {
+      "paper": "44.77",
+      "ledger": "44.77",
+      "match": true
+    },
+    "T3 enhanced_direct OSDB-Rw_pct": {
+      "paper": "50.50",
+      "ledger": "50.50",
+      "match": true
+    },
+    "T3 enhanced_direct All-5": {
+      "paper": "50.46",
+      "ledger": "50.46",
+      "match": true
+    },
+    "T3 no_notes CypherBench": {
+      "paper": "84.58",
+      "ledger": "84.58",
+      "match": true
+    },
+    "T3 no_notes Text2GQL": {
+      "paper": "39.31",
+      "ledger": "39.31",
+      "match": true
+    },
+    "T3 no_notes MindTheQuery": {
+      "paper": "81.91",
+      "ledger": "81.91",
+      "match": true
+    },
+    "T3 no_notes ZOGRASCOPE": {
+      "paper": "31.34",
+      "ledger": "31.34",
+      "match": true
+    },
+    "T3 no_notes Ext-4": {
+      "paper": "54.59",
+      "ledger": "54.59",
+      "match": true
+    },
+    "T3 no_notes OSDB-STKG": {
+      "paper": "63.51",
+      "ledger": "63.51",
+      "match": true
+    },
+    "T3 no_notes OSDB-Rw_pct": {
+      "paper": "75.47",
+      "ledger": "75.47",
+      "match": true
+    },
+    "T3 no_notes All-5": {
+      "paper": "56.62",
+      "ledger": "56.62",
+      "match": true
+    },
+    "T3 ours CypherBench": {
+      "paper": "83.81",
+      "ledger": "83.81",
+      "match": true
+    },
+    "T3 ours Text2GQL": {
+      "paper": "39.57",
+      "ledger": "39.57",
+      "match": true
+    },
+    "T3 ours MindTheQuery": {
+      "paper": "82.07",
+      "ledger": "82.07",
+      "match": true
+    },
+    "T3 ours ZOGRASCOPE": {
+      "paper": "31.19",
+      "ledger": "31.19",
+      "match": true
+    },
+    "T3 ours Ext-4": {
+      "paper": "54.51",
+      "ledger": "54.51",
+      "match": true
+    },
+    "T3 ours OSDB-STKG": {
+      "paper": "66.57",
+      "ledger": "66.57",
+      "match": true
+    },
+    "T3 ours OSDB-Rw_pct": {
+      "paper": "77.98",
+      "ledger": "77.98",
+      "match": true
+    },
+    "T3 ours All-5": {
+      "paper": "57.26",
+      "ledger": "57.26",
+      "match": true
+    },
+    "T3 dynamic CypherBench": {
+      "paper": "84.32",
+      "ledger": "84.32",
+      "match": true
+    },
+    "T3 dynamic Text2GQL": {
+      "paper": "36.64",
+      "ledger": "36.64",
+      "match": true
+    },
+    "T3 dynamic MindTheQuery": {
+      "paper": "78.26",
+      "ledger": "78.26",
+      "match": true
+    },
+    "T3 dynamic ZOGRASCOPE": {
+      "paper": "23.34",
+      "ledger": "23.34",
+      "match": true
+    },
+    "T3 dynamic Ext-4": {
+      "paper": "50.69",
+      "ledger": "50.69",
+      "match": true
+    },
+    "T3 dynamic OSDB-STKG": {
+      "paper": "63.23",
+      "ledger": "63.23",
+      "match": true
+    },
+    "T3 dynamic OSDB-Rw_pct": {
+      "paper": "74.65",
+      "ledger": "74.65",
+      "match": true
+    },
+    "T3 dynamic All-5": {
+      "paper": "53.54",
+      "ledger": "53.54",
+      "match": true
+    },
+    "T3 ours_five CypherBench": {
+      "paper": "87.67",
+      "ledger": "87.67",
+      "match": true
+    },
+    "T3 ours_five Text2GQL": {
+      "paper": "37.27",
+      "ledger": "37.27",
+      "match": true
+    },
+    "T3 ours_five MindTheQuery": {
+      "paper": "78.84",
+      "ledger": "78.84",
+      "match": true
+    },
+    "T3 ours_five ZOGRASCOPE": {
+      "paper": "25.61",
+      "ledger": "25.61",
+      "match": true
+    },
+    "T3 ours_five Ext-4": {
+      "paper": "52.30",
+      "ledger": "52.30",
+      "match": true
+    },
+    "T3 ours_five OSDB-STKG": {
+      "paper": "65.37",
+      "ledger": "65.37",
+      "match": true
+    },
+    "T3 ours_five OSDB-Rw_pct": {
+      "paper": "76.66",
+      "ledger": "76.66",
+      "match": true
+    },
+    "T3 ours_five All-5": {
+      "paper": "55.28",
+      "ledger": "55.28",
+      "match": true
+    },
+    "T3 direct_fb CypherBench": {
+      "paper": "77.75",
+      "ledger": "77.75",
+      "match": true
+    },
+    "T3 direct_fb Text2GQL": {
+      "paper": "37.88",
+      "ledger": "37.88",
+      "match": true
+    },
+    "T3 direct_fb MindTheQuery": {
+      "paper": "81.29",
+      "ledger": "81.29",
+      "match": true
+    },
+    "T3 direct_fb ZOGRASCOPE": {
+      "paper": "28.54",
+      "ledger": "28.54",
+      "match": true
+    },
+    "T3 direct_fb Ext-4": {
+      "paper": "51.87",
+      "ledger": "51.87",
+      "match": true
+    },
+    "T3 direct_fb OSDB-STKG": {
+      "paper": "51.89",
+      "ledger": "51.89",
+      "match": true
+    },
+    "T3 direct_fb OSDB-Rw_pct": {
+      "paper": "59.66",
+      "ledger": "59.66",
+      "match": true
+    },
+    "T3 direct_fb All-5": {
+      "paper": "51.88",
+      "ledger": "51.88",
+      "match": true
+    },
+    "T3 no_notes_fb CypherBench": {
+      "paper": "84.62",
+      "ledger": "84.62",
+      "match": true
+    },
+    "T3 no_notes_fb Text2GQL": {
+      "paper": "39.31",
+      "ledger": "39.31",
+      "match": true
+    },
+    "T3 no_notes_fb MindTheQuery": {
+      "paper": "81.99",
+      "ledger": "81.99",
+      "match": true
+    },
+    "T3 no_notes_fb ZOGRASCOPE": {
+      "paper": "31.52",
+      "ledger": "31.52",
+      "match": true
+    },
+    "T3 no_notes_fb Ext-4": {
+      "paper": "54.66",
+      "ledger": "54.66",
+      "match": true
+    },
+    "T3 no_notes_fb OSDB-STKG": {
+      "paper": "65.06",
+      "ledger": "65.06",
+      "match": true
+    },
+    "T3 no_notes_fb OSDB-Rw_pct": {
+      "paper": "77.29",
+      "ledger": "77.29",
+      "match": true
+    },
+    "T3 no_notes_fb All-5": {
+      "paper": "57.03",
+      "ledger": "57.03",
+      "match": true
+    },
+    "T3 ours_fb CypherBench": {
+      "paper": "84.02",
+      "ledger": "84.02",
+      "match": true
+    },
+    "T3 ours_fb Text2GQL": {
+      "paper": "39.57",
+      "ledger": "39.57",
+      "match": true
+    },
+    "T3 ours_fb MindTheQuery": {
+      "paper": "82.16",
+      "ledger": "82.16",
+      "match": true
+    },
+    "T3 ours_fb ZOGRASCOPE": {
+      "paper": "31.28",
+      "ledger": "31.28",
+      "match": true
+    },
+    "T3 ours_fb Ext-4": {
+      "paper": "54.60",
+      "ledger": "54.60",
+      "match": true
+    },
+    "T3 ours_fb OSDB-STKG": {
+      "paper": "68.66",
+      "ledger": "68.66",
+      "match": true
+    },
+    "T3 ours_fb OSDB-Rw_pct": {
+      "paper": "80.48",
+      "ledger": "80.48",
+      "match": true
+    },
+    "T3 ours_fb All-5": {
+      "paper": "57.80",
+      "ledger": "57.80",
+      "match": true
+    },
+    "T3 adaptive CypherBench": {
+      "paper": "79.42",
+      "ledger": "79.42",
+      "match": true
+    },
+    "T3 adaptive Text2GQL": {
+      "paper": "41.16",
+      "ledger": "41.16",
+      "match": true
+    },
+    "T3 adaptive MindTheQuery": {
+      "paper": "79.67",
+      "ledger": "79.67",
+      "match": true
+    },
+    "T3 adaptive ZOGRASCOPE": {
+      "paper": "33.64",
+      "ledger": "33.64",
+      "match": true
+    },
+    "T3 adaptive Ext-4": {
+      "paper": "54.36",
+      "ledger": "54.36",
+      "match": true
+    },
+    "T3 adaptive OSDB-STKG": {
+      "paper": "62.54",
+      "ledger": "62.54",
+      "match": true
+    },
+    "T3 adaptive OSDB-Rw_pct": {
+      "paper": "73.03",
+      "ledger": "73.03",
+      "match": true
+    },
+    "T3 adaptive All-5": {
+      "paper": "56.22",
+      "ledger": "56.22",
+      "match": true
+    },
+    "T3 ours_adaptive CypherBench": {
+      "paper": "83.25",
+      "ledger": "83.25",
+      "match": true
+    },
+    "T3 ours_adaptive Text2GQL": {
+      "paper": "41.42",
+      "ledger": "41.42",
+      "match": true
+    },
+    "T3 ours_adaptive MindTheQuery": {
+      "paper": "78.80",
+      "ledger": "78.80",
+      "match": true
+    },
+    "T3 ours_adaptive ZOGRASCOPE": {
+      "paper": "37.16",
+      "ledger": "37.16",
+      "match": true
+    },
+    "T3 ours_adaptive Ext-4": {
+      "paper": "56.01",
+      "ledger": "56.01",
+      "match": true
+    },
+    "T3 ours_adaptive OSDB-STKG": {
+      "paper": "67.54",
+      "ledger": "67.54",
+      "match": true
+    },
+    "T3 ours_adaptive OSDB-Rw_pct": {
+      "paper": "79.54",
+      "ledger": "79.54",
+      "match": true
+    },
+    "T3 ours_adaptive All-5": {
+      "paper": "58.64",
+      "ledger": "58.64",
+      "match": true
+    },
+    "T4 rows": {
+      "paper": 7,
+      "ledger": 7,
+      "match": true
+    },
+    "T4 no_notes_pure -> no_notes Ext-4 gain": {
+      "paper": 180.0,
+      "ledger": 180,
+      "match": true
+    },
+    "T4 no_notes_pure -> no_notes Ext-4 loss": {
+      "paper": 0.0,
+      "ledger": 0,
+      "match": true
+    },
+    "T4 no_notes_pure -> no_notes Ext-4 net": {
+      "paper": 180.0,
+      "ledger": 180,
+      "match": true
+    },
+    "T4 no_notes_pure -> no_notes Ext-4 ce_per_1000": {
+      "paper": null,
+      "ledger": null,
+      "match": true
+    },
+    "T4 no_notes_pure -> no_notes OSDB-STKG gain": {
+      "paper": 6.0,
+      "ledger": 6,
+      "match": true
+    },
+    "T4 no_notes_pure -> no_notes OSDB-STKG loss": {
+      "paper": 0.0,
+      "ledger": 0,
+      "match": true
+    },
+    "T4 no_notes_pure -> no_notes OSDB-STKG net": {
+      "paper": 6.0,
+      "ledger": 6,
+      "match": true
+    },
+    "T4 no_notes_pure -> no_notes OSDB-STKG ce_per_1000": {
+      "paper": null,
+      "ledger": null,
+      "match": true
+    },
+    "T4 no_notes_pure -> no_notes CI": {
+      "paper": [
+        0.05,
+        0.32
+      ],
+      "ledger": [
+        0.05,
+        0.32
+      ],
+      "match": true
+    },
+    "T4 pure -> ours Ext-4 gain": {
+      "paper": 177.0,
+      "ledger": 177,
+      "match": true
+    },
+    "T4 pure -> ours Ext-4 loss": {
+      "paper": 0.0,
+      "ledger": 0,
+      "match": true
+    },
+    "T4 pure -> ours Ext-4 net": {
+      "paper": 177.0,
+      "ledger": 177,
+      "match": true
+    },
+    "T4 pure -> ours Ext-4 ce_per_1000": {
+      "paper": null,
+      "ledger": null,
+      "match": true
+    },
+    "T4 pure -> ours OSDB-STKG gain": {
+      "paper": 2.0,
+      "ledger": 2,
+      "match": true
+    },
+    "T4 pure -> ours OSDB-STKG loss": {
+      "paper": 0.0,
+      "ledger": 0,
+      "match": true
+    },
+    "T4 pure -> ours OSDB-STKG net": {
+      "paper": 2.0,
+      "ledger": 2,
+      "match": true
+    },
+    "T4 pure -> ours OSDB-STKG ce_per_1000": {
+      "paper": null,
+      "ledger": null,
+      "match": true
+    },
+    "T4 pure -> ours CI": {
+      "paper": [
+        0.0,
+        0.15
+      ],
+      "ledger": [
+        0.0,
+        0.15
+      ],
+      "match": true
+    },
+    "T4 no_notes_pure -> pure Ext-4 gain": {
+      "paper": 482.0,
+      "ledger": 482,
+      "match": true
+    },
+    "T4 no_notes_pure -> pure Ext-4 loss": {
+      "paper": 488.0,
+      "ledger": 488,
+      "match": true
+    },
+    "T4 no_notes_pure -> pure Ext-4 net": {
+      "paper": -6.0,
+      "ledger": -6,
+      "match": true
+    },
+    "T4 no_notes_pure -> pure Ext-4 ce_per_1000": {
+      "paper": -0.5,
+      "ledger": -0.5,
+      "match": true
+    },
+    "T4 no_notes_pure -> pure OSDB-STKG gain": {
+      "paper": 257.0,
+      "ledger": 257,
+      "match": true
+    },
+    "T4 no_notes_pure -> pure OSDB-STKG loss": {
+      "paper": 146.0,
+      "ledger": 146,
+      "match": true
+    },
+    "T4 no_notes_pure -> pure OSDB-STKG net": {
+      "paper": 111.0,
+      "ledger": 111,
+      "match": true
+    },
+    "T4 no_notes_pure -> pure OSDB-STKG ce_per_1000": {
+      "paper": 32.4,
+      "ledger": 32.4,
+      "match": true
+    },
+    "T4 no_notes_pure -> pure CI": {
+      "paper": [
+        2.08,
+        4.27
+      ],
+      "ledger": [
+        2.08,
+        4.27
+      ],
+      "match": true
+    },
+    "T4 no_notes -> ours Ext-4 gain": {
+      "paper": 434.0,
+      "ledger": 434,
+      "match": true
+    },
+    "T4 no_notes -> ours Ext-4 loss": {
+      "paper": 443.0,
+      "ledger": 443,
+      "match": true
+    },
+    "T4 no_notes -> ours Ext-4 net": {
+      "paper": -9.0,
+      "ledger": -9,
+      "match": true
+    },
+    "T4 no_notes -> ours Ext-4 ce_per_1000": {
+      "paper": -0.8,
+      "ledger": -0.8,
+      "match": true
+    },
+    "T4 no_notes -> ours OSDB-STKG gain": {
+      "paper": 252.0,
+      "ledger": 252,
+      "match": true
+    },
+    "T4 no_notes -> ours OSDB-STKG loss": {
+      "paper": 145.0,
+      "ledger": 145,
+      "match": true
+    },
+    "T4 no_notes -> ours OSDB-STKG net": {
+      "paper": 107.0,
+      "ledger": 107,
+      "match": true
+    },
+    "T4 no_notes -> ours OSDB-STKG ce_per_1000": {
+      "paper": 31.2,
+      "ledger": 31.2,
+      "match": true
+    },
+    "T4 no_notes -> ours CI": {
+      "paper": [
+        1.96,
+        4.14
+      ],
+      "ledger": [
+        1.96,
+        4.14
+      ],
+      "match": true
+    },
+    "T4 no_notes_fb -> ours_fb Ext-4 gain": {
+      "paper": 433.0,
+      "ledger": 433,
+      "match": true
+    },
+    "T4 no_notes_fb -> ours_fb Ext-4 loss": {
+      "paper": 441.0,
+      "ledger": 441,
+      "match": true
+    },
+    "T4 no_notes_fb -> ours_fb Ext-4 net": {
+      "paper": -8.0,
+      "ledger": -8,
+      "match": true
+    },
+    "T4 no_notes_fb -> ours_fb Ext-4 ce_per_1000": {
+      "paper": -0.7,
+      "ledger": -0.7,
+      "match": true
+    },
+    "T4 no_notes_fb -> ours_fb OSDB-STKG gain": {
+      "paper": 241.0,
+      "ledger": 241,
+      "match": true
+    },
+    "T4 no_notes_fb -> ours_fb OSDB-STKG loss": {
+      "paper": 115.0,
+      "ledger": 115,
+      "match": true
+    },
+    "T4 no_notes_fb -> ours_fb OSDB-STKG net": {
+      "paper": 126.0,
+      "ledger": 126,
+      "match": true
+    },
+    "T4 no_notes_fb -> ours_fb OSDB-STKG ce_per_1000": {
+      "paper": 36.4,
+      "ledger": 36.4,
+      "match": true
+    },
+    "T4 no_notes_fb -> ours_fb CI": {
+      "paper": [
+        2.58,
+        4.64
+      ],
+      "ledger": [
+        2.58,
+        4.64
+      ],
+      "match": true
+    },
+    "T4 no_notes -> no_notes_fb Ext-4 gain": {
+      "paper": 9.0,
+      "ledger": 9,
+      "match": true
+    },
+    "T4 no_notes -> no_notes_fb Ext-4 loss": {
+      "paper": 0.0,
+      "ledger": 0,
+      "match": true
+    },
+    "T4 no_notes -> no_notes_fb Ext-4 net": {
+      "paper": 9.0,
+      "ledger": 9,
+      "match": true
+    },
+    "T4 no_notes -> no_notes_fb Ext-4 ce_per_1000": {
+      "paper": 360.0,
+      "ledger": 360.0,
+      "match": true
+    },
+    "T4 no_notes -> no_notes_fb OSDB-STKG gain": {
+      "paper": 54.0,
+      "ledger": 54,
+      "match": true
+    },
+    "T4 no_notes -> no_notes_fb OSDB-STKG loss": {
+      "paper": 0.0,
+      "ledger": 0,
+      "match": true
+    },
+    "T4 no_notes -> no_notes_fb OSDB-STKG net": {
+      "paper": 54.0,
+      "ledger": 54,
+      "match": true
+    },
+    "T4 no_notes -> no_notes_fb OSDB-STKG ce_per_1000": {
+      "paper": 343.9,
+      "ledger": 343.9,
+      "match": true
+    },
+    "T4 no_notes -> no_notes_fb CI": {
+      "paper": [
+        1.11,
+        1.98
+      ],
+      "ledger": [
+        1.11,
+        1.98
+      ],
+      "match": true
+    },
+    "T4 ours -> ours_fb Ext-4 gain": {
+      "paper": 10.0,
+      "ledger": 10,
+      "match": true
+    },
+    "T4 ours -> ours_fb Ext-4 loss": {
+      "paper": 0.0,
+      "ledger": 0,
+      "match": true
+    },
+    "T4 ours -> ours_fb Ext-4 net": {
+      "paper": 10.0,
+      "ledger": 10,
+      "match": true
+    },
+    "T4 ours -> ours_fb Ext-4 ce_per_1000": {
+      "paper": 370.4,
+      "ledger": 370.4,
+      "match": true
+    },
+    "T4 ours -> ours_fb OSDB-STKG gain": {
+      "paper": 73.0,
+      "ledger": 73,
+      "match": true
+    },
+    "T4 ours -> ours_fb OSDB-STKG loss": {
+      "paper": 0.0,
+      "ledger": 0,
+      "match": true
+    },
+    "T4 ours -> ours_fb OSDB-STKG net": {
+      "paper": 73.0,
+      "ledger": 73,
+      "match": true
+    },
+    "T4 ours -> ours_fb OSDB-STKG ce_per_1000": {
+      "paper": 388.3,
+      "ledger": 388.3,
+      "match": true
+    },
+    "T4 ours -> ours_fb CI": {
+      "paper": [
+        1.59,
+        2.58
+      ],
+      "ledger": [
+        1.59,
+        2.58
+      ],
+      "match": true
+    },
+    "T4 external intervals": {
+      "paper": [
+        [
+          "CB",
+          -2.68,
+          0.44
+        ],
+        [
+          "T2G",
+          -1.0,
+          1.64
+        ],
+        [
+          "MTQ",
+          -1.67,
+          2.25
+        ]
+      ],
+      "ledger": [
+        [
+          "CB",
+          -2.68,
+          0.44
+        ],
+        [
+          "T2G",
+          -1.0,
+          1.64
+        ],
+        [
+          "MTQ",
+          -1.67,
+          2.25
+        ]
+      ],
+      "match": true
+    },
+    "F1 active PDF SHA-256": {
+      "paper": "6dfb38c1e4a56e3d6d8506633743caf8a8b5d35b30cf08bb45e1cc1f167532ee",
+      "ledger": "6dfb38c1e4a56e3d6d8506633743caf8a8b5d35b30cf08bb45e1cc1f167532ee",
+      "match": true
+    },
+    "F2 active PDF SHA-256": {
+      "paper": "d199c448d4c859d55c7bdaa703baa4668bbd5b36be34157a1d6d2d6541f9a8d3",
+      "ledger": "d199c448d4c859d55c7bdaa703baa4668bbd5b36be34157a1d6d2d6541f9a8d3",
+      "match": true
+    },
+    "F5 active PDF SHA-256": {
+      "paper": "d820920f7263eee12e8918b79b2ee2339099801348c5eba943bee049e6f6465d",
+      "ledger": "d820920f7263eee12e8918b79b2ee2339099801348c5eba943bee049e6f6465d",
+      "match": true
+    },
+    "F1 signed annotations": {
+      "paper": [
+        22,
+        25,
+        -70,
+        -42,
+        6,
+        29
+      ],
+      "ledger": [
+        22,
+        25,
+        -70,
+        -42,
+        6,
+        29
+      ],
+      "match": true
+    },
+    "F1 rho percentages": {
+      "paper": [
+        0,
+        69,
+        79
+      ],
+      "ledger": [
+        0,
+        69,
+        79
+      ],
+      "match": true
+    },
+    "F1 signed widths (mm)": {
+      "paper": [
+        7.92,
+        9.0,
+        -25.2,
+        -15.12,
+        2.16,
+        10.44
+      ],
+      "ledger": [
+        7.92,
+        9.0,
+        -25.2,
+        -15.12,
+        2.16,
+        10.44
+      ],
+      "match": true
+    },
+    "F1 bar colors": {
+      "paper": [
+        [
+          31,
+          111,
+          178
+        ],
+        [
+          114,
+          168,
+          216
+        ],
+        [
+          184,
+          75,
+          57
+        ],
+        [
+          226,
+          149,
+          135
+        ],
+        [
+          31,
+          111,
+          178
+        ],
+        [
+          114,
+          168,
+          216
+        ]
+      ],
+      "ledger": [
+        [
+          31,
+          111,
+          178
+        ],
+        [
+          114,
+          168,
+          216
+        ],
+        [
+          184,
+          75,
+          57
+        ],
+        [
+          226,
+          149,
+          135
+        ],
+        [
+          31,
+          111,
+          178
+        ],
+        [
+          114,
+          168,
+          216
+        ]
+      ],
+      "match": true
+    },
+    "F2 protocol labels and equations": {
+      "paper": [
+        "Generator1call",
+        "NoteI+1call",
+        "ChecksV0calls",
+        "ErrorRevision+1call",
+        "0-RowRevision\u22642turns",
+        "\u22651Rows:stop&deliver",
+        "observedH=0",
+        "H=0bydesign",
+        "NoteI&0-Row:H>0possible",
+        "Replayfallback:lastexec.query(ht=0)",
+        "\u0394C=G\u2212H;CE=1000(G\u2212H)/\u0394N",
+        "\u0394C=K[(1\u2212\u03c1)r\u2212\u03c1(ht+hs)]"
+      ],
+      "ledger": [
+        "Generator1call",
+        "NoteI+1call",
+        "ChecksV0calls",
+        "ErrorRevision+1call",
+        "0-RowRevision\u22642turns",
+        "\u22651Rows:stop&deliver",
+        "observedH=0",
+        "H=0bydesign",
+        "NoteI&0-Row:H>0possible",
+        "Replayfallback:lastexec.query(ht=0)",
+        "\u0394C=G\u2212H;CE=1000(G\u2212H)/\u0394N",
+        "\u0394C=K[(1\u2212\u03c1)r\u2212\u03c1(ht+hs)]"
+      ],
+      "match": true
+    },
+    "F2 checks additional sends": {
+      "paper": [
+        0,
+        0
+      ],
+      "ledger": [
+        0,
+        0
+      ],
+      "match": true
+    },
+    "F2 checks and error revision H": {
+      "paper": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ledger": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "match": true
+    },
+    "F2 positive losses possible for notes and zero-row revision": {
+      "paper": [
+        true,
+        true
+      ],
+      "ledger": [
+        true,
+        true
+      ],
+      "match": true
+    },
+    "F2 net and CE per 1000": {
+      "paper": [
+        [
+          180,
+          null
+        ],
+        [
+          6,
+          null
+        ],
+        [
+          186,
+          null
+        ],
+        [
+          177,
+          null
+        ],
+        [
+          2,
+          null
+        ],
+        [
+          179,
+          null
+        ],
+        [
+          -6,
+          -0.5
+        ],
+        [
+          111,
+          32.4
+        ],
+        [
+          105,
+          6.9
+        ],
+        [
+          -9,
+          -0.8
+        ],
+        [
+          107,
+          31.2
+        ],
+        [
+          98,
+          6.4
+        ],
+        [
+          -8,
+          -0.7
+        ],
+        [
+          126,
+          36.4
+        ],
+        [
+          118,
+          7.7
+        ],
+        [
+          9,
+          360.0
+        ],
+        [
+          54,
+          343.9
+        ],
+        [
+          63,
+          346.2
+        ],
+        [
+          10,
+          370.4
+        ],
+        [
+          73,
+          388.3
+        ],
+        [
+          83,
+          386.0
+        ]
+      ],
+      "ledger": [
+        [
+          180,
+          null
+        ],
+        [
+          6,
+          null
+        ],
+        [
+          186,
+          null
+        ],
+        [
+          177,
+          null
+        ],
+        [
+          2,
+          null
+        ],
+        [
+          179,
+          null
+        ],
+        [
+          -6,
+          -0.5
+        ],
+        [
+          111,
+          32.4
+        ],
+        [
+          105,
+          6.9
+        ],
+        [
+          -9,
+          -0.8
+        ],
+        [
+          107,
+          31.2
+        ],
+        [
+          98,
+          6.4
+        ],
+        [
+          -8,
+          -0.7
+        ],
+        [
+          126,
+          36.4
+        ],
+        [
+          118,
+          7.7
+        ],
+        [
+          9,
+          360.0
+        ],
+        [
+          54,
+          343.9
+        ],
+        [
+          63,
+          346.2
+        ],
+        [
+          10,
+          370.4
+        ],
+        [
+          73,
+          388.3
+        ],
+        [
+          83,
+          386.0
+        ]
+      ],
+      "match": true
+    },
+    "F2 zero-row turns within cap": {
+      "paper": true,
+      "ledger": true,
+      "match": true
+    },
+    "F2 fallback removes cutoff loss": {
+      "paper": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ledger": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "match": true
+    },
+    "F2 zero-row equation": {
+      "paper": [
+        22.0,
+        25.0,
+        -70.0,
+        -42.0,
+        -52.0,
+        -23.0,
+        -17.0,
+        -18.0,
+        -1.0,
+        -1.0
+      ],
+      "ledger": [
+        22,
+        25,
+        -70,
+        -42,
+        -52,
+        -23,
+        -17,
+        -18,
+        -1,
+        -1
+      ],
+      "match": true
+    },
+    "F5 reference-empty percentages": {
+      "paper": [
+        0.03,
+        8.4,
+        17.5,
+        3.7,
+        0.6
+      ],
+      "ledger": [
+        0.03,
+        8.4,
+        17.5,
+        3.7,
+        0.6
+      ],
+      "match": true
+    },
+    "F5 configuration labels": {
+      "paper": [
+        "\u2022 N+C+Ad.",
+        "\u2022 Adaptive",
+        "\u2022 N+C+Ad.",
+        "\u2022 Adaptive",
+        "\u2022 N+C+Ad.",
+        "\u2022 Adaptive",
+        "\u2022 N+C+Ad.",
+        "\u2022 Adaptive",
+        "\u2022 Each arm"
+      ],
+      "ledger": [
+        "\u2022 N+C+Ad.",
+        "\u2022 Adaptive",
+        "\u2022 N+C+Ad.",
+        "\u2022 Adaptive",
+        "\u2022 N+C+Ad.",
+        "\u2022 Adaptive",
+        "\u2022 N+C+Ad.",
+        "\u2022 Adaptive",
+        "\u2022 Each arm"
+      ],
+      "match": true
+    },
+    "F5 series order": {
+      "paper": [
+        "cutoff loss (ht)",
+        "rewrite loss (hs)",
+        "recovered (r)"
+      ],
+      "ledger": [
+        "cutoff loss (ht)",
+        "rewrite loss (hs)",
+        "recovered (r)"
+      ],
+      "match": true
+    },
+    "F5 ticks": {
+      "paper": [
+        -80,
+        -40,
+        0,
+        40,
+        -80,
+        -40,
+        0,
+        40
+      ],
+      "ledger": [
+        -80,
+        -40,
+        0,
+        40,
+        -80,
+        -40,
+        0,
+        40
+      ],
+      "match": true
+    },
+    "F5 row coverage (K, rho, nets, bars)": {
+      "paper": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "ledger": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "match": true
+    },
+    "F5 Text2GQL ours_adaptive K": {
+      "paper": 134,
+      "ledger": 134,
+      "match": true
+    },
+    "F5 Text2GQL ours_adaptive rho (%)": {
+      "paper": 0.0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "F5 Text2GQL ours_adaptive net and fallback": {
+      "paper": [
+        22,
+        22
+      ],
+      "ledger": [
+        22,
+        22
+      ],
+      "match": true
+    },
+    "F5 Text2GQL ours_adaptive gain, rewrite and cutoff counts": {
+      "paper": [
+        22,
+        0,
+        0
+      ],
+      "ledger": [
+        22,
+        0,
+        0
+      ],
+      "match": true
+    },
+    "F5 Text2GQL ours_adaptive cutoff_loss width (mm)": {
+      "paper": 0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "F5 Text2GQL ours_adaptive rewrite_loss width (mm)": {
+      "paper": 0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "F5 Text2GQL ours_adaptive gain width (mm)": {
+      "paper": 4.18,
+      "ledger": 4.18,
+      "match": true
+    },
+    "F5 Text2GQL adaptive K": {
+      "paper": 109,
+      "ledger": 109,
+      "match": true
+    },
+    "F5 Text2GQL adaptive rho (%)": {
+      "paper": 0.0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "F5 Text2GQL adaptive net and fallback": {
+      "paper": [
+        25,
+        25
+      ],
+      "ledger": [
+        25,
+        25
+      ],
+      "match": true
+    },
+    "F5 Text2GQL adaptive gain, rewrite and cutoff counts": {
+      "paper": [
+        25,
+        0,
+        0
+      ],
+      "ledger": [
+        25,
+        0,
+        0
+      ],
+      "match": true
+    },
+    "F5 Text2GQL adaptive cutoff_loss width (mm)": {
+      "paper": 0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "F5 Text2GQL adaptive rewrite_loss width (mm)": {
+      "paper": 0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "F5 Text2GQL adaptive gain width (mm)": {
+      "paper": 4.75,
+      "ledger": 4.75,
+      "match": true
+    },
+    "F5 MindTheQuery ours_adaptive K": {
+      "paper": 209,
+      "ledger": 209,
+      "match": true
+    },
+    "F5 MindTheQuery ours_adaptive rho (%)": {
+      "paper": 79.4,
+      "ledger": 79.4,
+      "match": true
+    },
+    "F5 MindTheQuery ours_adaptive net and fallback": {
+      "paper": [
+        -70,
+        6
+      ],
+      "ledger": [
+        -70,
+        6
+      ],
+      "match": true
+    },
+    "F5 MindTheQuery ours_adaptive gain, rewrite and cutoff counts": {
+      "paper": [
+        14,
+        8,
+        76
+      ],
+      "ledger": [
+        14,
+        8,
+        76
+      ],
+      "match": true
+    },
+    "F5 MindTheQuery ours_adaptive cutoff_loss width (mm)": {
+      "paper": 14.44,
+      "ledger": 14.44,
+      "match": true
+    },
+    "F5 MindTheQuery ours_adaptive rewrite_loss width (mm)": {
+      "paper": 1.52,
+      "ledger": 1.52,
+      "match": true
+    },
+    "F5 MindTheQuery ours_adaptive gain width (mm)": {
+      "paper": 2.66,
+      "ledger": 2.66,
+      "match": true
+    },
+    "F5 MindTheQuery adaptive K": {
+      "paper": 251,
+      "ledger": 251,
+      "match": true
+    },
+    "F5 MindTheQuery adaptive rho (%)": {
+      "paper": 68.5,
+      "ledger": 68.5,
+      "match": true
+    },
+    "F5 MindTheQuery adaptive net and fallback": {
+      "paper": [
+        -42,
+        29
+      ],
+      "ledger": [
+        -42,
+        29
+      ],
+      "match": true
+    },
+    "F5 MindTheQuery adaptive gain, rewrite and cutoff counts": {
+      "paper": [
+        37,
+        8,
+        71
+      ],
+      "ledger": [
+        37,
+        8,
+        71
+      ],
+      "match": true
+    },
+    "F5 MindTheQuery adaptive cutoff_loss width (mm)": {
+      "paper": 13.49,
+      "ledger": 13.49,
+      "match": true
+    },
+    "F5 MindTheQuery adaptive rewrite_loss width (mm)": {
+      "paper": 1.52,
+      "ledger": 1.52,
+      "match": true
+    },
+    "F5 MindTheQuery adaptive gain width (mm)": {
+      "paper": 7.03,
+      "ledger": 7.03,
+      "match": true
+    },
+    "F5 healthcare ours_adaptive K": {
+      "paper": 166,
+      "ledger": 166,
+      "match": true
+    },
+    "F5 healthcare ours_adaptive rho (%)": {
+      "paper": 81.3,
+      "ledger": 81.3,
+      "match": true
+    },
+    "F5 healthcare ours_adaptive net and fallback": {
+      "paper": [
+        -52,
+        1
+      ],
+      "ledger": [
+        -52,
+        1
+      ],
+      "match": true
+    },
+    "F5 healthcare ours_adaptive gain, rewrite and cutoff counts": {
+      "paper": [
+        9,
+        8,
+        53
+      ],
+      "ledger": [
+        9,
+        8,
+        53
+      ],
+      "match": true
+    },
+    "F5 healthcare ours_adaptive cutoff_loss width (mm)": {
+      "paper": 10.07,
+      "ledger": 10.07,
+      "match": true
+    },
+    "F5 healthcare ours_adaptive rewrite_loss width (mm)": {
+      "paper": 1.52,
+      "ledger": 1.52,
+      "match": true
+    },
+    "F5 healthcare ours_adaptive gain width (mm)": {
+      "paper": 1.71,
+      "ledger": 1.71,
+      "match": true
+    },
+    "F5 healthcare adaptive K": {
+      "paper": 197,
+      "ledger": 197,
+      "match": true
+    },
+    "F5 healthcare adaptive rho (%)": {
+      "paper": 71.6,
+      "ledger": 71.6,
+      "match": true
+    },
+    "F5 healthcare adaptive net and fallback": {
+      "paper": [
+        -23,
+        26
+      ],
+      "ledger": [
+        -23,
+        26
+      ],
+      "match": true
+    },
+    "F5 healthcare adaptive gain, rewrite and cutoff counts": {
+      "paper": [
+        34,
+        8,
+        49
+      ],
+      "ledger": [
+        34,
+        8,
+        49
+      ],
+      "match": true
+    },
+    "F5 healthcare adaptive cutoff_loss width (mm)": {
+      "paper": 9.31,
+      "ledger": 9.31,
+      "match": true
+    },
+    "F5 healthcare adaptive rewrite_loss width (mm)": {
+      "paper": 1.52,
+      "ledger": 1.52,
+      "match": true
+    },
+    "F5 healthcare adaptive gain width (mm)": {
+      "paper": 6.46,
+      "ledger": 6.46,
+      "match": true
+    },
+    "F5 wwc ours_adaptive K": {
+      "paper": 34,
+      "ledger": 34,
+      "match": true
+    },
+    "F5 wwc ours_adaptive rho (%)": {
+      "paper": 82.4,
+      "ledger": 82.4,
+      "match": true
+    },
+    "F5 wwc ours_adaptive net and fallback": {
+      "paper": [
+        -17,
+        5
+      ],
+      "ledger": [
+        -17,
+        5
+      ],
+      "match": true
+    },
+    "F5 wwc ours_adaptive gain, rewrite and cutoff counts": {
+      "paper": [
+        5,
+        0,
+        22
+      ],
+      "ledger": [
+        5,
+        0,
+        22
+      ],
+      "match": true
+    },
+    "F5 wwc ours_adaptive cutoff_loss width (mm)": {
+      "paper": 4.18,
+      "ledger": 4.18,
+      "match": true
+    },
+    "F5 wwc ours_adaptive rewrite_loss width (mm)": {
+      "paper": 0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "F5 wwc ours_adaptive gain width (mm)": {
+      "paper": 0.95,
+      "ledger": 0.95,
+      "match": true
+    },
+    "F5 wwc adaptive K": {
+      "paper": 45,
+      "ledger": 45,
+      "match": true
+    },
+    "F5 wwc adaptive rho (%)": {
+      "paper": 62.2,
+      "ledger": 62.2,
+      "match": true
+    },
+    "F5 wwc adaptive net and fallback": {
+      "paper": [
+        -18,
+        3
+      ],
+      "ledger": [
+        -18,
+        3
+      ],
+      "match": true
+    },
+    "F5 wwc adaptive gain, rewrite and cutoff counts": {
+      "paper": [
+        3,
+        0,
+        21
+      ],
+      "ledger": [
+        3,
+        0,
+        21
+      ],
+      "match": true
+    },
+    "F5 wwc adaptive cutoff_loss width (mm)": {
+      "paper": 3.99,
+      "ledger": 3.99,
+      "match": true
+    },
+    "F5 wwc adaptive rewrite_loss width (mm)": {
+      "paper": 0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "F5 wwc adaptive gain width (mm)": {
+      "paper": 0.6,
+      "ledger": 0.6,
+      "match": true
+    },
+    "F5 bloom50 ours_adaptive K": {
+      "paper": 9,
+      "ledger": 9,
+      "match": true
+    },
+    "F5 bloom50 ours_adaptive rho (%)": {
+      "paper": 33.3,
+      "ledger": 33.3,
+      "match": true
+    },
+    "F5 bloom50 ours_adaptive net and fallback": {
+      "paper": [
+        -1,
+        0
+      ],
+      "ledger": [
+        -1,
+        0
+      ],
+      "match": true
+    },
+    "F5 bloom50 ours_adaptive gain, rewrite and cutoff counts": {
+      "paper": [
+        0,
+        0,
+        1
+      ],
+      "ledger": [
+        0,
+        0,
+        1
+      ],
+      "match": true
+    },
+    "F5 bloom50 ours_adaptive cutoff_loss width (mm)": {
+      "paper": 0.85,
+      "ledger": 0.85,
+      "match": true
+    },
+    "F5 bloom50 ours_adaptive rewrite_loss width (mm)": {
+      "paper": 0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "F5 bloom50 ours_adaptive gain width (mm)": {
+      "paper": 0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "F5 bloom50 adaptive K": {
+      "paper": 9,
+      "ledger": 9,
+      "match": true
+    },
+    "F5 bloom50 adaptive rho (%)": {
+      "paper": 33.3,
+      "ledger": 33.3,
+      "match": true
+    },
+    "F5 bloom50 adaptive net and fallback": {
+      "paper": [
+        -1,
+        0
+      ],
+      "ledger": [
+        -1,
+        0
+      ],
+      "match": true
+    },
+    "F5 bloom50 adaptive gain, rewrite and cutoff counts": {
+      "paper": [
+        0,
+        0,
+        1
+      ],
+      "ledger": [
+        0,
+        0,
+        1
+      ],
+      "match": true
+    },
+    "F5 bloom50 adaptive cutoff_loss width (mm)": {
+      "paper": 0.85,
+      "ledger": 0.85,
+      "match": true
+    },
+    "F5 bloom50 adaptive rewrite_loss width (mm)": {
+      "paper": 0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "F5 bloom50 adaptive gain width (mm)": {
+      "paper": 0,
+      "ledger": 0.0,
+      "match": true
+    },
+    "F3 bar lengths": {
+      "paper": [
+        180,
+        434,
+        -443,
+        9,
+        6,
+        252,
+        -145,
+        54
+      ],
+      "ledger": [
+        180,
+        434,
+        -443,
+        9,
+        6,
+        252,
+        -145,
+        54
+      ],
+      "match": true
+    },
+    "F3 signed annotations": {
+      "paper": [
+        180,
+        180,
+        434,
+        -443,
+        -9,
+        9,
+        9,
+        6,
+        6,
+        252,
+        -145,
+        107,
+        54,
+        54
+      ],
+      "ledger": [
+        180,
+        180,
+        434,
+        -443,
+        -9,
+        9,
+        9,
+        6,
+        6,
+        252,
+        -145,
+        107,
+        54,
+        54
+      ],
+      "match": true
+    },
+    "F4 plotted series": {
+      "paper": 12,
+      "ledger": 12,
+      "match": true
+    },
+    "F4 filter C": {
+      "paper_approx": 6972.691,
+      "ledger": 6972,
+      "coordinate_tolerance_questions": 1,
+      "match": true
+    },
+    "F4 filter tokens": {
+      "paper_approx": 93226815,
+      "ledger": 93212492,
+      "coordinate_tolerance_millions": 0.05,
+      "match": true
+    },
+    "F4 filter hollow": {
+      "paper": true,
+      "ledger": true,
+      "match": true
+    },
+    "F4 dynamic C": {
+      "paper_approx": 8229.917,
+      "ledger": 8230,
+      "coordinate_tolerance_questions": 1,
+      "match": true
+    },
+    "F4 dynamic tokens": {
+      "paper_approx": 97207364,
+      "ledger": 97203202,
+      "coordinate_tolerance_millions": 0.05,
+      "match": true
+    },
+    "F4 dynamic hollow": {
+      "paper": true,
+      "ledger": true,
+      "match": true
+    },
+    "F4 direct C": {
+      "paper_approx": 7709.667,
+      "ledger": 7710,
+      "coordinate_tolerance_questions": 1,
+      "match": true
+    },
+    "F4 direct tokens": {
+      "paper_approx": 103042723,
+      "ledger": 103016534,
+      "coordinate_tolerance_millions": 0.05,
+      "match": true
+    },
+    "F4 direct hollow": {
+      "paper": false,
+      "ledger": false,
+      "match": true
+    },
+    "F4 enhanced_direct C": {
+      "paper_approx": 7756.443,
+      "ledger": 7756,
+      "coordinate_tolerance_questions": 1,
+      "match": true
+    },
+    "F4 enhanced_direct tokens": {
+      "paper_approx": 103042723,
+      "ledger": 103021869,
+      "coordinate_tolerance_millions": 0.05,
+      "match": true
+    },
+    "F4 enhanced_direct hollow": {
+      "paper": true,
+      "ledger": true,
+      "match": true
+    },
+    "F4 no_notes C": {
+      "paper_approx": 8702.87,
+      "ledger": 8703,
+      "coordinate_tolerance_questions": 1,
+      "match": true
+    },
+    "F4 no_notes tokens": {
+      "paper_approx": 116297325,
+      "ledger": 116267646,
+      "coordinate_tolerance_millions": 0.05,
+      "match": true
+    },
+    "F4 no_notes hollow": {
+      "paper": false,
+      "ledger": false,
+      "match": true
+    },
+    "F4 no_notes_fb C": {
+      "paper_approx": 8766.277,
+      "ledger": 8766,
+      "coordinate_tolerance_questions": 1,
+      "match": true
+    },
+    "F4 no_notes_fb tokens": {
+      "paper_approx": 119569295,
+      "ledger": 119562492,
+      "coordinate_tolerance_millions": 0.05,
+      "match": true
+    },
+    "F4 no_notes_fb hollow": {
+      "paper": false,
+      "ledger": false,
+      "match": true
+    },
+    "F4 direct_fb C": {
+      "paper_approx": 7974.21,
+      "ledger": 7974,
+      "coordinate_tolerance_questions": 1,
+      "match": true
+    },
+    "F4 direct_fb tokens": {
+      "paper_approx": 127738798,
+      "ledger": 127725171,
+      "coordinate_tolerance_millions": 0.05,
+      "match": true
+    },
+    "F4 direct_fb hollow": {
+      "paper": false,
+      "ledger": false,
+      "match": true
+    },
+    "F4 ours_five C": {
+      "paper_approx": 8497.577,
+      "ledger": 8497,
+      "coordinate_tolerance_questions": 1,
+      "match": true
+    },
+    "F4 ours_five tokens": {
+      "paper_approx": 170482807,
+      "ledger": 170484077,
+      "coordinate_tolerance_millions": 0.05,
+      "match": true
+    },
+    "F4 ours_five hollow": {
+      "paper": true,
+      "ledger": true,
+      "match": true
+    },
+    "F4 ours C": {
+      "paper_approx": 8801.619,
+      "ledger": 8801,
+      "coordinate_tolerance_questions": 1,
+      "match": true
+    },
+    "F4 ours tokens": {
+      "paper_approx": 177401876,
+      "ledger": 177386863,
+      "coordinate_tolerance_millions": 0.05,
+      "match": true
+    },
+    "F4 ours hollow": {
+      "paper": true,
+      "ledger": true,
+      "match": true
+    },
+    "F4 ours_fb C": {
+      "paper_approx": 8884.256,
+      "ledger": 8884,
+      "coordinate_tolerance_questions": 1,
+      "match": true
+    },
+    "F4 ours_fb tokens": {
+      "paper_approx": 181278222,
+      "ledger": 181258170,
+      "coordinate_tolerance_millions": 0.05,
+      "match": true
+    },
+    "F4 ours_fb hollow": {
+      "paper": true,
+      "ledger": true,
+      "match": true
+    },
+    "F4 adaptive C": {
+      "paper_approx": 8641.542,
+      "ledger": 8642,
+      "coordinate_tolerance_questions": 1,
+      "match": true
+    },
+    "F4 adaptive tokens": {
+      "paper_approx": 185154568,
+      "ledger": 185143590,
+      "coordinate_tolerance_millions": 0.05,
+      "match": true
+    },
+    "F4 adaptive hollow": {
+      "paper": false,
+      "ledger": false,
+      "match": true
+    },
+    "F4 ours_adaptive C": {
+      "paper_approx": 9013.669,
+      "ledger": 9013,
+      "coordinate_tolerance_questions": 1,
+      "match": true
+    },
+    "F4 ours_adaptive tokens": {
+      "paper_approx": 229294894,
+      "ledger": 229281791,
+      "coordinate_tolerance_millions": 0.05,
+      "match": true
+    },
+    "F4 ours_adaptive hollow": {
+      "paper": false,
+      "ledger": false,
+      "match": true
+    },
+    "F6 dot annotations": {
+      "paper": [
+        222,
+        240,
+        269,
+        269,
+        218,
+        221,
+        232,
+        241,
+        260,
+        262,
+        278,
+        245,
+        275,
+        279,
+        274
+      ],
+      "ledger": [
+        222,
+        240,
+        269,
+        269,
+        218,
+        221,
+        232,
+        241,
+        260,
+        262,
+        278,
+        245,
+        275,
+        279,
+        274
+      ],
+      "match": true
+    },
+    "F6 dot heights": {
+      "paper": [
+        222,
+        240,
+        269,
+        269,
+        218,
+        221,
+        232,
+        241,
+        260,
+        262,
+        278,
+        245,
+        275,
+        279,
+        274
+      ],
+      "ledger": [
+        222,
+        240,
+        269,
+        269,
+        218,
+        221,
+        232,
+        241,
+        260,
+        262,
+        278,
+        245,
+        275,
+        279,
+        274
+      ],
+      "match": true
+    }
+  },
+  "table2_measurement": {
+    "comparison": "case-insensitive MATCH tokens outside masked literals, comments and quoted identifiers",
+    "sensitivity": "MATCH followed by a pattern or path assignment",
+    "affected": {
+      "MindTheQuery": {
+        "graphs": 3,
+        "questions": 2410,
+        "multiple_match": 754,
+        "multiple_match_pct": 31.3,
+        "pattern_match": 303,
+        "pattern_match_pct": 12.6,
+        "identifier_sensitive_items": 451,
+        "aggregation": 909,
+        "aggregation_pct": 37.7,
+        "empty": 202,
+        "empty_pct": 8.4,
+        "labels": 8,
+        "union_labels": 31,
+        "relationship_types": 10,
+        "union_relationship_types": 34
+      },
+      "Total": {
+        "graphs": 713,
+        "questions": 15371,
+        "multiple_match": 3692,
+        "multiple_match_pct": 24.0,
+        "pattern_match": 3241,
+        "pattern_match_pct": 21.1,
+        "identifier_sensitive_items": 451,
+        "aggregation": 6673,
+        "aggregation_pct": 43.4,
+        "empty": 203,
+        "empty_pct": 1.32
+      }
+    }
+  },
+  "mismatches": []
+}

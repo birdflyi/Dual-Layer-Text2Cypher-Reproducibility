@@ -1,0 +1,685 @@
+{
+  "eight_union": 1715,
+  "eight_in_evaluation": 1301,
+  "by_benchmark": {
+    "CypherBench": {
+      "all": {
+        "contact": 0,
+        "N": 2328,
+        "checks_without_notes": {
+          "R": 5,
+          "H": 0,
+          "net": 5
+        },
+        "checks_with_notes": {
+          "R": 3,
+          "H": 0,
+          "net": 3
+        },
+        "notes_checked": {
+          "R": 85,
+          "H": 103,
+          "net": -18
+        },
+        "notes_unchecked": {
+          "R": 89,
+          "H": 105,
+          "net": -16
+        }
+      },
+      "outside_eight": {
+        "contact": 269,
+        "N": 2059,
+        "checks_without_notes": {
+          "R": 5,
+          "H": 0,
+          "net": 5
+        },
+        "checks_with_notes": {
+          "R": 3,
+          "H": 0,
+          "net": 3
+        },
+        "notes_checked": {
+          "R": 72,
+          "H": 91,
+          "net": -19
+        },
+        "notes_unchecked": {
+          "R": 76,
+          "H": 93,
+          "net": -17
+        }
+      },
+      "outside_eight_and_zog280": {
+        "contact": 269,
+        "N": 2059,
+        "checks_without_notes": {
+          "R": 5,
+          "H": 0,
+          "net": 5
+        },
+        "checks_with_notes": {
+          "R": 3,
+          "H": 0,
+          "net": 3
+        },
+        "notes_checked": {
+          "R": 72,
+          "H": 91,
+          "net": -19
+        },
+        "notes_unchecked": {
+          "R": 76,
+          "H": 93,
+          "net": -17
+        }
+      },
+      "outside_eight_zog280_and_osdb159": {
+        "contact": 269,
+        "N": 2059,
+        "checks_without_notes": {
+          "R": 5,
+          "H": 0,
+          "net": 5
+        },
+        "checks_with_notes": {
+          "R": 3,
+          "H": 0,
+          "net": 3
+        },
+        "notes_checked": {
+          "R": 72,
+          "H": 91,
+          "net": -19
+        },
+        "notes_unchecked": {
+          "R": 76,
+          "H": 93,
+          "net": -17
+        }
+      },
+      "outside_indexed_slices": {
+        "contact": 585,
+        "N": 1743,
+        "checks_without_notes": {
+          "R": 5,
+          "H": 0,
+          "net": 5
+        },
+        "checks_with_notes": {
+          "R": 3,
+          "H": 0,
+          "net": 3
+        },
+        "notes_checked": {
+          "R": 56,
+          "H": 83,
+          "net": -27
+        },
+        "notes_unchecked": {
+          "R": 60,
+          "H": 85,
+          "net": -25
+        }
+      },
+      "strict_zero_prior_bank_contact": {
+        "contact": 2328,
+        "N": 0,
+        "checks_without_notes": null,
+        "checks_with_notes": null,
+        "notes_checked": null,
+        "notes_unchecked": null
+      }
+    },
+    "MindTheQuery": {
+      "all": {
+        "contact": 0,
+        "N": 2410,
+        "checks_without_notes": {
+          "R": 16,
+          "H": 0,
+          "net": 16
+        },
+        "checks_with_notes": {
+          "R": 10,
+          "H": 0,
+          "net": 10
+        },
+        "notes_checked": {
+          "R": 60,
+          "H": 56,
+          "net": 4
+        },
+        "notes_unchecked": {
+          "R": 69,
+          "H": 59,
+          "net": 10
+        }
+      },
+      "outside_eight": {
+        "contact": 269,
+        "N": 2141,
+        "checks_without_notes": {
+          "R": 11,
+          "H": 0,
+          "net": 11
+        },
+        "checks_with_notes": {
+          "R": 7,
+          "H": 0,
+          "net": 7
+        },
+        "notes_checked": {
+          "R": 55,
+          "H": 44,
+          "net": 11
+        },
+        "notes_unchecked": {
+          "R": 62,
+          "H": 47,
+          "net": 15
+        }
+      },
+      "outside_eight_and_zog280": {
+        "contact": 269,
+        "N": 2141,
+        "checks_without_notes": {
+          "R": 11,
+          "H": 0,
+          "net": 11
+        },
+        "checks_with_notes": {
+          "R": 7,
+          "H": 0,
+          "net": 7
+        },
+        "notes_checked": {
+          "R": 55,
+          "H": 44,
+          "net": 11
+        },
+        "notes_unchecked": {
+          "R": 62,
+          "H": 47,
+          "net": 15
+        }
+      },
+      "outside_eight_zog280_and_osdb159": {
+        "contact": 269,
+        "N": 2141,
+        "checks_without_notes": {
+          "R": 11,
+          "H": 0,
+          "net": 11
+        },
+        "checks_with_notes": {
+          "R": 7,
+          "H": 0,
+          "net": 7
+        },
+        "notes_checked": {
+          "R": 55,
+          "H": 44,
+          "net": 11
+        },
+        "notes_unchecked": {
+          "R": 62,
+          "H": 47,
+          "net": 15
+        }
+      },
+      "outside_indexed_slices": {
+        "contact": 429,
+        "N": 1981,
+        "checks_without_notes": {
+          "R": 10,
+          "H": 0,
+          "net": 10
+        },
+        "checks_with_notes": {
+          "R": 7,
+          "H": 0,
+          "net": 7
+        },
+        "notes_checked": {
+          "R": 51,
+          "H": 42,
+          "net": 9
+        },
+        "notes_unchecked": {
+          "R": 57,
+          "H": 45,
+          "net": 12
+        }
+      },
+      "strict_zero_prior_bank_contact": {
+        "contact": 2410,
+        "N": 0,
+        "checks_without_notes": null,
+        "checks_with_notes": null,
+        "notes_checked": null,
+        "notes_unchecked": null
+      }
+    },
+    "OSDB-STKG": {
+      "all": {
+        "contact": 0,
+        "N": 3500,
+        "checks_without_notes": {
+          "R": 6,
+          "H": 0,
+          "net": 6
+        },
+        "checks_with_notes": {
+          "R": 2,
+          "H": 0,
+          "net": 2
+        },
+        "notes_checked": {
+          "R": 252,
+          "H": 145,
+          "net": 107
+        },
+        "notes_unchecked": {
+          "R": 257,
+          "H": 146,
+          "net": 111
+        }
+      },
+      "outside_eight": {
+        "contact": 122,
+        "N": 3378,
+        "checks_without_notes": {
+          "R": 6,
+          "H": 0,
+          "net": 6
+        },
+        "checks_with_notes": {
+          "R": 2,
+          "H": 0,
+          "net": 2
+        },
+        "notes_checked": {
+          "R": 248,
+          "H": 144,
+          "net": 104
+        },
+        "notes_unchecked": {
+          "R": 253,
+          "H": 145,
+          "net": 108
+        }
+      },
+      "outside_eight_and_zog280": {
+        "contact": 122,
+        "N": 3378,
+        "checks_without_notes": {
+          "R": 6,
+          "H": 0,
+          "net": 6
+        },
+        "checks_with_notes": {
+          "R": 2,
+          "H": 0,
+          "net": 2
+        },
+        "notes_checked": {
+          "R": 248,
+          "H": 144,
+          "net": 104
+        },
+        "notes_unchecked": {
+          "R": 253,
+          "H": 145,
+          "net": 108
+        }
+      },
+      "outside_eight_zog280_and_osdb159": {
+        "contact": 148,
+        "N": 3352,
+        "checks_without_notes": {
+          "R": 5,
+          "H": 0,
+          "net": 5
+        },
+        "checks_with_notes": {
+          "R": 1,
+          "H": 0,
+          "net": 1
+        },
+        "notes_checked": {
+          "R": 247,
+          "H": 142,
+          "net": 105
+        },
+        "notes_unchecked": {
+          "R": 252,
+          "H": 143,
+          "net": 109
+        }
+      },
+      "outside_indexed_slices": {
+        "contact": 390,
+        "N": 3110,
+        "checks_without_notes": {
+          "R": 5,
+          "H": 0,
+          "net": 5
+        },
+        "checks_with_notes": {
+          "R": 1,
+          "H": 0,
+          "net": 1
+        },
+        "notes_checked": {
+          "R": 231,
+          "H": 137,
+          "net": 94
+        },
+        "notes_unchecked": {
+          "R": 236,
+          "H": 138,
+          "net": 98
+        }
+      },
+      "strict_zero_prior_bank_contact": {
+        "contact": 3500,
+        "N": 0,
+        "checks_without_notes": null,
+        "checks_with_notes": null,
+        "notes_checked": null,
+        "notes_unchecked": null
+      }
+    },
+    "Text2GQL": {
+      "all": {
+        "contact": 0,
+        "N": 3783,
+        "checks_without_notes": {
+          "R": 19,
+          "H": 0,
+          "net": 19
+        },
+        "checks_with_notes": {
+          "R": 13,
+          "H": 0,
+          "net": 13
+        },
+        "notes_checked": {
+          "R": 148,
+          "H": 138,
+          "net": 10
+        },
+        "notes_unchecked": {
+          "R": 159,
+          "H": 143,
+          "net": 16
+        }
+      },
+      "outside_eight": {
+        "contact": 332,
+        "N": 3451,
+        "checks_without_notes": {
+          "R": 17,
+          "H": 0,
+          "net": 17
+        },
+        "checks_with_notes": {
+          "R": 13,
+          "H": 0,
+          "net": 13
+        },
+        "notes_checked": {
+          "R": 137,
+          "H": 122,
+          "net": 15
+        },
+        "notes_unchecked": {
+          "R": 147,
+          "H": 128,
+          "net": 19
+        }
+      },
+      "outside_eight_and_zog280": {
+        "contact": 332,
+        "N": 3451,
+        "checks_without_notes": {
+          "R": 17,
+          "H": 0,
+          "net": 17
+        },
+        "checks_with_notes": {
+          "R": 13,
+          "H": 0,
+          "net": 13
+        },
+        "notes_checked": {
+          "R": 137,
+          "H": 122,
+          "net": 15
+        },
+        "notes_unchecked": {
+          "R": 147,
+          "H": 128,
+          "net": 19
+        }
+      },
+      "outside_eight_zog280_and_osdb159": {
+        "contact": 332,
+        "N": 3451,
+        "checks_without_notes": {
+          "R": 17,
+          "H": 0,
+          "net": 17
+        },
+        "checks_with_notes": {
+          "R": 13,
+          "H": 0,
+          "net": 13
+        },
+        "notes_checked": {
+          "R": 137,
+          "H": 122,
+          "net": 15
+        },
+        "notes_unchecked": {
+          "R": 147,
+          "H": 128,
+          "net": 19
+        }
+      },
+      "outside_indexed_slices": {
+        "contact": 1235,
+        "N": 2548,
+        "checks_without_notes": {
+          "R": 12,
+          "H": 0,
+          "net": 12
+        },
+        "checks_with_notes": {
+          "R": 10,
+          "H": 0,
+          "net": 10
+        },
+        "notes_checked": {
+          "R": 67,
+          "H": 57,
+          "net": 10
+        },
+        "notes_unchecked": {
+          "R": 75,
+          "H": 63,
+          "net": 12
+        }
+      },
+      "strict_zero_prior_bank_contact": {
+        "contact": 3783,
+        "N": 0,
+        "checks_without_notes": null,
+        "checks_with_notes": null,
+        "notes_checked": null,
+        "notes_unchecked": null
+      }
+    },
+    "ZOGRASCOPE": {
+      "all": {
+        "contact": 0,
+        "N": 3350,
+        "checks_without_notes": {
+          "R": 140,
+          "H": 0,
+          "net": 140
+        },
+        "checks_with_notes": {
+          "R": 151,
+          "H": 0,
+          "net": 151
+        },
+        "notes_checked": {
+          "R": 141,
+          "H": 146,
+          "net": -5
+        },
+        "notes_unchecked": {
+          "R": 165,
+          "H": 181,
+          "net": -16
+        }
+      },
+      "outside_eight": {
+        "contact": 309,
+        "N": 3041,
+        "checks_without_notes": {
+          "R": 127,
+          "H": 0,
+          "net": 127
+        },
+        "checks_with_notes": {
+          "R": 140,
+          "H": 0,
+          "net": 140
+        },
+        "notes_checked": {
+          "R": 134,
+          "H": 129,
+          "net": 5
+        },
+        "notes_unchecked": {
+          "R": 155,
+          "H": 163,
+          "net": -8
+        }
+      },
+      "outside_eight_and_zog280": {
+        "contact": 569,
+        "N": 2781,
+        "checks_without_notes": {
+          "R": 122,
+          "H": 0,
+          "net": 122
+        },
+        "checks_with_notes": {
+          "R": 133,
+          "H": 0,
+          "net": 133
+        },
+        "notes_checked": {
+          "R": 101,
+          "H": 115,
+          "net": -14
+        },
+        "notes_unchecked": {
+          "R": 122,
+          "H": 147,
+          "net": -25
+        }
+      },
+      "outside_eight_zog280_and_osdb159": {
+        "contact": 569,
+        "N": 2781,
+        "checks_without_notes": {
+          "R": 122,
+          "H": 0,
+          "net": 122
+        },
+        "checks_with_notes": {
+          "R": 133,
+          "H": 0,
+          "net": 133
+        },
+        "notes_checked": {
+          "R": 101,
+          "H": 115,
+          "net": -14
+        },
+        "notes_unchecked": {
+          "R": 122,
+          "H": 147,
+          "net": -25
+        }
+      },
+      "outside_indexed_slices": {
+        "contact": 924,
+        "N": 2426,
+        "checks_without_notes": {
+          "R": 104,
+          "H": 0,
+          "net": 104
+        },
+        "checks_with_notes": {
+          "R": 112,
+          "H": 0,
+          "net": 112
+        },
+        "notes_checked": {
+          "R": 92,
+          "H": 102,
+          "net": -10
+        },
+        "notes_unchecked": {
+          "R": 111,
+          "H": 129,
+          "net": -18
+        }
+      },
+      "strict_zero_prior_bank_contact": {
+        "contact": 3350,
+        "N": 0,
+        "checks_without_notes": null,
+        "checks_with_notes": null,
+        "notes_checked": null,
+        "notes_unchecked": null
+      }
+    }
+  },
+  "zog_eight_and_280_intersection": 20,
+  "zog_eight_and_280_union": 569,
+  "zog_official_id_audit": {
+    "distinct_official_ids": 2652,
+    "dedup_rule_invariant_harm": {
+      "checks_without_notes": {
+        "H_first": 0,
+        "H_any": 0,
+        "H_all": 0
+      },
+      "checks_with_notes": {
+        "H_first": 0,
+        "H_any": 0,
+        "H_all": 0
+      }
+    },
+    "unexposed_distinct_official_ids": 2094,
+    "unexposed_records": 2585,
+    "checks_without_notes": {
+      "R": 117,
+      "H": 0,
+      "net": 117
+    },
+    "checks_with_notes": {
+      "R": 126,
+      "H": 0,
+      "net": 126
+    }
+  }
+}
