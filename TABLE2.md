@@ -4,7 +4,7 @@ Run `python scripts/replay_table2.py` from the package root. The script joins 15
 
 ## Reading the MATCH column
 
-The original table counted case-insensitive occurrences of the word `MATCH` after masking comments, quoted strings and backtick identifiers. This includes `OPTIONAL MATCH`. **The word count overstates the share of queries with multiple clauses in MindTheQuery.** An unquoted `:Match` label or `match` variable can contribute another occurrence. The 451 affected queries all belong to the WWC graph.
+An earlier draft of Table 2 counted case-insensitive occurrences of the word `MATCH` after masking comments, quoted strings and backtick identifiers (`OPTIONAL MATCH` included). **That word count overstates the share of queries with multiple clauses in MindTheQuery**, because an unquoted `:Match` label or `match` variable can contribute another occurrence (all 451 affected queries belong to the WWC graph). The manuscript therefore prints `pattern_match` (`At least two pattern openings`: 12.6% on MindTheQuery, 21.1% pooled).
 
 The replay reports both measurements. `multiple_match` uses the original word count. `pattern_match` counts an occurrence only if the next non-space text begins a parenthesized pattern or a path variable followed by `=`. This second test covers the clause openings observed in this cohort. It is a lexical check with limited scope and should be revalidated on other Cypher corpora.
 

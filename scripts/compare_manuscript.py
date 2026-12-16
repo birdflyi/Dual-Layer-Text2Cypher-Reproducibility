@@ -7,7 +7,7 @@ import json
 import re
 import zipfile
 
-PIN = "4dd4360bf82e5ad5ecc73a1b622564a42abb6dead4788d0b0759e28dab74de94"
+PIN = "51be8e20ffb142e059d67549626fc49c6d42377f33f62c8b00141baf894baa3c"
 BANKS = ("CypherBench","Text2GQL","MindTheQuery","ZOGRASCOPE","OSDB-STKG")
 
 
@@ -92,9 +92,9 @@ def audit(replay, archive):
             compare(prefix+"schema not pooled",row[5].strip(),"--")
         for j,k in ((3,"graphs"),(4,"questions")):
             compare(prefix+k,int(row[j].replace(",","")),p[k])
-        # The released profile is a token count. Report identifier sensitivity
-        # separately from the comparison of the printed numerical cells.
-        for j,k in ((6,"multiple_match_pct"),(7,"aggregation_pct")):
+        # The printed table uses clause-level pattern openings (pattern_match_pct).
+        # Raw word occurrences remain recorded under table2_measurement.
+        for j,k in ((6,"pattern_match_pct"),(7,"aggregation_pct")):
             compare(prefix+k,row[j].strip(),f"{p[k]:.1f}"+r"\%")
         pc,c=re.fullmatch(r"([.\d]+)\\%\s*\((\d+)\)",row[8].strip()).groups()
         compare(prefix+"empty",int(c),p["empty"])
@@ -170,8 +170,8 @@ def audit(replay, archive):
     dots=re.findall(r"\\(?:fill|node)\[(?:black!75|diamond,fill=(?:gainblue|lossred),inner sep=2.0pt)\](?: at)? \([-.\d]+,([-.\d]+)\) (?:circle \(1.7pt\)|\{\})",f)
     compare("F6 dot heights",[round(210+float(y)/.042) for y in dots],expected)
     return {"source_sha256":PIN,"active_tables":list(tables),"active_figures":list(figs),"cells":findings,
-            "table2_measurement":{"comparison":"case-insensitive MATCH tokens outside masked literals, comments and quoted identifiers",
-                "sensitivity":"MATCH followed by a pattern or path assignment",
+            "table2_measurement":{"comparison":"MATCH followed by a pattern or path assignment",
+                "sensitivity":"case-insensitive MATCH tokens outside masked literals, comments and quoted identifiers",
                 "affected":{b:p for b,p in profile.items() if p["identifier_sensitive_items"]}},
             "mismatches":[k for k,v in findings.items() if not v["match"]]}
 

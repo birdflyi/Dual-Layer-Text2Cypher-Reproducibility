@@ -1,11 +1,11 @@
-# Manuscript and frozen evidence for Version 2.0.3
+# Manuscript and frozen evidence for Version 2.0.4
 
 The mapping is keyed to the source snapshot identified in README. Table and figure labels below come from the active LaTeX input chain. Comments and disabled blocks were excluded. See `results/manuscript_cells.json` for extracted values and their ledger counterparts. The optional `scripts/compare_manuscript.py` accepts the matching source ZIP separately.
 
 | Active object | Evidence and replay |
 |---|---|
 | Table 1, rules, tab:interface_rules | Frozen method, prompt contracts, setup-call counts, sampled physical sends in data/wire_samples.json; method/ implements the zero-feedback path. |
-| Table 2, benchmarks, tab:benchmarks | Nine columns, including Domain, schema medians, multi-MATCH, aggregation and empty references. [Profile definitions and sensitivity](TABLE2.md), `scripts/replay_table2.py`, `data/table2_queries.jsonl.gz`, `data/table2_schemas.jsonl.gz`, `data/reference_empty_ids.json` and `results/table2.json`. The numeric comparison follows the original word count. |
+| Table 2, benchmarks, tab:benchmarks | Nine columns, including Domain, schema medians, multi-MATCH, aggregation and empty references. [Profile definitions and sensitivity](TABLE2.md), `scripts/replay_table2.py`, `data/table2_queries.jsonl.gz`, `data/table2_schemas.jsonl.gz`, `data/reference_empty_ids.json` and `results/table2.json`. The numeric comparison follows clause-level pattern openings (`pattern_match_pct`), with raw word occurrences reported in TABLE2.md. |
 | Table 3, end-to-end protocols, tab:overall | accuracy and submission.accuracy, including the four external benchmarks, pooled five benchmarks, and OSDB reweighted to the candidate frame. |
 | Table 4, interventions, tab:components | submission.isolated_interventions and submission.graph_cluster_intervals; seven paired interventions, 10,000 graph draws per applicable benchmark. A one-graph dataset has no between-graph interval. |
 | Table 5, related systems, tab:systems | The verifier checks row count, citation keys against the bibliography and the revision limits in the study row. Entries describing prior systems are literature summaries. |
@@ -24,7 +24,7 @@ The mapping is keyed to the source snapshot identified in README. Table and figu
 
 ## Scope of the source comparison
 
-The 374 checks include grouped values, metadata, equation forms and figure geometry. The verifier reads the three v18 PDFs with `scripts/check_v18.py` and the other three figures from the active TikZ. Figure 4 uses coordinate tolerances recorded per point. Rounded coordinates do not retain the full precision of measured token counts. The Table 2 identifier sensitivity is reported separately under `table2_measurement`. The check of the printed values does not validate a linguistic interpretation of the MATCH counter.
+The 374 checks include grouped values, metadata, equation forms and figure geometry. The verifier reads the three v18 PDFs with `scripts/check_v18.py` and the other three figures from the active TikZ. Figure 4 uses coordinate tolerances recorded per point. Rounded coordinates do not retain the full precision of measured token counts. The printed Table 2 values use the lexical pattern-opening counter (`pattern_match_pct`); raw token occurrences (`multiple_match_pct`) remain recorded under `table2_measurement`.
 
 For the MindTheQuery zero-row counts use `submission.zero_row_policies.MindTheQuery` and subtract `valid` from `K`. The official-ID grouping and exclusion results appear in `development_exposure.zog_official_id_audit` in the computed report. The first-record rule sorts the frozen item IDs lexicographically before grouping.
 

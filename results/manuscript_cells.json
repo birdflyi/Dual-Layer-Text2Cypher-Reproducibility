@@ -1,5 +1,5 @@
 {
-  "source_sha256": "4dd4360bf82e5ad5ecc73a1b622564a42abb6dead4788d0b0759e28dab74de94",
+  "source_sha256": "51be8e20ffb142e059d67549626fc49c6d42377f33f62c8b00141baf894baa3c",
   "active_tables": [
     "tab:interface_rules",
     "tab:benchmarks",
@@ -148,7 +148,7 @@
       "ledger": 2328,
       "match": true
     },
-    "T2 CypherBench multiple_match_pct": {
+    "T2 CypherBench pattern_match_pct": {
       "paper": "24.6\\%",
       "ledger": "24.6\\%",
       "match": true
@@ -215,7 +215,7 @@
       "ledger": 3783,
       "match": true
     },
-    "T2 Text2GQL multiple_match_pct": {
+    "T2 Text2GQL pattern_match_pct": {
       "paper": "8.1\\%",
       "ledger": "8.1\\%",
       "match": true
@@ -282,9 +282,9 @@
       "ledger": 2410,
       "match": true
     },
-    "T2 MindTheQuery multiple_match_pct": {
-      "paper": "31.3\\%",
-      "ledger": "31.3\\%",
+    "T2 MindTheQuery pattern_match_pct": {
+      "paper": "12.6\\%",
+      "ledger": "12.6\\%",
       "match": true
     },
     "T2 MindTheQuery aggregation_pct": {
@@ -349,7 +349,7 @@
       "ledger": 3350,
       "match": true
     },
-    "T2 ZOGRASCOPE multiple_match_pct": {
+    "T2 ZOGRASCOPE pattern_match_pct": {
       "paper": "29.6\\%",
       "ledger": "29.6\\%",
       "match": true
@@ -416,7 +416,7 @@
       "ledger": 3500,
       "match": true
     },
-    "T2 OSDB-STKG multiple_match_pct": {
+    "T2 OSDB-STKG pattern_match_pct": {
       "paper": "30.5\\%",
       "ledger": "30.5\\%",
       "match": true
@@ -456,9 +456,9 @@
       "ledger": 15371,
       "match": true
     },
-    "T2 Total multiple_match_pct": {
-      "paper": "24.0\\%",
-      "ledger": "24.0\\%",
+    "T2 Total pattern_match_pct": {
+      "paper": "21.1\\%",
+      "ledger": "21.1\\%",
       "match": true
     },
     "T2 Total aggregation_pct": {
@@ -2766,8 +2766,8 @@
     }
   },
   "table2_measurement": {
-    "comparison": "case-insensitive MATCH tokens outside masked literals, comments and quoted identifiers",
-    "sensitivity": "MATCH followed by a pattern or path assignment",
+    "comparison": "MATCH followed by a pattern or path assignment",
+    "sensitivity": "case-insensitive MATCH tokens outside masked literals, comments and quoted identifiers",
     "affected": {
       "MindTheQuery": {
         "graphs": 3,
