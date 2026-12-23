@@ -7,7 +7,7 @@ import json
 import re
 import zipfile
 
-PIN = "9a95753900d5b01f07de356b12579a0341b0968bf52d2817cddc7175d162c6ce"
+PIN = "3d01cc010590fa223025627b2edbff89a85a2ac3853a07ede9e1620c1a76fa99"
 BANKS = ("CypherBench","Text2GQL","MindTheQuery","ZOGRASCOPE","OSDB-STKG")
 
 
